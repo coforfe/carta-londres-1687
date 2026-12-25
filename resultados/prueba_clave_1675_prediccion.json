@@ -1,0 +1,10 @@
+{
+ "prueba": 37,
+ "medida_principal": "p de los 43 valores de 1675 en el pasaje A frente a 999 repartos de los mismos valores; se reconoce si p <= 0,01",
+ "P1": "no se reconoce: es otra tabla (en 1675 hay sobre todo números y aquí sobre todo sílabas)",
+ "P2": "control con la propia clave: textos del Quijote escritos con ella se reconocen, mirando solo los 43 signos, en el 80 % o más; si no, un «no» en la carta no diría nada",
+ "secundaria": "lo mismo admitiendo el signo con la raya cambiada cuando falta el exacto; se informa, no decide",
+ "si_P1_falla": "no se da ninguna lectura: se prepara otra prueba que complete la tabla y solo después se abre el pasaje reservado",
+ "ya_visto": "qué signos tiene la clave y de qué largo son sus valores (101 de dos letras, 30 de una, 4 vacíos, 47 más largos), sin saber cuál es de cuál; 120 controles de ensayo y los de la calibración",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
