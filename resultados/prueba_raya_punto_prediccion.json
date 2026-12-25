@@ -1,0 +1,10 @@
+{
+ "prueba": 4,
+ "medida_principal": "parejas de vecinos repetidas con la raya en su sitio frente a 999 repartos dentro de cada base; umbral p <= 0,01",
+ "P1": "la raya cambia el signo: p <= 0,01",
+ "P2": "el punto es adorno: p > 0,01",
+ "lectura": "un p > 0,01 solo se interpreta como adorno si con esa cantidad de signos en bases mixtas la calibración detecta el 80 % o más; si no, es «no se puede decidir»",
+ "refuta": "P1, un p > 0,01 con potencia suficiente; P2, un p <= 0,01",
+ "ya_visto": "que «ce» y «ce» con raya conviven en una misma línea, y que los lectores coinciden en la raya en el 99,8 %",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
