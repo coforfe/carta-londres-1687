@@ -1,0 +1,13 @@
+clase,parte_de_signos_emparejados,la_raya,muestras,signos_en_bases_mixtas,proporcion_p_0.01
+S2,0.2,cambia el signo,200,165,0.905
+S2,0.2,adorno,200,71,0.0
+S2,0.4,cambia el signo,200,337,0.99
+S2,0.4,adorno,200,149,0.005
+S2,0.6,cambia el signo,200,509,1.0
+S2,0.6,adorno,200,223,0.02
+S3,0.2,cambia el signo,200,152,0.74
+S3,0.2,adorno,200,67,0.005
+S3,0.4,cambia el signo,200,309,0.945
+S3,0.4,adorno,200,138,0.005
+S3,0.6,cambia el signo,200,458,0.995
+S3,0.6,adorno,200,205,0.005

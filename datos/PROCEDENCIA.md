@@ -33,3 +33,12 @@ visible en los rectos). Las dimensiones son las de la imagen guardada dentro del
 dentro de la imagen.
 
 El servidor puede generar cada PDF en el momento: otra descarga podría tener una huella distinta (NO VERIFICADO).
+
+## Texto de control
+
+| Archivo | Origen | Contenido | SHA-256 |
+|:---|:---|:---|:---|
+| `referencia/pg2000_es_quijote.txt` | https://www.gutenberg.org/cache/epub/2000/pg2000.txt; copiado del proyecto del Libro Mudo el 2026-12-25, sin descarga nueva | Cervantes, *Don Quijote* (1605-1615). Dominio público; el archivo lleva los términos de Project Gutenberg | `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321` |
+
+Se usa desde la prueba 2 para fabricar cartas de control: la primera parte, para los controles; la segunda, para los modelos de lengua. No va a git; para
+repetir las calibraciones hay que descargarlo y guardarlo en `datos/referencia/`.

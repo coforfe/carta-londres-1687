@@ -1,0 +1,6 @@
+clase,descripcion,asignada_L1,asignada_L2,asignada_S1,asignada_S2,asignada_S3,asignada_ninguna,distintos_2.5,distintos_50,distintos_97.5
+L1,"una letra, un signo",0.995,0.0,0.0,0.0,0.0,0.005,22.0,23.0,24.0
+L2,"letras, con varios signos por letra",0.0,0.995,0.0,0.0,0.0,0.005,56.0,104.0,150.0
+S1,"sílabas y letras, un signo cada una",0.0,0.0,0.995,0.0,0.0,0.005,82.0,89.0,94.0
+S2,"sílabas, letras repetidas, palabras y nulos",0.0,0.0,0.0,0.93,0.07,0.0,127.0,163.0,192.0
+S3,"como S2, con varios signos también por sílaba",0.0,0.0,0.0,0.072,0.922,0.005,173.0,208.0,239.0
