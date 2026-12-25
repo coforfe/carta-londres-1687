@@ -1,0 +1,9 @@
+{
+ "prueba": 11,
+ "medida_principal": "acierto mediano entre los signos no conocidos, 16 controles S2 por situación",
+ "P1": "con una cuarta parte de los signos conocida, el acierto mediano llega al 50 %",
+ "P2": "conocer una cuarta parte ayuda más que tener 3.000 signos en lugar de 865",
+ "refuta": "P1, menos del 50 %; P2, que 3.000 signos den un acierto mediano igual o mayor",
+ "ya_visto": "prueba 6: 21 % con 865 signos y 73 % con 5.000 en controles S2, midiendo sobre todos los signos",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
