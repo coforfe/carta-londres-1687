@@ -1,0 +1,10 @@
+{
+ "prueba": 3,
+ "medida_principal": "parejas de grupos de 3 signos iguales (base y raya) frente a 400 barajas; umbral p <= 0,01",
+ "P1": "se repiten más que por azar, p <= 0,01",
+ "P2": "también los grupos de 4, p <= 0,01",
+ "P3": "la razón entre lo observado y el azar en grupos de 3 cae en la banda del 95 % de S2 o S3",
+ "refuta": "p > 0,01 en grupos de 3, si la calibración lo detecta en el 90 % o más de los controles S2",
+ "ya_visto": "imágenes de todas las páginas; no se han buscado repeticiones",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}

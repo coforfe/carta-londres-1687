@@ -3,3 +3,5 @@ prueba	archivo	sha256	fecha	sellado
 1	resultados/prueba_acuerdo_transcripcion_al_registrar.py.txt	ca5fae704976a3208536080a3811cf8da590bf61a8ce09c0572498d4adb1c97b	2026-12-25T01:45:16+01:00	commit local propio, antes de comprobar
 2	resultados/prueba_clase_clave_prediccion.json	b254981d4da8a71ec71d2fe65090646a8b1831fc6b0a9a1ef088569d44705fd5	2026-12-25T06:17:28+01:00	commit local propio, antes de comprobar
 2	resultados/prueba_clase_clave_al_registrar.py.txt	a3e7b576ad5aa082f3f38bdd46705a829d395b3de7427e9eff761da28cdb8a05	2026-12-25T06:17:28+01:00	commit local propio, antes de comprobar
+3	resultados/prueba_repeticiones_prediccion.json	acd3bf9723f1a22d6d7b6d59f8ad57a1edeb8388afeb1dd7d9e6fd4811db2fc1	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
+3	resultados/prueba_repeticiones_al_registrar.py.txt	b7b4b6033f577843d8ba10e132269aa13982df5f26c117a58ae4cd28d4d8fb8d	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
