@@ -9,11 +9,11 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 39 (la 32 a la 36 están pendientes).*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 39 y la segunda edición de la lectura (las pruebas 32 a 36 están pendientes).*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
-escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
-parte cifrada, aunque la búsqueda no ha sido exhaustiva.
+escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). Hemos buscado lecturas anteriores de la
+parte cifrada en internet y no hemos encontrado ninguna; no se ha mirado en archivos.
 
 Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a ese texto del siglo XVII.
 
@@ -38,7 +38,7 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 
 ### Lo que no sabemos
 
-- **Qué valen diez signos que salen una vez cada uno,** y si son exactas varias palabras enteras, como *holandeses* o *correspondencia*. La idea de las filas vino de la clave de otras cartas de Ronquillo, de 1675, publicada por
+- **Qué valen con certeza diez signos que salen una vez cada uno.** Cuatro tienen un valor propuesto; cinco, solo una conjetura, y uno sigue sin leer. Tampoco sabemos si son exactas varias palabras enteras, como *holandeses* o *correspondencia*. La idea de las filas vino de la clave de otras cartas de Ronquillo, de 1675, publicada por
   [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). Aquella clave no es la de esta carta (prueba 37), pero enseña cómo se hacían.
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
@@ -49,6 +49,24 @@ cada archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Segunda edición de la lectura y trabajos previos · 25 de diciembre de 2026
+
+![Principio de una línea de la carta con el valor de cada signo escrito debajo: «menester ceder a»](docs/img/pruebas/039_edicion_ceder.jpg)
+
+*Folio 22r, línea 1: «menester ceder a [la diferencia]». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+**En una frase:** no hemos encontrado a nadie que la haya leído antes, y de los diez signos que faltaban solo uno queda sin propuesta.
+
+- **Trabajos previos.** El catálogo [Cyphersolver](https://cyphersolver.com/solve/11988.html) la tiene como abierta (n.º 11988). Las cartas de Ronquillo que otros han leído son de 1675 a 1678.
+- **Cuatro signos con valor propuesto.** *Novedad* es probable; *despacho*, *negociación* y un signo de relleno al final son dudosos.
+- **Cinco conjeturas,** solo por el sentido: *guerra*, *conde*, *bien*, *Estado* y *fundamento*. No cuentan como lectura.
+- **Un pasaje oscuro resuelto:** «menester ceder a la diferencia».
+- **El marqués Cataneo** es, muy probablemente, Giovanni Francesco Cattaneo, que escribía desde Londres al duque de Módena, hermano de la reina ([Bravo Lozano, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115/391)).
+
+**Lo que no se puede afirmar.** Que seamos los primeros: puede haber una copia descifrada en un archivo o en un libro. Ninguno de los diez signos se puede comprobar, porque cada uno sale una sola vez.
 
 ---
 
@@ -203,8 +221,8 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 ## Lo siguiente
 
 1. Que una persona experta en paleografía o en la época revise la lectura.
-2. Leer los diez signos que faltan y confirmar las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
-3. Cotejar nombres y hechos con fuentes históricas: Cataneo, el viaje de Albeville y Hanover.
+2. Confirmar los diez signos que salen una sola vez y las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
+3. Cotejar nombres y hechos con fuentes históricas: el hijo de Cataneo, el viaje de Albeville y Hanover.
 4. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
 ## Límites
@@ -212,7 +230,7 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 - 654 de los 1.163 signos tienen una sola lectura.
 - Los dos lectores son el mismo modelo y pueden compartir errores.
 - En tres páginas el margen interior corta algunos finales de línea.
-- No se ha verificado si existe una copia descifrada en algún archivo, ni si alguien la ha leído ya.
+- La búsqueda de lecturas anteriores se ha hecho solo en internet. No se ha verificado si existe una copia descifrada en algún archivo.
 - Los controles son trozos del *Quijote* escritos con tablas inventadas; la correspondencia diplomática de 1687 puede comportarse de otra forma.
 - El segundo pasaje ya se ha usado para comprobar la tabla y no puede servir de prueba otra vez. Las correcciones posteriores son edición del texto.
 
@@ -221,7 +239,7 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | Archivo | Contenido |
 |:---|:---|
 | [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Lectura comentada** de la parte cifrada, línea a línea |
-| [`resultados/tabla_1687_v2.csv`](resultados/tabla_1687_v2.csv) | La tabla de signos, con la seguridad de cada valor |
+| [`resultados/tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv) | La tabla de signos, con la seguridad de cada valor |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Registro de trabajo: descripción página por página, pruebas y decisiones |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | Los 1.163 signos, con cada lectura y su estado |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Reglas de transcripción |

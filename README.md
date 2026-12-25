@@ -9,11 +9,11 @@
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 39 (32 to 36 are pending).*
+*Last updated: 25 December 2026, after test 39 and the second edition of the reading (tests 32 to 36 are pending).*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
-cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
-part, although our search was not exhaustive.
+cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We looked online for earlier readings of the
+enciphered part and found none; archives have not been searched.
 
 This is a historical and linguistic study. "Cipher", "key" and "decipher" refer only to that seventeenth-century text.
 
@@ -38,7 +38,7 @@ CC BY 4.0; cropped, with the mark added.*
 
 ### What we do not know
 
-- **What ten signs stand for, each used only once,** and whether several whole words, such as *holandeses* (Dutch) or *correspondencia*, are exact. The idea of the rows came from the key to other Ronquillo letters, from 1675, published by
+- **What ten signs, each used only once, stand for with certainty.** Four have a proposed value; five, only a conjecture; and one remains unread. Nor do we know whether several whole words, such as *holandeses* (Dutch) or *correspondencia*, are exact. The idea of the rows came from the key to other Ronquillo letters, from 1675, published by
   [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). That key is not the one of this letter (test 37), but it shows how they were made.
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
 
@@ -49,6 +49,24 @@ every external file.
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Second edition of the reading, and earlier work · 25 December 2026
+
+![Start of a line of the letter with the value of each sign written below: "menester ceder a"](docs/img/pruebas/039_edicion_ceder.jpg)
+
+*Folio 22r, line 1: "menester ceder a [la diferencia]", "necessary to yield to [the difference]". In red, what each sign stands for. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+**In one sentence:** we have found nobody who read it before, and of the ten missing signs only one is left without a proposal.
+
+- **Earlier work.** The [Cyphersolver](https://cyphersolver.com/solve/11988.html) catalogue lists it as open (no. 11988). The Ronquillo letters that others have read date from 1675 to 1678.
+- **Four signs with a proposed value.** *Novedad* (news) is probable; *despacho* (dispatch), *negociación* (negotiation) and a filler sign at the end are doubtful.
+- **Five conjectures,** from the sense alone: *guerra* (war), *conde* (count), *bien* (good), *Estado* (State) and *fundamento* (basis). They do not count as readings.
+- **One obscure passage solved:** "menester ceder a la diferencia", "necessary to yield to the difference".
+- **The marquis Cataneo** is very probably Giovanni Francesco Cattaneo, who wrote from London to the Duke of Modena, the queen's brother ([Bravo Lozano, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115/391)).
+
+**What cannot be claimed.** That we are the first: a deciphered copy may exist in an archive or a book. None of the ten signs can be checked, because each occurs only once.
 
 ---
 
@@ -203,8 +221,8 @@ cropped and enlarged.*
 ## What comes next
 
 1. Have the reading reviewed by an expert in palaeography or in the period.
-2. Read the ten missing signs and confirm the doubtful words, if possible with other Ronquillo letters written with the same table.
-3. Check names and events against historical sources: Cataneo, the journey of Albeville, and Hanover.
+2. Confirm the ten signs that occur only once and the doubtful words, if possible with other Ronquillo letters written with the same table.
+3. Check names and events against historical sources: Cataneo's son, the journey of Albeville, and Hanover.
 4. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
 ## Limits
@@ -212,7 +230,7 @@ cropped and enlarged.*
 - 654 of the 1,163 signs have a single reading.
 - Both readers are the same model and may share errors.
 - On three pages the inner margin cuts off some line endings.
-- It has not been verified whether a deciphered copy exists in some archive, or whether anyone has already read the letter.
+- The search for earlier readings was made only online. It has not been verified whether a deciphered copy exists in some archive.
 - The controls are passages of *Don Quixote* written with invented tables; diplomatic letters of 1687 may behave differently.
 - The second passage has already been used to check the table and cannot serve as a test again. Later corrections are editing of the text.
 
@@ -223,7 +241,7 @@ The working documents are in Spanish.
 | File | Contents |
 |:---|:---|
 | [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Annotated reading** of the enciphered part, line by line |
-| [`resultados/tabla_1687_v2.csv`](resultados/tabla_1687_v2.csv) | The table of signs, with how secure each value is |
+| [`resultados/tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv) | The table of signs, with how secure each value is |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Working record: page-by-page description, tests and decisions |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | The 1,163 signs, with each reading and its status |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Transcription rules |

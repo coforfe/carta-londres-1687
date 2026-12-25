@@ -854,6 +854,13 @@ Dos trozos, con la ortografía y la puntuación añadidas. Entre < >, los signos
 **Añadido al editar el texto (2026-12-25).** La tabla sellada se dejó fuera, por descuido, un signo muy usado: el 22 con raya vale *y*. La prueba salió bien sin él. Además, algunos números sí van por filas de cinco (55 a 59, *ja, je, jo, ju*; 60 a 64,
 *an, en, in, on, un*; 65 a 68, *as, es, os*), algo que la prueba 38 no vio porque los juntaba con otros que no. La lectura completa, con sus dudas, está en `lectura_carta_1687.md`; la tabla ampliada, en `resultados/tabla_1687_v2.csv`.
 
+**Segunda edición (2026-12-25).** Script: `analisis/edicion_1687_v2.py`; resultados: `resultados/edicion_1687_v2.csv` y `resultados/tabla_1687_v3.csv`. Es edición, no prueba. De los diez signos sin leer, uno es probable (215, *novedad*), tres dudosos
+(118, *despacho*; 210, *negociación*; «h» con raya, relleno), cinco solo conjetura por el sentido (99, 108, «lo» y «zo» con raya, «din») y uno sigue sin leer (72 con raya). Cada uno sale una sola vez y no se puede comprobar. En 22r.1 se lee «menester ceder a la
+diferencia»: el signo *pe* vale también *ce*, como en «recelo».
+
+**Trabajos previos (2026-12-25).** Búsqueda en la web, GitHub y Zenodo: ninguna lectura anterior de esta carta. La ficha 11988 de Cyphersolver la da por abierta. No se han mirado los archivos (Simancas, AHN) ni la edición de Maura de 1951-1952. El marqués Cataneo es muy
+probablemente Giovanni Francesco Cattaneo, que escribía desde Londres al duque de Módena (carta de 1686 citada por Bravo Lozano, 2017); inferido.
+
 ## Pruebas preparadas
 
 **En pausa desde el 2026-12-25**, a petición de la persona usuaria. La tanda 32 a 36 tiene los scripts escritos, pero no está sellada ni se ha hecho nada con ella en la carta. Calibradas: 32 (mezcla de clases por forma), 33 (pistas del uso) y 36
@@ -876,6 +883,6 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 ## Siguiente paso propuesto
 
 1. **Que una persona experta revise la lectura** (`lectura_carta_1687.md`).
-2. **Leer los diez signos que faltan** y confirmar las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
-3. **Cotejar nombres y hechos con fuentes históricas:** Cataneo, el viaje de Albeville, Hanover.
+2. **Confirmar los diez signos que salen una sola vez** y las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
+3. **Cotejar nombres y hechos con fuentes históricas:** el hijo de Cataneo, el viaje de Albeville, Hanover.
 4. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
