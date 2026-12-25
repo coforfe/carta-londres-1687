@@ -2,14 +2,14 @@
 
 [English](README.md) · **Español**
 
-> **Estado: transcrita la parte cifrada y hechas veintiuna pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero no hemos podido encontrarla. Nada está leído ni descifrado.
+> **Estado: transcrita la parte cifrada y hechas treinta y una pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero no hemos podido encontrarla. Nada está leído ni descifrado.
 
 **Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 21.*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 31.*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
 escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
@@ -48,6 +48,27 @@ cada archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 22 a 31 · 25 de diciembre de 2026
+
+![Tres líneas de cifra con tres recuadros: en rojo «yo», en azul «66» y en verde «252»](docs/img/pruebas/022_031_tres_formas.jpg)
+
+*Folio 21r. Las tres formas de signo que hemos comparado: sílabas (rojo), números bajos (azul) y números de tres cifras (verde). Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con las marcas añadidas.*
+
+**En una frase:** para encontrar la tabla no hace falta saber qué vale cada signo; bastaría con saber de qué clase es cada uno (letra, sílaba, palabra o nada), y eso aún no lo sabemos.
+
+- **Saber la clase es la gran ayuda.** En textos de control, el buscador pasa de acertar el 5 % a acertar el 61 %, y el 35 % si solo se conoce la clase de la mitad de los signos (prueba 30).
+- **La forma no la dice de manera sencilla.** Suponer que las sílabas escritas valen sílabas, los números bajos letras y los de tres cifras palabras no da ninguna tabla (prueba 31).
+- **Hay indicios sueltos.** Las sílabas escritas se usan más como sílabas que los números (prueba 28), y los números parecen repartidos con cierto orden (prueba 27).
+- **Cuatro renglones descifrados ayudarían mucho,** por ejemplo en una copia de archivo: se llegaría a unas tres cuartas partes del texto (prueba 22).
+- **Una clave parecida se reconocería** casi siempre si acierta la mitad de los signos, y algo menos de la mitad de las veces si acierta una cuarta parte (pruebas 23 y 29).
+- **La carta parece tener pocos signos sin valor,** porque ninguno destaca (prueba 26).
+
+**Predicciones que fallaron.** La de la prueba 26, y parte de las de las pruebas 22, 28 y 30.
+
+**Lo que no se puede afirmar.** Qué dice la carta, ni de qué clase es ningún signo concreto. El segundo pasaje sigue sin abrir.
 
 ---
 
@@ -149,12 +170,18 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 24 | ¿Hay signos que prefieran el principio o el final del renglón? | **No se ve** |
 | 25 | ¿Se amontonan algunos signos en ciertas partes de la carta? | **No**; se reparten como en un texto corriente |
 | 26 | ¿Se pueden señalar los signos sin valor? | **Ninguno queda señalado**; quizá haya pocos |
+| 27 | ¿Están los números en orden? | **Sí en conjunto**, pero sin mucho detalle: los de tres cifras son todos raros, como palabras de una lista |
+| 28 | ¿Se puede saber qué clase de valor tiene cada signo? | **En parte**: 21 de 56 signos frecuentes parecen sílabas con seguridad; de los demás no se sabe |
+| 29 | ¿Se reconoce mejor una clave parecida con una nota más robusta? | **Sí, algo mejor**: si acierta una cuarta parte, el 46 % de las veces |
+| 30 | ¿Cuánto ayudaría saber la clase de valor de cada signo? | **Mucho**: el acierto pasa del 5 al 61 % |
+| 31 | Si la forma del signo dijera su clase, ¿saldría una tabla para la carta? | **No sale**, al menos con la relación más sencilla |
 
 ## Lo siguiente
 
-1. Conseguir una pista de fuera: la clave de las cartas de 1675 u otras cartas cifradas de Ronquillo.
-2. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
-3. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
+1. Averiguar de qué clase es cada signo, probando otras relaciones entre su forma y su valor.
+2. Conseguir una pista de fuera: la clave de las cartas de 1675, otras cartas cifradas de Ronquillo o una copia descifrada, aunque sea de unos renglones.
+3. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
+4. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
 ## Límites
 
@@ -187,7 +214,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 21 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
+Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 31 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba; para la 28, también scikit-learn. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
 
 ## Créditos
 

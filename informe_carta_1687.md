@@ -651,27 +651,114 @@ Con la clave de 1675, este método daría un sí fiable si coincide en la mitad 
 
 **Límite.** Supone nulos puestos al azar y pocos distintos. Si el escribano los colocaba de otra forma, o usaba muchos, el método no los ve.
 
+### Tanda 27 a 31: ¿dice la forma o el uso de un signo de qué clase es?
+
+«Clase» es si un signo vale por una letra, una sílaba, una palabra o nada; no qué vale. Las pruebas 27, 28 y 31 usan el pasaje A, lector 1, base y raya. Las 29 y 30 son solo controles. El pasaje B+C sigue sin abrir.
+
+### Prueba 27 · ¿Están los números en orden? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_numeros_en_orden.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280027
+- **Orden:** `python3 -I analisis/prueba_numeros_en_orden.py . calibrar ; python3 -I analisis/prueba_numeros_en_orden.py . comprobar`
+- **Resultados:** `resultados/prueba_numeros_en_orden.csv` `resultados/prueba_numeros_en_orden_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_numeros_en_orden_prediccion.json`
+
+**Antes de mirar.** Si los números se repartieron seguidos (varios para la «a», los siguientes para la «b»…), los vecinos se usan con frecuencia parecida. Predicción: están en orden (P1), con p ≤ 0,01. No es a ciegas: ya se había visto la lista de
+usos. Sellada en `d8e60f1`. Controles: detecta el orden el 70 % de las veces.
+
+**Resultado.** **Sí en conjunto, pero sin mucho detalle.** P1 se cumple: p = 0,002 en los 58 números. Con solo los menores de 100 queda en el borde (p = 0,011), y separando con raya y sin raya no se ve nada (0,14 y 0,25).
+
+- Parte del orden es que los números de tres cifras son todos raros. Eso encaja con una lista de palabras al final de la tabla (inferido).
+
+**Límite.** No dice qué vale ningún número.
+
+### Prueba 28 · ¿Se puede saber qué clase de valor tiene cada signo? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_clase_de_valor.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280028
+- **Orden:** `python3 -I analisis/prueba_clase_de_valor.py . calibrar ; python3 -I analisis/prueba_clase_de_valor.py . comprobar`
+- **Resultados:** `resultados/prueba_clase_de_valor.csv` `resultados/prueba_clase_de_valor_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_clase_de_valor_prediccion.json`
+
+**Antes de mirar.** Un modelo aprende con 500 textos de control a reconocer la clase por el uso. Predicción: los signos seguros serán sobre todo sílabas (P1), y sílabas escritas y números no se distinguirán (P2). Sellada en `9b83ea6`. Controles: acierta el
+70 % (diciendo siempre «sílaba», el 61 %) y, cuando está seguro, el 90 %.
+
+**Resultado.** **En parte. P1 se cumple; P2 falla.** De 56 signos frecuentes, 21 quedan clasificados con seguridad, y los 21 como sílabas; 17 de ellos están escritos como sílabas.
+
+- Lo escrito como sílaba se usa más como sílaba (0,71 de media) que los números (0,47).
+- Los tres signos más usados, «ce», «17» con raya y «19», y también «pe», se parecen más a consonantes sueltas, sin seguridad.
+
+**Límite.** El modelo se apoya mucho en cuánto sale cada signo. Que sílabas y números difieran puede venir solo de eso.
+
+### Prueba 29 · ¿Se reconoce mejor una clave parecida con una nota más robusta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_reconocer_mejor.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280029
+- **Orden:** `python3 -I analisis/prueba_reconocer_mejor.py . calibrar ; python3 -I analisis/prueba_reconocer_mejor.py . comprobar`
+- **Resultados:** `resultados/prueba_reconocer_mejor.csv` `resultados/prueba_reconocer_mejor_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_reconocer_mejor_prediccion.json`
+
+**Antes de mirar.** Una nota en la que los signos equivocados no restan. Predicción: con el 25 % de aciertos se reconoce en el 40 % de los casos o más (P1), y una clave falsa pasa en el 3 % o menos (P2). Sellada en `0b0cae2`.
+
+**Resultado.** **Sí, algo mejor.** P1 y P2 se cumplen.
+
+| Parte de la clave que acierta | Se reconoce (prueba 23) | Se reconoce ahora |
+|:---:|:---:|:---:|
+| 0 % | 2 % | 2 % |
+| 10 % | 5 % | 7 % |
+| 15 % | — | 13 % |
+| 25 % | 34 % | 46 % |
+| 35 % | — | 80 % |
+| 50 % | 97 % | 100 % |
+
+Es la prueba que se usaría con la clave de 1675 si se llega a descargar.
+
+**Límite.** Un «no» no descartaría una coincidencia pequeña.
+
+### Prueba 30 · ¿Cuánto ayudaría saber la clase de valor de cada signo? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_saber_la_clase.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py` `analisis/buscador_clases.py`
+- **Semilla:** 20280030
+- **Orden:** `python3 -I analisis/prueba_saber_la_clase.py . calibrar ; python3 -I analisis/prueba_saber_la_clase.py . comprobar`
+- **Resultados:** `resultados/prueba_saber_la_clase.csv` `resultados/prueba_saber_la_clase_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_saber_la_clase_prediccion.json`
+
+**Antes de mirar.** Se dice al buscador la clase de los signos, no su valor. Predicción: con todas llega al 50 % (P1), con la mitad no llega al 25 % (P2) y con un 10 % de clases equivocadas sigue por encima del 25 % (P3). Sellada en `35b280b`.
+
+**Resultado.** **Mucho, incluso a medias.** P1 y P3 se cumplen; P2 falla para bien.
+
+| Signos con clase sabida | Clases equivocadas | Acierto mediano | Peor y mejor caso |
+|:---:|:---:|:---:|:---:|
+| Ninguno | — | 5 % | 1 a 17 % |
+| La mitad | 0 % | 35 % | 7 a 52 % |
+| Tres cuartas partes | 0 % | 35 % | 15 a 68 % |
+| Todos | 0 % | 61 % | 34 a 73 % |
+| Todos | 10 % | 42 % | 26 a 66 % |
+| Todos | 20 % | 18 % | 3 a 45 % |
+
+**Límite.** Doce textos por caso. En la carta no sabemos la clase de ningún signo.
+
+### Prueba 31 · Si la forma del signo dijera su clase, ¿saldría una tabla para la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_forma_y_clase.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py` `analisis/buscador_clases.py`
+- **Semilla:** 20280031
+- **Orden:** `python3 -I analisis/prueba_forma_y_clase.py . calibrar ; python3 -I analisis/prueba_forma_y_clase.py . comprobar`
+- **Resultados:** `resultados/prueba_forma_y_clase.csv` `resultados/prueba_forma_y_clase_calibracion.csv` `resultados/prueba_forma_y_clase_tabla_provisional.csv`
+- **Predicción sellada:** `resultados/prueba_forma_y_clase_prediccion.json`
+
+**Antes de mirar.** Se supone que lo escrito como sílaba vale por una sílaba, los números menores de 100 por letras y los de tres cifras por palabras. Predicción: no hay señal (P1). Sellada en `2726243`. Controles: con clases verdaderas resuelve 9 de 10
+textos y la medida los reconoce a los 9; con clases barajadas, ninguno de 10.
+
+**Resultado.** **No sale. P1 se cumple.** La ventaja sobre las clases barajadas es de 0,06 (hacía falta 0,20) y las dos mejores tablas coinciden en el 33 % del texto (58 %). La tabla provisional **no es una lectura y no debe citarse.**
+
+- El control es exigente, así que es un «no» con peso: si ese supuesto fuera cierto, lo más probable es que se hubiera visto.
+- No descarta que la forma diga la clase de otra manera, por ejemplo solo en las sílabas, o según la raya.
+
+**Límite.** Los controles tienen tablas inventadas parecidas a la de la carta y el castellano del *Quijote*.
+
 ## Pruebas preparadas
 
-Tanda 27 a 31, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
-
-**La idea general.** En los ensayos ha aparecido una pista que cambia el panorama: el buscador falla si no sabe nada de los signos, pero acierta bastante si sabe de qué *clase* es cada uno (letra, sílaba, palabra o nada), aunque no sepa qué vale.
-La tanda mira si la clase se puede averiguar por el uso (28) o por la forma (27 y 31), y cuánto ayuda (30).
-
-| N.º | Pregunta | Qué se mide | Predicción |
-|:---:|:---|:---|:---|
-| 27 | ¿Están los números en orden? | Si los números vecinos se usan con frecuencia parecida | Sí (no es a ciegas: ya se había visto la lista de usos) |
-| 28 | ¿Se puede saber qué clase de valor tiene cada signo? | Un modelo entrenado con 500 textos de control | Los signos seguros serán sobre todo sílabas; sílabas escritas y números no se distinguirán |
-| 29 | ¿Se reconoce mejor una clave parecida con una nota más robusta? | Veces que se reconoce, en 200 controles por caso | Si acierta el 25 %, en el 40 % de los casos o más |
-| 30 | ¿Cuánto ayudaría saber la clase de cada signo? | Aciertos con todas, tres cuartas partes, la mitad o ninguna | Con todas, 50 % o más; con la mitad, menos del 25 % |
-| 31 | Si la forma dijera la clase, ¿saldría una tabla para la carta? | Nota y acuerdo frente a clases barajadas | No |
-
-**Qué dicen los controles** (sin la carta):
-
-- **Prueba 27:** reconoce el orden en el 70 % de los casos; falsas alarmas, 0,5 %.
-- **Prueba 28:** acierta el 70 % de los signos (diciendo siempre «sílaba» se acierta el 61 %). Cuando está seguro, el 90 %.
-- **Prueba 29:** con otros 50 controles reconoce la mitad de las claves que aciertan un 25 %, y ninguna falsa. Se descartó una versión que dejaba a la clave corregirse: reconocía menos.
-- **Prueba 31:** con las clases verdaderas resuelve 9 de 10 textos; con clases barajadas, ninguno de 10. La medida los separa sin errores. Si la carta no pasa, la forma no dice la clase de esa manera sencilla.
+Ninguna. La tanda 32 a 36 se plantea después de publicar las pruebas 22 a 31.
 
 ## Decisiones
 
@@ -688,7 +775,7 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 
 ## Siguiente paso propuesto
 
-1. **Conseguir una pista de fuera.** Con la carta sola no se ha encontrado la tabla, y en los controles parecidos es lo habitual (pruebas 18 y 21). Sirven dos cosas: la clave de las cartas de 1675, si coincide en una cuarta parte de los signos, u otras cartas cifradas de Ronquillo con la misma tabla.
-   Las dos requieren permiso de descarga.
-2. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. También requiere descargar textos.
-3. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
+1. **Averiguar la clase de los signos.** Es lo que más ayuda sin salir de la carta (prueba 30). Faltan por probar otras relaciones entre forma y clase, con la medida de la prueba 31.
+2. **Conseguir una pista de fuera:** la clave de las cartas de 1675, que ya sabríamos poner a prueba (29), o unos cuatro renglones descifrados en una copia de archivo (22). Requiere permiso de descarga.
+3. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. También requiere descargar textos.
+4. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.

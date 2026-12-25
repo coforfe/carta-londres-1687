@@ -2,14 +2,14 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the enciphered part has been transcribed and twenty-one tests have been run.** A good deal is known about how the table of signs is built, but we have not been able to find it. Nothing has been read or deciphered.
+> **Status: the enciphered part has been transcribed and thirty-one tests have been run.** A good deal is known about how the table of signs is built, but we have not been able to find it. Nothing has been read or deciphered.
 
 **Go to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 21.*
+*Last updated: 25 December 2026, after test 31.*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
 cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
@@ -48,6 +48,27 @@ every external file.
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Tests 22 to 31 · 25 December 2026
+
+![Three lines of cipher with three boxes: "yo" in red, "66" in blue and "252" in green](docs/img/pruebas/022_031_tres_formas.jpg)
+
+*Folio 21r. The three shapes of sign we compared: syllables (red), low numbers (blue) and three-digit numbers (green). Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the marks added.*
+
+**In one sentence:** finding the table does not require knowing what each sign stands for; it would be enough to know what kind each one is (letter, syllable, word or nothing), and we do not know that yet.
+
+- **Knowing the kind is the great help.** In control texts the search goes from getting 5% right to 61%, and to 35% if the kind is known for only half of the signs (test 30).
+- **The shape does not tell it in any simple way.** Supposing that written syllables stand for syllables, low numbers for letters and three-digit numbers for words gives no table (test 31).
+- **There are scattered hints.** Written syllables are used more like syllables than numbers are (test 28), and the numbers seem to have been assigned in some order (test 27).
+- **Four deciphered lines would help a great deal,** for instance in an archive copy: some three quarters of the text would come within reach (test 22).
+- **A similar key would be recognised** almost always if half of its signs are right, and a little less than half of the time if a quarter are (tests 23 and 29).
+- **The letter seems to have few signs without value,** since none stands out (test 26).
+
+**Predictions that failed.** That of test 26, and part of those of tests 22, 28 and 30.
+
+**What cannot be claimed.** What the letter says, nor what kind any particular sign is. The second passage has still not been opened.
 
 ---
 
@@ -149,12 +170,18 @@ cropped and enlarged.*
 | 24 | Do any signs prefer the beginning or the end of the line? | **None seen** |
 | 25 | Do some signs cluster in certain parts of the letter? | **No**; they are spread as in an ordinary text |
 | 26 | Can the signs without value be pointed out? | **None stands out**; there may be few of them |
+| 27 | Are the numbers in order? | **On the whole, yes**, but without much detail: the three-digit ones are all rare, like words in a list |
+| 28 | Can we tell what kind of value each sign has? | **In part**: 21 of 56 frequent signs look like syllables with confidence; the rest are not known |
+| 29 | Is a similar key easier to recognise with a sturdier score? | **Yes, somewhat**: if a quarter of it is right, 46% of the time |
+| 30 | How much would it help to know the kind of value of each sign? | **A great deal**: accuracy goes from 5 to 61% |
+| 31 | If the shape of a sign told its kind, would a table for the letter emerge? | **It does not**, at least with the simplest relation |
 
 ## What comes next
 
-1. Obtain a clue from outside: the key to the letters of 1675, or other enciphered letters by Ronquillo.
-2. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
-3. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
+1. Find out what kind each sign is, by trying other relations between its shape and its value.
+2. Obtain a clue from outside: the key to the letters of 1675, other enciphered letters by Ronquillo, or a deciphered copy, even of a few lines.
+3. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
+4. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
 ## Limits
 
@@ -189,7 +216,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-The first two do not need the photographs. Repeating tests 2 to 21 requires the control texts listed in `datos/PROCEDENCIA.md` and the numba library. The readings themselves were made by a model looking at the images, so no script repeats them.
+The first two do not need the photographs. Repeating tests 2 to 31 requires the control texts listed in `datos/PROCEDENCIA.md` and the numba library; test 28 also needs scikit-learn. The readings themselves were made by a model looking at the images, so no script repeats them.
 
 ## Credits
 

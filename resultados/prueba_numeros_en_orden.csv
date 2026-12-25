@@ -1,0 +1,5 @@
+numeros,distintos,diferencia_entre_vecinos,esperada,p
+todos,58,44.548,62.377,0.0019
+menores de 100,44,39.865,52.025,0.0113
+menores de 100 sin raya,21,20.554,22.61,0.2479
+menores de 100 con raya,23,24.528,28.924,0.1387

@@ -27,7 +27,9 @@ def pagina(n, caja, salida, marcas=(), ancho=1400):
 
 
 AZUL = (30, 90, 190)
+VERDE = (30, 125, 60)
 pagina(25, (1200, 440, 1975, 985), "docs/img/resumen/1_de_claro_a_cifra.jpg", [(1436, 598, 1950, 662, AZUL)])
 ROJO = (190, 40, 40)
 pagina(23, (1270, 45, 1985, 830), "docs/img/pruebas/002_011_grupo_repetido.jpg", [(1470, 60, 1694, 116, ROJO), (1546, 740, 1794, 794, ROJO)])
 pagina(23, (1290, 325, 1985, 505), "docs/img/pruebas/012_021_ce_con_y_sin_raya.jpg", [(1524, 396, 1564, 432, ROJO), (1574, 396, 1614, 432, AZUL)])
+pagina(23, (1290, 375, 1985, 585), "docs/img/pruebas/022_031_tres_formas.jpg", [(1674, 398, 1720, 438, ROJO), (1780, 396, 1816, 428, AZUL), (1914, 400, 1966, 430, VERDE)])
