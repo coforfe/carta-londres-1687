@@ -108,6 +108,11 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 9 | ¿Hay signos distintos que valen lo mismo? | **Sin decidir**; uno y el mismo con raya no lo parecen |
 | 10 | ¿Vale la sílaba por sí misma o por un cambio sencillo? | **Nada que se sostenga**: una tabla pasó el umbral, pero no aguantó la revisión |
 | 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | **Conocer el 10 % de los signos basta** para acertar el 92 % del resto en los controles |
+| 12 | ¿Encuentra el buscador nuevo una tabla para la carta? | **No**: la nota no llega al umbral y las mejores tablas no coinciden entre sí |
+| 13 | ¿Funciona esa tabla en el pasaje reservado? | **No se ha abierto**, porque la 12 no pasó |
+| 14 | ¿Se parece más a castellano, italiano o latín? | **Sin decidir**: gana el castellano, por menos de lo exigido |
+| 15 | ¿Se lee mejor con rayas, sin ellas o con puntos? | **Con rayas y sin puntos**, igual que en la prueba 4 |
+| 16 | ¿Qué dificultad impediría resolverla? | **Las sílabas de tres letras y las palabras enteras**, que nuestro buscador no conoce |
 
 ## Lo siguiente
 

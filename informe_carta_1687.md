@@ -365,27 +365,99 @@ conocidos. Predicción: con una cuarta parte conocida acierta el 50 % o más (P1
 
 **Límite.** Los signos conocidos se dan sin errores, y la tabla de control es de una clase supuesta. Si la de Ronquillo es de otra, los porcentajes no valen.
 
+### Tanda 12 a 16: primer intento de encontrar la tabla
+
+Un buscador nuevo (`analisis/buscador.py`) resuelve sin ayuda parte de los textos de control. Se aplica al pasaje A; el reservado solo se abriría si la nota fuera buena. Valen los límites de las tandas anteriores.
+
+### Prueba 12 · ¿Encuentra el buscador una tabla para la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_buscar_tabla.py` `analisis/cifra_comun.py` `analisis/buscador.py`
+- **Semilla:** 20280012
+- **Orden:** `python3 -I analisis/prueba_buscar_tabla.py . calibrar ; python3 -I analisis/prueba_buscar_tabla.py . comprobar`
+- **Resultados:** `resultados/prueba_buscar_tabla.csv` `resultados/prueba_buscar_tabla_calibracion.csv` `resultados/prueba_buscar_tabla_tablas_control.csv` `resultados/prueba_buscar_tabla_tabla_provisional.csv`
+- **Predicción sellada:** `resultados/prueba_buscar_tabla_prediccion.json`
+
+**Antes de mirar.** Predicción: la nota supera el umbral de −4,23 (P1) y las dos mejores tablas leen igual al menos la mitad del texto (P2). Sellada en `b488752`. Controles: resuelve 10 de 20 textos complejos y 9 superan el umbral;
+ninguno mal resuelto ni barajado lo supera.
+
+**Resultado.** **No la encuentra. P1 y P2 fallan.** La mejor nota de 16 arranques es −4,41, y las dos mejores tablas solo coinciden en el 9 % del texto. La carta queda por encima de sus signos barajados (−4,63), pero
+lejos de los controles resueltos, casi todos entre −3,7 y −4,2. La tabla provisional se guarda para poder repetir la prueba. **No es una lectura y no debe citarse.**
+
+**Límite.** No refuta que sea castellano ni que tenga solución: el buscador tampoco resuelve la mitad de los controles.
+
+### Prueba 13 · ¿Funciona la tabla en el pasaje reservado? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_pasaje_reservado.py` `analisis/cifra_comun.py` `analisis/buscador.py` `analisis/prueba_buscar_tabla.py`
+- **Semilla:** 20280013
+- **Orden:** `python3 -I analisis/prueba_pasaje_reservado.py . calibrar ; python3 -I analisis/prueba_pasaje_reservado.py . comprobar`
+- **Resultados:** `resultados/prueba_pasaje_reservado.csv` `resultados/prueba_pasaje_reservado_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_pasaje_reservado_prediccion.json`
+
+**Antes de mirar.** Solo se abre el pasaje si la prueba 12 supera su umbral. Predicción: si se abre, una ventaja de 1,5 o más (P1). Sellada en `ad27560`. Controles: la alcanzan 9 de 10 tablas buenas y ninguna de 13 malas. La primera versión, descartada
+antes de sellar, daba por buenas 10 de 13 tablas equivocadas.
+
+**Resultado.** **No se ha abierto.** La prueba 12 no superó su umbral. El pasaje B+C sigue sin usar.
+
+**Límite.** La prueba queda pendiente, no fallida.
+
+### Prueba 14 · ¿Se parece más a castellano, italiano o latín? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_lengua.py` `analisis/cifra_comun.py` `analisis/buscador.py`
+- **Semilla:** 20280014
+- **Orden:** `python3 -I analisis/prueba_lengua.py . calibrar ; python3 -I analisis/prueba_lengua.py . comprobar`
+- **Resultados:** `resultados/prueba_lengua.csv` `resultados/prueba_lengua_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_lengua_prediccion.json`
+
+**Antes de mirar.** El buscador trabaja con un modelo de cada lengua, los tres de igual tamaño. Predicción: gana el castellano (P1) con una ventaja de 0,048 o más (P2). Sellada en `9700002`. Controles: acierta 14 de 15, y 13 con esa ventaja.
+
+**Resultado.** **Sin decidir.** Gana el castellano (0,252) sobre el latín (0,236) y el italiano (0,231), pero por 0,016, menos de lo exigido. P1 se cumple; P2 falla.
+
+**Límite.** Cuando el buscador no resuelve un texto, tampoco distingue bien su lengua.
+
+### Prueba 15 · ¿Se lee mejor con rayas, sin ellas o con puntos? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_forma_de_anotar.py` `analisis/cifra_comun.py` `analisis/buscador.py`
+- **Semilla:** 20280015
+- **Orden:** `python3 -I analisis/prueba_forma_de_anotar.py . calibrar ; python3 -I analisis/prueba_forma_de_anotar.py . comprobar`
+- **Resultados:** `resultados/prueba_forma_de_anotar.csv` `resultados/prueba_forma_de_anotar_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_forma_de_anotar_prediccion.json`
+
+**Antes de mirar.** Juntar signos distintos, o partir los que son el mismo, empeora la búsqueda. Predicción: con raya mejora más que sin raya (P1) y más que con raya y punto (P2). Sellada en `808c350`. Controles: 7 de 8 en cada comparación.
+
+**Resultado.** **Gana la anotación con rayas y sin puntos.** Mejora 0,302, frente a 0,250 sin rayas y 0,201 con rayas y puntos. P1 y P2 se cumplen. Es un camino distinto del de la prueba 4 y llega a lo mismo.
+
+**Límite.** Es un indicio: con ocho controles, 7 de 8 no es mucho, y las diferencias son pequeñas.
+
+### Prueba 16 · ¿Qué dificultad impediría resolverla? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_dificultades.py` `analisis/cifra_comun.py` `analisis/buscador.py`
+- **Semilla:** 20280016
+- **Orden:** `python3 -I analisis/prueba_dificultades.py . calibrar ; python3 -I analisis/prueba_dificultades.py . comprobar`
+- **Resultados:** `resultados/prueba_dificultades.csv` `resultados/prueba_dificultades_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_dificultades_prediccion.json`
+
+**Antes de mirar.** Solo textos de control; la carta no se toca. Predicción: sin dificultad añadida se resuelve al menos la mitad (P1), lo que más estorba son las sílabas de tres letras (P2) y un 6 % de errores de lectura estorba menos que lo demás
+(P3). Sellada en `a023932`.
+
+**Resultado.**
+
+| Dificultad añadida | Resueltos de 8 | Acierto mediano |
+|:---|:---:|:---:|
+| Ninguna | 4 | 67 % |
+| Sílabas de tres letras | 0 | 2 % |
+| 400 palabras enteras | 0 | 11 % |
+| 12 % de nulos | 1 | 34 % |
+| 6 % de errores de lectura | 4 | 55 % |
+
+- P1 y P3 se cumplen. P2, a medias: las sílabas de tres letras dan el peor acierto, pero empatan a cero con las palabras enteras.
+- **La pista:** el buscador solo conoce letras y sílabas de dos. Si la tabla tiene «bra», «con» o muchas palabras, no puede encontrarla, por buena que sea la transcripción. Las tablas de este tipo solían tener esas casillas (NO VERIFICADO para esta carta).
+- Los errores de lectura no explican el fracaso, salvo que sean muchos más del 6 %.
+
+**Límite.** Ocho textos por caso. Las dificultades se prueban de una en una; la tabla real puede juntar varias.
+
 ## Pruebas preparadas
 
-Tanda 12 a 16, planteada el 2026-12-25. Scripts escritos, controles calibrados y predicciones selladas. **Aún no se ha mirado el resultado en la carta.**
-
-**La idea general.** Hay un buscador nuevo que resuelve sin ayuda parte de los textos de control. Se aplica al pasaje A y, solo si la nota es buena, se comprueba la tabla en el pasaje reservado.
-
-| N.º | Pregunta | Qué se mide | Predicción | Qué cuenta como éxito |
-|:---:|:---|:---|:---|:---|
-| 12 | ¿Encuentra el buscador una tabla para la carta? | El parecido a castellano de lo que sale | Sí | Una nota mejor que −4,23 |
-| 13 | ¿Funciona esa tabla en el pasaje reservado? | Lo mismo en B+C, sin tocar la tabla | Sí, si se llega a abrir | Una ventaja de 1,5 sobre repartir los valores |
-| 14 | ¿Castellano, italiano o latín? | Con qué lengua mejora más el texto | Castellano | Ganar por 0,048 o más |
-| 15 | ¿Se lee mejor con rayas, sin ellas o con puntos? | Con qué forma de anotar mejora más | Con rayas y sin puntos | Ganar; los controles aciertan 7 de 8 |
-| 16 | ¿Qué dificultad impediría resolverla? | Controles con una dificultad añadida; la carta no se toca | Lo que más estorba son las sílabas de tres letras | — |
-
-**Qué dicen los controles** (sin la carta):
-
-- **Prueba 12:** resuelve 10 de 20 textos complejos, y 9 de ellos superan el umbral. Ningún texto barajado ni mal resuelto lo supera. En la clase S2, con menos de 165 signos distintos resuelve 7 de 8; la carta tiene 147. No superar el
-  umbral no refutaría nada por sí solo.
-- **Prueba 13:** alcanzan la ventaja 9 de 10 tablas buenas y ninguna de 13 malas. **Se rediseñó antes de sellarla:** la primera versión daba por buenas 10 de 13 tablas equivocadas. El umbral se fijó mirando estos mismos controles.
-- **Prueba 14:** acierta la lengua en 14 de 15 controles, y en 13 con la ventaja mínima.
-- **Prueba 15:** la forma verdadera gana en 7 de 8 controles, tanto a juntar signos como a partirlos. Con menos búsqueda eran 6 de 8, por debajo de lo exigido, y se aumentó el esfuerzo antes de sellar.
+PENDIENTE17
 
 ## Decisiones
 
@@ -395,12 +467,13 @@ Tanda 12 a 16, planteada el 2026-12-25. Scripts escritos, controles calibrados y
 | 2026-12-25 | No relanzar las lecturas cortadas por el filtro | Sería esquivar un control de seguridad |
 | 2026-12-25 | Marcha automática: cinco pruebas, 10 minutos de espera; a GitHub cada diez | Lo pidió la persona usuaria |
 | 2026-12-25 | No gastar el pasaje B+C en la tabla que salió mejor en la prueba 10 | No aguanta la revisión; el pasaje reservado sirve una sola vez |
+| 2026-12-25 | El pasaje B+C sigue cerrado | La prueba 12 no superó su umbral |
 | 2026-12-25 | No resolver aún los siete desacuerdos | Conviene hacerlo con la segunda lectura completa y el protocolo corregido |
 
 La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y aquí se ha hecho.
 
 ## Siguiente paso propuesto
 
-1. **Mejorar el buscador** hasta que resuelva los textos de control sin ayuda. Solo entonces se aplicará al pasaje A, y lo que salga se comprobará en B+C.
+1. **Enseñar al buscador sílabas de tres letras y palabras enteras**, comprobarlo con los controles que hoy no resuelve y volver a intentarlo con el pasaje A.
 2. **Decidir si se descarga la clave de 1675.** Requiere permiso. La prueba 11 le da más valor: bastaría con que compartiera una décima parte de los signos.
 3. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos con la versión 2 del protocolo.

@@ -1,0 +1,6 @@
+dificultad,muestras,resueltos,acierto_mediano,nota_mediana
+ninguna,8,4,0.667,-4.25
+sílabas de tres letras,8,0,0.017,-4.554
+400 palabras enteras,8,0,0.114,-4.546
+12 % de nulos,8,1,0.335,-4.493
+6 % de errores de lectura,8,4,0.548,-4.373

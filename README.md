@@ -108,6 +108,11 @@ cropped and enlarged.*
 | 9 | Are there different signs with the same value? | **Undecided**; a sign and the same one with a bar do not seem to be |
 | 10 | Does a syllable stand for itself, or for a simple change? | **Nothing that holds up**: one table passed the threshold but did not survive review |
 | 11 | What would help more, more letters or part of the table? | **Knowing 10% of the signs is enough** to get 92% of the rest right in the controls |
+| 12 | Does the new search find a table for the letter? | **No**: the score falls short of the threshold and the best tables disagree with each other |
+| 13 | Does that table work on the reserved passage? | **Not opened**, because test 12 did not pass |
+| 14 | Is it closer to Spanish, Italian or Latin? | **Undecided**: Spanish comes first, by less than required |
+| 15 | Does it read better with bars, without them or with dots? | **With bars and without dots**, as in test 4 |
+| 16 | What difficulty would prevent solving it? | **Three-letter syllables and whole words**, which our search does not know |
 
 ## What comes next
 
