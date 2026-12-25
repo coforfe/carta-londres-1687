@@ -47,3 +47,5 @@ prueba	archivo	sha256	fecha	sellado
 23	resultados/prueba_reconocer_clave_al_registrar.py.txt	78c7a23a1b3753bf4a692439fa54f4b9e3644bf0d65869f289408a2e6b380865	2026-12-25T09:17:28+01:00	commit local propio, antes de comprobar
 24	resultados/prueba_extremos_renglon_prediccion.json	62a1b7493748d7c010d4c187727f9c99302ca5d2497f78401eebff22cfcd1c90	2026-12-25T09:17:29+01:00	commit local propio, antes de comprobar
 24	resultados/prueba_extremos_renglon_al_registrar.py.txt	4dd7010ee2342a3f7beb43475cce00415304bdaebdc6989c52b9ff43d9d55a02	2026-12-25T09:17:29+01:00	commit local propio, antes de comprobar
+25	resultados/prueba_amontonados_prediccion.json	da25f48bb85074f2b33342714e5fd6249c1a433ad275de7db45f6792b37ac364	2026-12-25T09:17:29+01:00	commit local propio, antes de comprobar
+25	resultados/prueba_amontonados_al_registrar.py.txt	de26ad27042626d73b056c1c76a897a7d4e1559dcc43bf59281c6d6459f8db8e	2026-12-25T09:17:29+01:00	commit local propio, antes de comprobar

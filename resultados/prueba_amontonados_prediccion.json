@@ -1,0 +1,14 @@
+{
+ "prueba": 25,
+ "medida_principal": "amontonamiento medio de los signos que salen 5 veces o más",
+ "limites_normales": [
+  -0.2753,
+  0.3934
+ ],
+ "P1": "la carta está dentro de lo normal en 200 textos de control",
+ "P2": "dos signos o menos se amontonan con p <= 0,01",
+ "refuta": "P1: quedar fuera de los límites",
+ "lectura": "los signos amontonados son candidatos a nombres o palabras, no lecturas",
+ "ya_visto": "no se ha mirado cómo se reparten los signos por páginas",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
