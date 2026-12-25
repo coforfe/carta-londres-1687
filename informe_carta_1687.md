@@ -458,28 +458,104 @@ antes de sellar, daba por buenas 10 de 13 tablas equivocadas.
 
 **Límite.** Ocho textos por caso. Las dificultades se prueban de una en una; la tabla real puede juntar varias.
 
+### Tanda 17 a 21: qué clase de tabla es y qué haría falta para leerla
+
+Las pruebas 17 y 21 usan el pasaje A, lector 1. Las 18 a 20 son solo controles, hechos con las tablas que la 17 encontró más parecidas a la carta. El pasaje B+C sigue sin abrir.
+
+### Prueba 17 · ¿Qué tablas dan un reparto de signos como el de la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_tablas_compatibles.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280017
+- **Orden:** `python3 -I analisis/prueba_tablas_compatibles.py . calibrar ; python3 -I analisis/prueba_tablas_compatibles.py . comprobar`
+- **Resultados:** `resultados/prueba_tablas_compatibles.csv` `resultados/prueba_tablas_compatibles_calibracion.csv` `resultados/prueba_tablas_compatibles_simuladas.csv` `resultados/prueba_tablas_compatibles_aceptadas.csv`
+- **Predicción sellada:** `resultados/prueba_tablas_compatibles_prediccion.json`
+
+**Antes de mirar.** Se fabrican 8.000 textos con tablas de toda clase y se miran las 160 más parecidas a la carta en siete rasgos. Predicción: no se podrá decidir si hay sílabas de tres letras (P1), dos variantes por letra o menos (P2) y la carta no es
+rara entre las simuladas (P3). Sellada en `b618ac2`. Controles: cuando dice con seguridad si hay sílabas de tres letras, acierta el 97 %.
+
+**Resultado.** **Letras, sílabas de dos y bastantes palabras enteras.** P1 falla, porque sí se puede decidir; P2 y P3 se cumplen.
+
+| Rasgo de la tabla | Valor más probable | Intervalo del 90 % |
+|:---|:---:|:---:|
+| Probabilidad de que tenga sílabas de tres letras | 4 % | — |
+| Palabras enteras en la lista | 127 | 12 a 308 |
+| Variantes por letra, como máximo | 2 | 1 a 4 |
+| Sílabas con dos signos | 18 % | 2 a 51 % |
+| Nulos | 5,7 % | 0,8 a 9,7 % |
+
+**Límite.** Vale para tablas hechas como las simuladas. Los intervalos son anchos: solo lo de las sílabas de tres letras queda claro.
+
+### Prueba 18 · Con una tabla como la de la carta, ¿es la verdadera la que mejor suena? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_identificable.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py` `analisis/buscador.py`
+- **Semilla:** 20280018
+- **Orden:** `python3 -I analisis/prueba_identificable.py . calibrar ; python3 -I analisis/prueba_identificable.py . comprobar`
+- **Resultados:** `resultados/prueba_identificable.csv` `resultados/prueba_identificable_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_identificable_prediccion.json`
+
+**Antes de mirar.** Si una tabla falsa puntúa mejor que la verdadera, buscar más no sirve. Predicción: pasa en más de la mitad de los controles (P1) y el acierto mediano no llega al 50 % (P2). Sellada en `fdb7023`.
+
+**Resultado.** **Pocas veces.** En 10 de 14 controles gana una tabla falsa. El acierto mediano, con el mejor de los dos buscadores, es del 24 %; solo 3 de 14 se resuelven bien. P1 y P2 se cumplen.
+
+- Los controles sin resolver dan notas de −4,25 a −4,46 con el buscador sencillo. La carta dio −4,41: es lo normal en una tabla de este tipo.
+- Los que se resuelven tienen dos o tres variantes por letra y pocos nulos o pocas palabras. No se ve una regla más clara con 14 casos.
+
+**Límite.** El 10 de 14 es un mínimo: en los otros cuatro la búsqueda pudo no dar con una falsa mejor. En uno de los diez, el buscador sencillo sí acertó el 73 %. «Mejor suena» depende del modelo de lengua, ajustado con el *Quijote*. Uno mejor, o con textos de la época y del género, podría inclinar la balanza.
+
+### Prueba 19 · ¿Qué parte de la tabla habría que conocer para leer el resto? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_parte_conocida.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280019
+- **Orden:** `python3 -I analisis/prueba_parte_conocida.py . calibrar ; python3 -I analisis/prueba_parte_conocida.py . comprobar`
+- **Resultados:** `resultados/prueba_parte_conocida.csv` `resultados/prueba_parte_conocida_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_parte_conocida_prediccion.json`
+
+**Antes de mirar.** Es la pregunta de la prueba 11 con controles a la medida de la carta. Predicción: con el 10 % conocido no llega al 50 % de acierto (P1); con el 25 %, sí (P2). Sellada en `aedf128`.
+
+**Resultado.** **Una cuarta parte.** P1 y P2 se cumplen.
+
+| Parte conocida | Acierto mediano en el resto | Peor y mejor caso |
+|:---:|:---:|:---:|
+| 10 % | 40 % | 16 a 63 % |
+| 25 % | 70 % | 43 a 82 % |
+| 50 % | 74 % | 53 a 85 % |
+
+**Corrige la prueba 11,** que con tablas más sencillas daba un 92 % con solo el 10 % conocido.
+
+**Límite.** Supone que lo conocido es cierto y está repartido al azar. Una clave de otra época podría coincidir solo en apariencia.
+
+### Prueba 20 · ¿Cuántos signos harían falta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_cuantos_signos.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280020
+- **Orden:** `python3 -I analisis/prueba_cuantos_signos.py . calibrar ; python3 -I analisis/prueba_cuantos_signos.py . comprobar`
+- **Resultados:** `resultados/prueba_cuantos_signos.csv` `resultados/prueba_cuantos_signos_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_cuantos_signos_prediccion.json`
+
+**Antes de mirar.** Controles a la medida de la carta con más texto. Predicción: con 5.000 signos la tabla verdadera es la que mejor suena en 6 de 8 o más (P1), y con 2.000 en menos (P2). Sellada en `014c3e1`.
+
+**Resultado.** **Sin respuesta firme, aunque P1 y P2 se cumplen.** Con 2.000 signos la verdadera supera a la encontrada en 6 de 8 controles, y con 5.000 en los 8. La carta entera tiene 1.163.
+
+**Límite.** La búsqueda se quedó muy corta: con 5.000 signos sus notas rondan −5,1 y las verdaderas van de −4,2 a −5,0, y nunca acierta más del 25 %. Que no hallara una tabla falsa mejor no prueba que no la haya. El resultado apunta a que
+más texto ayuda, pero no permite dar una cifra. Con más cartas habría que mejorar antes el buscador.
+
+### Prueba 21 · Con seis veces más búsqueda, ¿sale una tabla para la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_mas_esfuerzo.py` `analisis/cifra_comun.py` `analisis/buscador.py` `analisis/prueba_buscar_tabla.py`
+- **Semilla:** 20280021
+- **Orden:** `python3 -I analisis/prueba_mas_esfuerzo.py . calibrar ; python3 -I analisis/prueba_mas_esfuerzo.py . comprobar`
+- **Resultados:** `resultados/prueba_mas_esfuerzo.csv` `resultados/prueba_mas_esfuerzo_calibracion.csv` `resultados/prueba_mas_esfuerzo_tabla_provisional.csv`
+- **Predicción sellada:** `resultados/prueba_mas_esfuerzo_prediccion.json`
+
+**Antes de mirar.** El buscador sencillo, con 48 arranques y el doble de pasos. Predicción: la carta tampoco supera el umbral de −4,23 (P1). Sellada en `7a403d5`. Controles: resuelve 3 de los 4 textos que la prueba 12 no pudo.
+
+**Resultado.** **Tampoco.** La nota sube de −4,41 a −4,39 y las dos mejores tablas solo coinciden en el 1,5 % del texto. P1 se cumple. La tabla provisional **no es una lectura y no debe citarse.**
+
+**Límite.** La predicción decía que un fracaso apuntaría a una tabla con algo más que letras y sílabas de dos. Eso encaja con las palabras enteras y los nulos que estima la prueba 17, pero no lo demuestra.
+
 ## Pruebas preparadas
 
-Tanda 17 a 21, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
-
-**La idea general.** Antes de seguir buscando hay que saber qué clase de tabla tiene la carta, porque de eso depende todo: si se puede resolver con lo que hay, si ayudaría la clave de 1675 y cuántas cartas más harían falta. Los controles de las
-pruebas 18 a 20 son a la medida de la carta: usan las tablas que encuentre la 17.
-
-| N.º | Pregunta | Qué se mide | Predicción |
-|:---:|:---|:---|:---|
-| 17 | ¿Qué tablas dan un reparto de signos como el de la carta? | Las 160 más parecidas de 8.000 tablas inventadas | No se podrá decidir si hay sílabas de tres letras; pocas variantes por letra |
-| 18 | Con una tabla así, ¿es la verdadera la que mejor suena? | Si alguna tabla falsa puntúa mejor, en 14 controles | En más de la mitad gana una falsa |
-| 19 | ¿Qué parte de la tabla habría que conocer? | Aciertos con el 10, 25 y 50 % conocido | El 10 % no basta; el 25 %, sí |
-| 20 | ¿Cuántos signos harían falta? | Si gana la tabla verdadera con 2.000 y 5.000 signos | Con 5.000, casi siempre |
-| 21 | Con seis veces más búsqueda, ¿sale una tabla para la carta? | La nota frente al umbral de la prueba 12 | Tampoco |
-
-**Qué dicen los controles** (sin la carta):
-
-- **Prueba 17:** cuando dice con seguridad si hay sílabas de tres letras, acierta el 97 %; lo dice así en el 74 % de los casos. Los intervalos del 90 % contienen el valor verdadero entre el 89 y el 99 % de las veces.
-- **Pruebas 18 a 20:** solo se ha ensayado que funcionan. Dependen de la 17 y se hacen enteras después.
-- **Prueba 21:** resuelve 3 de los 4 textos que la prueba 12 dejó sin resolver, y el barajado sigue sin pasar. Si la carta no pasa, apunta a que su tabla no es de letras y sílabas de dos.
-
-Se descartó una versión de la prueba 21 con un buscador que conoce sílabas de tres letras: con 865 signos no encontraba una tabla estable en ningún control, así que su resultado no habría dicho nada de la carta.
+Ninguna. La tanda 22 a 26 se plantea después de publicar las pruebas 12 a 21.
 
 ## Decisiones
 
@@ -496,6 +572,7 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 
 ## Siguiente paso propuesto
 
-1. **Enseñar al buscador sílabas de tres letras y palabras enteras**, comprobarlo con los controles que hoy no resuelve y volver a intentarlo con el pasaje A.
-2. **Decidir si se descarga la clave de 1675.** Requiere permiso. La prueba 11 le da más valor: bastaría con que compartiera una décima parte de los signos.
-3. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos con la versión 2 del protocolo.
+1. **Conseguir una pista de fuera.** Con la carta sola no se ha encontrado la tabla, y en los controles parecidos es lo habitual (pruebas 18 y 21). Sirven dos cosas: la clave de las cartas de 1675, si coincide en una cuarta parte de los signos, u otras cartas cifradas de Ronquillo con la misma tabla.
+   Las dos requieren permiso de descarga.
+2. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. También requiere descargar textos.
+3. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.

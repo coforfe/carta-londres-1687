@@ -2,14 +2,14 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the enciphered part has been transcribed and eleven tests have been run.** A good deal is known about how the table of signs is built, but nothing has been read or deciphered.
+> **Status: the enciphered part has been transcribed and twenty-one tests have been run.** A good deal is known about how the table of signs is built, but we have not been able to find it. Nothing has been read or deciphered.
 
 **Go to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 11.*
+*Last updated: 25 December 2026, after test 21.*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
 cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
@@ -28,7 +28,8 @@ CC BY 4.0; cropped, with the mark added.*
 - **They mix syllables, numbers and single signs**, in a clear hand. Many carry a bar, which seems to be part of the sign.
 - **They can be transcribed repeatably.** Two independent readings agree on 98.6% of the signs, in the 40 lines where they could be compared (test 1).
 - **It behaves like real text**, written with a single table throughout the first passage: groups of signs repeat like words (tests 3 and 5).
-- **It looks like a complex syllabic table**, with repeated letters, words and nulls. It uses 147 different signs in the first passage (test 2).
+- **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, almost certainly without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
+- **Finding such a table from this letter alone is hard:** in 10 of 14 controls, some false table sounds better than the true one (test 18).
 - **The bar changes the sign** and is not a deletion (test 4).
 - **The shape of a sign does not tell what it is for:** syllables and numbers do not seem to play different roles (test 8).
 - **The letter does not carry a written solution** on the pages seen.
@@ -36,8 +37,8 @@ CC BY 4.0; cropped, with the mark added.*
 ### What we do not know
 
 - **What it says.** No table tried gives a reading that holds up.
-- **Whether the key to other Ronquillo letters** from 1675, published by another researcher, works here. In control texts,
-  knowing one tenth of the signs is enough to find almost all the others (test 11).
+- **Whether the key to other Ronquillo letters** from 1675, published by another researcher, works here. In control texts
+  similar to the letter, knowing a quarter of the signs makes it possible to get 70% of the others right (test 19).
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
 
 It is a sister project of the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the
@@ -47,6 +48,31 @@ every external file.
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Tests 12 to 21 · 25 December 2026
+
+![Three lines of cipher; in the middle one, a red box marks "ce" with a bar and a blue one, right beside it, "ce" without it](docs/img/pruebas/012_021_ce_con_y_sin_raya.jpg)
+
+*Folio 21r. In red, "ce" with a bar; in blue, "ce" without it. They are two different signs, and the letter reads better when they are noted separately. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the
+marks added.*
+
+**In one sentence:** we now know what kind of table the letter seems to have, and also why it is so hard to find it from this letter alone.
+
+- **The table seems to consist of letters, two-letter syllables and a good number of whole words.** It is very unlikely to have three-letter syllables such as "bra" or "con" (test 17).
+- **No table that holds up has emerged,** not even with six times more searching (tests 12 and 21).
+- **That is usual with a table of this kind.** In 10 of 14 control texts, some false table sounds better than the true one, and only 3 are solved (test 18).
+- **What would help most is a clue from outside.** Knowing a quarter of the table makes it possible to get 70% of the rest right (test 19). Having more letters should help too, but our search cannot yet make use of them
+  (test 20).
+- **The second passage has still not been opened** (test 13).
+
+**Correction.** In the previous publication we said that knowing 10% of the signs was enough, and that there were reasons to think the letter could be solved. That was too optimistic: it held for simpler tables. With tables like the
+letter's, 10% gives 40% of the rest right, and 25% gives 70%.
+
+**Predictions that failed.** Those of tests 12 and 17, and part of tests 14 and 16.
+
+**What cannot be claimed.** What the letter says, nor that it is in Spanish: Spanish comes first, but by less than required (test 14). The control tables are invented and their Spanish is that of *Don Quixote*.
 
 ---
 
@@ -107,17 +133,22 @@ cropped and enlarged.*
 | 8 | Do syllables, numbers and letters play different roles? | **Not that we can see**, against our prediction |
 | 9 | Are there different signs with the same value? | **Undecided**; a sign and the same one with a bar do not seem to be |
 | 10 | Does a syllable stand for itself, or for a simple change? | **Nothing that holds up**: one table passed the threshold but did not survive review |
-| 11 | What would help more, more letters or part of the table? | **Knowing 10% of the signs is enough** to get 92% of the rest right in the controls |
+| 11 | What would help more, more letters or part of the table? | **Knowing 10% of the signs is enough** to get 92% of the rest right, but only with simple tables; test 19 corrects this |
 | 12 | Does the new search find a table for the letter? | **No**: the score falls short of the threshold and the best tables disagree with each other |
 | 13 | Does that table work on the reserved passage? | **Not opened**, because test 12 did not pass |
 | 14 | Is it closer to Spanish, Italian or Latin? | **Undecided**: Spanish comes first, by less than required |
 | 15 | Does it read better with bars, without them or with dots? | **With bars and without dots**, as in test 4 |
 | 16 | What difficulty would prevent solving it? | **Three-letter syllables and whole words**, which our search does not know |
+| 17 | Which tables give a spread of signs like that of the letter? | **Letters, two-letter syllables and some 127 whole words**, with a wide margin; three-letter syllables, almost certainly not |
+| 18 | With a table like the letter's, does the true one sound best? | **Seldom**: a false one wins in 10 of 14 controls |
+| 19 | How much of the table would have to be known to read the rest? | **A quarter**, to get 70% of the rest right |
+| 20 | How many signs would be needed? | **No firm answer**: with 5,000 no better false table appeared, but the search did not find the true one either |
+| 21 | With six times more searching, does a table for the letter emerge? | **No, again** |
 
 ## What comes next
 
-1. Improve the search until it solves the control texts without help. Only then will it be applied to the first passage.
-2. Check any resulting table on the second passage, which is still set aside.
+1. Obtain a clue from outside: the key to the letters of 1675, or other enciphered letters by Ronquillo.
+2. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
 3. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
 ## Limits
@@ -153,7 +184,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-The first two do not need the photographs. Repeating tests 2 to 11 requires the control text listed in `datos/PROCEDENCIA.md` and the numba library. The readings themselves were made by a model looking at the images, so no script repeats them.
+The first two do not need the photographs. Repeating tests 2 to 21 requires the control texts listed in `datos/PROCEDENCIA.md` and the numba library. The readings themselves were made by a model looking at the images, so no script repeats them.
 
 ## Credits
 

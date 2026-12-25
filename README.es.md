@@ -2,14 +2,14 @@
 
 [English](README.md) · **Español**
 
-> **Estado: transcrita la parte cifrada y hechas once pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero nada está leído ni descifrado.
+> **Estado: transcrita la parte cifrada y hechas veintiuna pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero no hemos podido encontrarla. Nada está leído ni descifrado.
 
 **Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 11.*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 21.*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
 escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
@@ -28,7 +28,8 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 - **Mezcla sílabas, números y signos sueltos**, con letra clara. Muchos llevan una raya encima, que parece formar parte del signo.
 - **Se puede transcribir de forma repetible.** Dos lecturas independientes coinciden en el 98,6 % de los signos, en las 40 líneas donde se han podido comparar (prueba 1).
 - **Se comporta como un texto de verdad**, escrito con una sola tabla en todo el primer pasaje: hay grupos de signos que se repiten como palabras (pruebas 3 y 5).
-- **Se parece a una tabla de sílabas compleja**, con letras repetidas, palabras y nulos. Usa 147 signos distintos en el primer pasaje (prueba 2).
+- **Su tabla parece de letras, sílabas de dos y bastantes palabras enteras**, casi seguro sin sílabas de tres letras. Usa 147 signos distintos en el primer pasaje (pruebas 2 y 17).
+- **Con esta carta sola es difícil encontrar una tabla así:** en 10 de 14 controles, alguna tabla falsa suena mejor que la verdadera (prueba 18).
 - **La raya cambia el signo** y no es una tachadura (prueba 4).
 - **La forma del signo no dice para qué sirve:** no se ve que sílabas y números hagan papeles distintos (prueba 8).
 - **La carta no trae la solución escrita** en las páginas vistas.
@@ -36,8 +37,8 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 ### Lo que no sabemos
 
 - **Qué dice.** Ninguna tabla probada da una lectura que se sostenga.
-- **Si sirve la clave de otras cartas de Ronquillo** de 1675, publicada por otro investigador. En textos de control, conocer una décima parte de los
-  signos basta para encontrar casi todos los demás (prueba 11).
+- **Si sirve la clave de otras cartas de Ronquillo** de 1675, publicada por otro investigador. En textos de control parecidos
+  a la carta, conocer una cuarta parte de los signos permite acertar el 70 % de los demás (prueba 19).
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y del
@@ -47,6 +48,31 @@ cada archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 12 a 21 · 25 de diciembre de 2026
+
+![Tres líneas de cifra; en la del centro, un recuadro rojo marca «ce» con raya y otro azul, justo al lado, «ce» sin raya](docs/img/pruebas/012_021_ce_con_y_sin_raya.jpg)
+
+*Folio 21r. En rojo, «ce» con raya; en azul, «ce» sin ella. Son dos signos distintos, y la carta se lee mejor anotándolos por separado. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con las marcas
+añadidas.*
+
+**En una frase:** ya sabemos qué clase de tabla parece tener la carta, y también por qué cuesta tanto encontrarla con esta carta sola.
+
+- **La tabla parece de letras, sílabas de dos y bastantes palabras enteras.** Es muy poco probable que tenga sílabas de tres letras, como «bra» o «con» (prueba 17).
+- **No ha salido ninguna tabla que se sostenga,** ni con seis veces más búsqueda (pruebas 12 y 21).
+- **Es lo habitual con una tabla así.** En 10 de 14 textos de control, alguna tabla falsa suena mejor que la verdadera, y solo se resuelven 3 (prueba 18).
+- **Lo que más ayudaría es una pista de fuera.** Conocer una cuarta parte de la tabla permite acertar el 70 % del resto (prueba 19). Tener más cartas también debería ayudar, pero nuestro buscador aún no sabe aprovecharlas
+  (prueba 20).
+- **El segundo pasaje sigue sin abrir** (prueba 13).
+
+**Corrección.** En la publicación anterior dijimos que conocer el 10 % de los signos bastaba, y que había motivos para pensar que la carta se podía resolver. Era demasiado optimista: valía para tablas más sencillas. Con tablas como la de
+la carta, un 10 % da un acierto del 40 %, y un 25 %, del 70 %.
+
+**Predicciones que fallaron.** Las de las pruebas 12 y 17, y parte de las pruebas 14 y 16.
+
+**Lo que no se puede afirmar.** Qué dice la carta, ni que esté en castellano: gana, pero por menos de lo exigido (prueba 14). Las tablas de control son inventadas y su castellano es el del *Quijote*.
 
 ---
 
@@ -107,17 +133,22 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 8 | ¿Hacen papeles distintos las sílabas, los números y las letras? | **No se ve**, contra lo previsto |
 | 9 | ¿Hay signos distintos que valen lo mismo? | **Sin decidir**; uno y el mismo con raya no lo parecen |
 | 10 | ¿Vale la sílaba por sí misma o por un cambio sencillo? | **Nada que se sostenga**: una tabla pasó el umbral, pero no aguantó la revisión |
-| 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | **Conocer el 10 % de los signos basta** para acertar el 92 % del resto en los controles |
+| 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | **Conocer el 10 % de los signos basta** para acertar el 92 % del resto, pero solo en tablas sencillas; la prueba 19 lo corrige |
 | 12 | ¿Encuentra el buscador nuevo una tabla para la carta? | **No**: la nota no llega al umbral y las mejores tablas no coinciden entre sí |
 | 13 | ¿Funciona esa tabla en el pasaje reservado? | **No se ha abierto**, porque la 12 no pasó |
 | 14 | ¿Se parece más a castellano, italiano o latín? | **Sin decidir**: gana el castellano, por menos de lo exigido |
 | 15 | ¿Se lee mejor con rayas, sin ellas o con puntos? | **Con rayas y sin puntos**, igual que en la prueba 4 |
 | 16 | ¿Qué dificultad impediría resolverla? | **Las sílabas de tres letras y las palabras enteras**, que nuestro buscador no conoce |
+| 17 | ¿Qué tablas dan un reparto de signos como el de la carta? | **Letras, sílabas de dos y unas 127 palabras enteras**, con mucho margen; sílabas de tres letras, casi seguro que no |
+| 18 | Con una tabla como la de la carta, ¿es la verdadera la que mejor suena? | **Pocas veces**: en 10 de 14 controles gana una falsa |
+| 19 | ¿Qué parte de la tabla habría que conocer para leer el resto? | **Una cuarta parte**, para acertar el 70 % de lo demás |
+| 20 | ¿Cuántos signos harían falta? | **Sin respuesta firme**: con 5.000 no apareció ninguna tabla falsa mejor, pero el buscador tampoco encontró la verdadera |
+| 21 | Con seis veces más búsqueda, ¿sale una tabla para la carta? | **Tampoco** |
 
 ## Lo siguiente
 
-1. Mejorar el buscador hasta que resuelva los textos de control sin ayuda. Solo entonces se aplicará al primer pasaje.
-2. Comprobar en el segundo pasaje, que sigue reservado, cualquier tabla que salga.
+1. Conseguir una pista de fuera: la clave de las cartas de 1675 u otras cartas cifradas de Ronquillo.
+2. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
 3. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
 ## Límites
@@ -151,7 +182,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 11 hace falta el texto de control, indicado en `datos/PROCEDENCIA.md`, y la biblioteca numba. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
+Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 21 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
 
 ## Créditos
 
