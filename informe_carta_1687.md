@@ -555,7 +555,25 @@ más texto ayuda, pero no permite dar una cifra. Con más cartas habría que mej
 
 ## Pruebas preparadas
 
-Ninguna. La tanda 22 a 26 se plantea después de publicar las pruebas 12 a 21.
+Tanda 22 a 26, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
+
+**La idea general.** Se deja de buscar la tabla a ciegas. En ensayos con cinco controles como la carta, cambiar el inventario del buscador (con o sin nulos, con 0, 60 o 200 palabras) no pasó del 23 % de acierto. Quedan dos caminos: saber qué pista
+de fuera serviría (22 y 23) y sacar de la propia carta lo que no necesita la tabla (24 a 26).
+
+| N.º | Pregunta | Qué se mide | Predicción |
+|:---:|:---|:---|:---|
+| 22 | ¿Cuánto texto descifrado haría falta para leer el resto? | Aciertos si se conoce un trozo de 13, 50, 100 o 200 signos | Un renglón no basta; unos ocho, sí |
+| 23 | ¿Sabríamos reconocer una clave parecida, como quizá la de 1675? | Si su nota supera al azar cuando acierta el 0, 5, 10, 25 o 50 % | Con el 25 %, menos de la mitad de las veces; con el 50 %, casi siempre |
+| 24 | ¿Hay signos que prefieran el principio o el final del renglón? | Renglones que empiezan o acaban igual, frente a otros cortes | No |
+| 25 | ¿Se amontonan algunos signos en ciertas partes de la carta? | Reparto de cada signo frecuente en diez trozos | Lo normal en castellano; dos signos o menos |
+| 26 | ¿Se pueden señalar los signos sin valor? | Repeticiones que aparecen al quitar cada signo | Al menos uno queda señalado |
+
+**Qué dicen los controles** (sin la carta):
+
+- **Pruebas 22 y 23:** solo se ha ensayado que funcionan.
+- **Prueba 24:** detecta bien el relleno de final de renglón solo si es abundante: el 64 % de las veces cuando lo lleva un 30 % de los renglones, y el 15 % cuando lo lleva un 20 %. Un «no» no descarta poco relleno.
+- **Prueba 25:** los límites normales van de −0,28 a 0,39. En un control corriente no se amontona ningún signo.
+- **Prueba 26:** es la más prometedora. En 60 textos no usados para fijar la regla, el 80 % de los signos señalados eran nulos, y se señalaba el 46 % de los nulos frecuentes. Supone que los nulos están puestos al azar.
 
 ## Decisiones
 
