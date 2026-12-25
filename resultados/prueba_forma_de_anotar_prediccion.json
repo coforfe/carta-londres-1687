@@ -1,0 +1,11 @@
+{
+ "prueba": 15,
+ "medida_principal": "mejora respecto a barajado con cada forma de anotar el pasaje A",
+ "controles": "la forma verdadera gana a la de signos juntados en 7 de 8 y a la de signos partidos en 7 de 8",
+ "P1": "con raya mejora más que sin raya",
+ "P2": "con raya mejora más que con raya y punto",
+ "lectura": "una comparación solo cuenta como indicio si en los controles acierta al menos 7 de 8",
+ "refuta": "que gane otra forma de anotar",
+ "ya_visto": "pruebas 2 a 11, en especial la 4",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
