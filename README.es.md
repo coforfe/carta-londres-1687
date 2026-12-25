@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-> **Estado: transcrita la parte cifrada y hechas treinta y una pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero no hemos podido encontrarla. Nada está leído ni descifrado.
+> **Estado: la parte cifrada se lee en su mayor parte.** La tabla de signos se cerró con un pasaje y funcionó en otro que se había guardado aparte. [Aquí está la lectura comentada](lectura_carta_1687.md), con lo dudoso marcado. Falta que la revise una persona experta.
 
 **Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
@@ -31,15 +31,14 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 - **Su tabla parece de letras, sílabas de dos y bastantes palabras enteras**, muy probablemente sin sílabas de tres letras. Usa 147 signos distintos en el primer pasaje (pruebas 2 y 17).
 - **Su tabla está ordenada por filas, y eso ha permitido encontrarla.** Cada serie de sílabas escritas vale otra consonante con las mismas vocales: *ba, be, bi* son *ca, ce, ci*; *ca, ce, ci* son *da, de, di* (prueba 38).
 - **La tabla funciona en texto que no se usó para hacerla.** Se cerró con el primer pasaje y se comprobó una sola vez en el segundo, donde conserva el 90 % de su ventaja; una tabla falsa conserva el 43 % (prueba 39).
-- **La carta se lee ya en su mayor parte.** Habla, entre otras cosas, del marqués de Albeville, de Hanover y de «la inclinación» hacia los españoles de una persona de la corte.
+- **Qué cuenta la parte cifrada.** Ronquillo sospecha que habrá una rebelión en Inglaterra, no cree que el ejército obedezca al rey en las materias de religión, teme que los franceses lo inclinen a su lado y propone ganarse a la reina ([lectura comentada](lectura_carta_1687.md)).
 - **Sin esa pista no salía:** en 10 de 14 controles, alguna tabla falsa sonaba mejor que la verdadera (prueba 18).
 - **La raya cambia el signo** y no es una tachadura (prueba 4).
 - **La carta no trae la solución escrita** en las páginas vistas.
 
 ### Lo que no sabemos
 
-- **Qué dice palabra por palabra.** Falta la lectura comentada: 22 signos del primer pasaje siguen sin valor y la transcripción confunde algunos parecidos.
-- **Qué valen los signos sueltos que salen pocas veces**, sobre todo los números. La idea de las filas vino de la clave de otras cartas de Ronquillo, de 1675, publicada por
+- **Qué valen diez signos que salen una vez cada uno,** y si son exactas varias palabras enteras, como *holandeses* o *correspondencia*. La idea de las filas vino de la clave de otras cartas de Ronquillo, de 1675, publicada por
   [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). Aquella clave no es la de esta carta (prueba 37), pero enseña cómo se hacían.
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
@@ -50,6 +49,26 @@ cada archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 37 a 39 y lectura · 25 de diciembre de 2026
+
+![Dos líneas de la carta con el valor de cada signo escrito debajo: «caballero que ha ido con él, que no sea para pasar a Hanover»](docs/img/pruebas/037_039_hanover.jpg)
+
+*Folio 22r, líneas 14 y 15: «…caballero que ha ido con él, que no sea para pasar a Hanover». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+**En una frase:** la tabla está ordenada por filas de sílabas; con esa pista se ha encontrado, y la carta se puede leer.
+
+- **La clave de Ronquillo de 1675 no es la de esta carta,** pero enseñó algo decisivo: sus sílabas van por filas, *ra, re, ri, ro, ru* (prueba 37).
+- **La de 1687 también va por filas.** Donde se escribe *ba, be, bi, bo* hay que leer *ca, ce, ci, co*. La señal es casi ocho veces mayor que la que se pedía (prueba 38).
+- **La tabla funciona donde no se había mirado.** Se cerró con el primer pasaje y se comprobó una sola vez en el segundo: conserva el 90 % de su ventaja, frente al 43 % de las tablas falsas (prueba 39).
+- **Se lee.** El 95 % de los signos tiene un valor seguro y solo diez siguen sin leer. El texto, línea a línea, está en la [lectura comentada](lectura_carta_1687.md).
+- **Encaja con la historia.** Nombra al marqués de Albeville, enviado inglés en La Haya, y un «preñado» que cuadra con el embarazo de la reina María de Módena, anunciado ese mismo diciembre.
+
+**Predicciones que fallaron.** Ninguna de las selladas. Pero la prueba 38 decía que los números no van por filas, y después se ha visto que algunos sí.
+
+**Lo que no se puede afirmar.** Que la lectura sea exacta palabra por palabra, ni que seamos los primeros en leerla. Nadie experto la ha revisado. Las pruebas 32 a 36 estaban preparadas y no se han hecho.
 
 ---
 
@@ -183,9 +202,9 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 
 ## Lo siguiente
 
-1. Escribir la lectura comentada de los dos pasajes y revisar con las fotos los signos confundidos.
-2. Conseguir otra pista de fuera: otras cartas cifradas de Ronquillo o una copia descifrada, aunque sea de unos renglones.
-3. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
+1. Que una persona experta en paleografía o en la época revise la lectura.
+2. Leer los diez signos que faltan y confirmar las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
+3. Cotejar nombres y hechos con fuentes históricas: Cataneo, el viaje de Albeville y Hanover.
 4. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
 ## Límites
@@ -195,12 +214,14 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 - En tres páginas el margen interior corta algunos finales de línea.
 - No se ha verificado si existe una copia descifrada en algún archivo, ni si alguien la ha leído ya.
 - Los controles son trozos del *Quijote* escritos con tablas inventadas; la correspondencia diplomática de 1687 puede comportarse de otra forma.
-- Aquí no se proponen lecturas de palabras sueltas. Una lectura solo contará si la misma clave funciona en el pasaje que no se usó para obtenerla.
+- El segundo pasaje ya se ha usado para comprobar la tabla y no puede servir de prueba otra vez. Las correcciones posteriores son edición del texto.
 
 ## Dónde leer los resultados
 
 | Archivo | Contenido |
 |:---|:---|
+| [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Lectura comentada** de la parte cifrada, línea a línea |
+| [`resultados/tabla_1687_v2.csv`](resultados/tabla_1687_v2.csv) | La tabla de signos, con la seguridad de cada valor |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Registro de trabajo: descripción página por página, pruebas y decisiones |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | Los 1.163 signos, con cada lectura y su estado |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Reglas de transcripción |
@@ -225,6 +246,7 @@ Los dos primeros no necesitan las fotos. Para repetir la 37 hace falta la clave 
 
 - Fotografías: Biblioteca Nacional de España, *Papeles históricos*, Mss/9400, imágenes 22 a 29
   ([ficha](https://bnedigital.bne.es/bd/card?id=3b15ff3d-8865-4419-910d-b51a1308a08d)), CC BY 4.0.
+- La clave de 1675 que dio la idea de las filas: Miguel Vázquez-Prada Baillet, [Zenodo](https://doi.org/10.5281/zenodo.25240937), CC BY 4.0.
 - La pista de que la carta tiene una parte cifrada viene del catálogo [cyphersolver](https://github.com/dbourdeau/cyphersolver) (entrada 11988).
 
 Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como asistente de programación.

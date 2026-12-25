@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the enciphered part has been transcribed and thirty-one tests have been run.** A good deal is known about how the table of signs is built, but we have not been able to find it. Nothing has been read or deciphered.
+> **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. [The annotated reading is here](lectura_carta_1687.md) (in Spanish), with the doubtful parts marked. It still needs to be reviewed by a human expert.
 
 **Go to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
@@ -31,15 +31,14 @@ CC BY 4.0; cropped, with the mark added.*
 - **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, very probably without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
 - **Its table is arranged in rows, and that has made it possible to find it.** Each series of written syllables stands for another consonant with the same vowels: *ba, be, bi* are *ca, ce, ci*; *ca, ce, ci* are *da, de, di* (test 38).
 - **The table works on text that was not used to make it.** It was settled on the first passage and checked only once on the second, where it keeps 90% of its advantage; a false table keeps 43% (test 39).
-- **Most of the letter can now be read.** Among other things it speaks of the marquis of Albeville, of Hanover, and of the "inclination" towards the Spaniards of someone at court.
+- **What the enciphered part says.** Ronquillo suspects there will be a rebellion in England, doubts that the army will obey the king in matters of religion, fears that the French will draw him to their side, and proposes winning over the queen ([annotated reading](lectura_carta_1687.md)).
 - **Without that clue it did not come out:** in 10 of 14 controls, some false table sounded better than the true one (test 18).
 - **The bar changes the sign** and is not a deletion (test 4).
 - **The letter does not carry a written solution** on the pages seen.
 
 ### What we do not know
 
-- **What it says word for word.** The annotated reading is still to be written: 22 signs of the first passage have no value yet, and the transcription confuses some similar signs.
-- **What the rarer single signs stand for**, above all the numbers. The idea of the rows came from the key to other Ronquillo letters, from 1675, published by
+- **What ten signs stand for, each used only once,** and whether several whole words, such as *holandeses* (Dutch) or *correspondencia*, are exact. The idea of the rows came from the key to other Ronquillo letters, from 1675, published by
   [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). That key is not the one of this letter (test 37), but it shows how they were made.
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
 
@@ -50,6 +49,26 @@ every external file.
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Tests 37 to 39 and the reading · 25 December 2026
+
+![Two lines of the letter with the value of each sign written below: "caballero que ha ido con él, que no sea para pasar a Hanover"](docs/img/pruebas/037_039_hanover.jpg)
+
+*Folio 22r, lines 14 and 15: "…a gentleman who has gone with him, may not be in order to go on to Hanover". In red, what each sign stands for. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+**In one sentence:** the table is arranged in rows of syllables; with that clue it has been found, and the letter can be read.
+
+- **The Ronquillo key of 1675 is not the one of this letter,** but it taught us something decisive: its syllables go in rows, *ra, re, ri, ro, ru* (test 37).
+- **The 1687 table goes in rows too.** Where *ba, be, bi, bo* is written, one must read *ca, ce, ci, co*. The signal is almost eight times what was required (test 38).
+- **The table works where nobody had looked.** It was settled on the first passage and checked only once on the second: it keeps 90% of its advantage, against 43% for false tables (test 39).
+- **It can be read.** 95% of the signs have a secure value and only ten remain unread. The text, line by line, is in the [annotated reading](lectura_carta_1687.md).
+- **It fits the history.** It names the marquis of Albeville, English envoy at The Hague, and a pregnancy that matches that of Queen Mary of Modena, announced that same December.
+
+**Predictions that failed.** None of the sealed ones. But test 38 said that the numbers do not go in rows, and it was seen afterwards that some of them do.
+
+**What cannot be claimed.** That the reading is exact word for word, or that we are the first to read it. No expert has reviewed it. Tests 32 to 36 were prepared and have not been run.
 
 ---
 
@@ -183,9 +202,9 @@ cropped and enlarged.*
 
 ## What comes next
 
-1. Write the annotated reading of both passages and check the confused signs against the photographs.
-2. Obtain another clue from outside: other enciphered letters by Ronquillo, or a deciphered copy, even of a few lines.
-3. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
+1. Have the reading reviewed by an expert in palaeography or in the period.
+2. Read the ten missing signs and confirm the doubtful words, if possible with other Ronquillo letters written with the same table.
+3. Check names and events against historical sources: Cataneo, the journey of Albeville, and Hanover.
 4. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
 ## Limits
@@ -195,7 +214,7 @@ cropped and enlarged.*
 - On three pages the inner margin cuts off some line endings.
 - It has not been verified whether a deciphered copy exists in some archive, or whether anyone has already read the letter.
 - The controls are passages of *Don Quixote* written with invented tables; diplomatic letters of 1687 may behave differently.
-- No readings of isolated words are proposed here. A reading will only count if the same key works on the passage that was not used to obtain it.
+- The second passage has already been used to check the table and cannot serve as a test again. Later corrections are editing of the text.
 
 ## Where to read the results
 
@@ -203,6 +222,8 @@ The working documents are in Spanish.
 
 | File | Contents |
 |:---|:---|
+| [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Annotated reading** of the enciphered part, line by line |
+| [`resultados/tabla_1687_v2.csv`](resultados/tabla_1687_v2.csv) | The table of signs, with how secure each value is |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Working record: page-by-page description, tests and decisions |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | The 1,163 signs, with each reading and its status |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Transcription rules |
@@ -227,6 +248,7 @@ The first two do not need the photographs. Repeating test 37 requires the 1675 k
 
 - Photographs: Biblioteca Nacional de España, *Papeles históricos*, Mss/9400, images 22 to 29
   ([record](https://bnedigital.bne.es/bd/card?id=3b15ff3d-8865-4419-910d-b51a1308a08d)), CC BY 4.0.
+- The 1675 key that gave the idea of the rows: Miguel Vázquez-Prada Baillet, [Zenodo](https://doi.org/10.5281/zenodo.25240937), CC BY 4.0.
 - The lead that part of the letter is enciphered comes from the [cyphersolver](https://github.com/dbourdeau/cyphersolver) catalogue (entry 11988).
 
 The analyses were written and run with the help of Claude (Anthropic) as a programming assistant.

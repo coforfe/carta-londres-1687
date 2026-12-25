@@ -846,10 +846,13 @@ Dos trozos, con la ortografía y la puntuación añadidas. Entre < >, los signos
 
 - **Comprobado:** las filas de sílabas y las letras sueltas más usadas.
 - **Inferido:** las palabras enteras (*Francia*, *franceses*, *marqués*, *materia*, *todo*, *fuerza*, *Rey*), por el contexto y porque sus números siguen el orden alfabético. «Marqués» encaja también en el pasaje reservado, delante de «Cataneo».
-- **Comprobado en las fotos del pasaje A:** la transcripción juntaba dos signos, «13» con raya (*n*) y «19» con raya (*t*). También parece confundir a veces *be/pe* y *bi/pi* (inferido).
+- **Comprobado en las fotos del pasaje A:** la transcripción juntaba dos signos, «13» con raya (*n*) y «19» con raya (*t*). Lo de *be/pe* y *bi/pi* no era un error de lectura: el secretario usa la fila de la «p» para *que, qui* y también para *ce, ci* (visto en las fotos).
 - **NO VERIFICADO:** que el «preñado» sea el de la reina María de Módena y que «Albeville» sea el enviado inglés en La Haya. Cuadran con las fechas, pero falta cotejarlo con una fuente.
 
 **Límite.** El pasaje reservado ya está gastado: no puede volver a servir de prueba. Lo que se corrija desde ahora es edición del texto, no comprobación. Quedan 22 signos del pasaje A sin valor.
+
+**Añadido al editar el texto (2026-12-25).** La tabla sellada se dejó fuera, por descuido, un signo muy usado: el 22 con raya vale *y*. La prueba salió bien sin él. Además, algunos números sí van por filas de cinco (55 a 59, *ja, je, jo, ju*; 60 a 64,
+*an, en, in, on, un*; 65 a 68, *as, es, os*), algo que la prueba 38 no vio porque los juntaba con otros que no. La lectura completa, con sus dudas, está en `lectura_carta_1687.md`; la tabla ampliada, en `resultados/tabla_1687_v2.csv`.
 
 ## Pruebas preparadas
 
@@ -872,7 +875,7 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 
 ## Siguiente paso propuesto
 
-1. **Escribir la lectura comentada** de los dos pasajes, marcando lo dudoso.
-2. **Revisar la transcripción con las fotos** allí donde la lectura señala un signo confundido (13 y 19 con raya, *be/pe*, *bi/pi*).
-3. **Fijar las palabras enteras que faltan** y cotejar nombres y hechos con fuentes históricas.
+1. **Que una persona experta revise la lectura** (`lectura_carta_1687.md`).
+2. **Leer los diez signos que faltan** y confirmar las palabras dudosas, si es posible con otras cartas de Ronquillo escritas con la misma tabla.
+3. **Cotejar nombres y hechos con fuentes históricas:** Cataneo, el viaje de Albeville, Hanover.
 4. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
