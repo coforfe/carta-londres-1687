@@ -9,7 +9,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 37 (la 32 a la 36 están pendientes).*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 38 (la 32 a la 36 están pendientes).*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
 escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
@@ -29,16 +29,16 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 - **Se puede transcribir de forma repetible.** Dos lecturas independientes coinciden en el 98,6 % de los signos, en las 40 líneas donde se han podido comparar (prueba 1).
 - **Se comporta como un texto de verdad**, escrito con una sola tabla en todo el primer pasaje: hay grupos de signos que se repiten como palabras (pruebas 3 y 5).
 - **Su tabla parece de letras, sílabas de dos y bastantes palabras enteras**, muy probablemente sin sílabas de tres letras. Usa 147 signos distintos en el primer pasaje (pruebas 2 y 17).
-- **Con esta carta sola es difícil encontrar una tabla así:** en 10 de 14 controles, alguna tabla falsa suena mejor que la verdadera (prueba 18).
+- **Su tabla está ordenada por filas, y eso ha permitido encontrar una tabla provisional.** Cada serie de sílabas escritas vale otra consonante con las mismas vocales: *ba, be, bi* son *ca, ce, ci*; *ca, ce, ci* son *da, de, di* (prueba 38).
+- **Sin esa pista no salía:** en 10 de 14 controles, alguna tabla falsa sonaba mejor que la verdadera (prueba 18).
 - **La raya cambia el signo** y no es una tachadura (prueba 4).
-- **La forma del signo no dice para qué sirve:** no se ve que sílabas y números hagan papeles distintos (prueba 8).
 - **La carta no trae la solución escrita** en las páginas vistas.
 
 ### Lo que no sabemos
 
-- **Qué dice.** Ninguna tabla probada da una lectura que se sostenga.
-- **Si su tabla está ordenada por filas**, como la de otras cartas de Ronquillo de 1675 que publicó
-  [otro investigador](https://doi.org/10.5281/zenodo.25240937). Aquella clave no es la de esta carta (prueba 37), pero enseña cómo se hacían.
+- **Qué dice, con seguridad.** La tabla provisional da castellano seguido en muchas líneas, pero aún no se ha comprobado en el segundo pasaje, que se guardó aparte para eso.
+- **Qué valen los signos sueltos que salen pocas veces**, sobre todo los números. La idea de las filas vino de la clave de otras cartas de Ronquillo, de 1675, publicada por
+  [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). Aquella clave no es la de esta carta (prueba 37), pero enseña cómo se hacían.
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y del
@@ -176,10 +176,11 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 30 | ¿Cuánto ayudaría saber la clase de valor de cada signo? | **Mucho**: el acierto pasa del 5 al 61 % |
 | 31 | Si la forma del signo dijera su clase, ¿saldría una tabla para la carta? | **No sale**, al menos con la relación más sencilla |
 | 37 | ¿Vale para esta carta la clave de Ronquillo de 1675? | **No**: es otra tabla. Aquella va por filas: *ra, re, ri, ro, ru* son números seguidos |
+| 38 | ¿Va por filas la tabla de la carta, como la de 1675? | **Sí, con mucha claridad**, en las sílabas escritas. Sale una tabla provisional que da castellano seguido |
 
 ## Lo siguiente
 
-1. Probar si la tabla va por filas de cinco (una consonante con sus cinco vocales), como la de 1675, y averiguar de qué clase es cada signo.
+1. Cerrar la tabla con el primer pasaje y comprobarla, una sola vez, en el segundo.
 2. Conseguir otra pista de fuera: otras cartas cifradas de Ronquillo o una copia descifrada, aunque sea de unos renglones.
 3. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
 4. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
@@ -215,7 +216,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-Los dos primeros no necesitan las fotos. Para repetir la 37 hace falta la clave de 1675, y para las pruebas 2 a 31 y 37 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba; para la 28, también scikit-learn. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
+Los dos primeros no necesitan las fotos. Para repetir la 37 hace falta la clave de 1675, y para las pruebas 2 a 31, 37 y 38 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba; para la 28, también scikit-learn. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
 
 ## Créditos
 

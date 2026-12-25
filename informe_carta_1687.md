@@ -85,6 +85,7 @@ en páginas distintas. Eso es útil porque puede indicar palabras repetidas, per
   - El día 22. En el f. 26v el margen interior corta el número y solo se ve el primer «2»; el pliego de noticias sí pone 22.
   - Que del f. 23v se pasa al 26r. El sentido continúa («las demás / y no sé si se hace algún reparo») y el «3» marca el tercer pliego.
 - **Comprobado:** la clave de las cartas de Ronquillo de 1675 no es la de esta carta (prueba 37).
+- **Comprobado:** las sílabas escritas van por filas, una consonante con sus vocales, y la tabla provisional da castellano seguido (prueba 38). Falta comprobarla en el pasaje reservado.
 - **NO VERIFICADO:** que nadie haya leído ya esta carta.
 
 ## Límites de las fotos
@@ -786,6 +787,35 @@ además, la consonante de su fila. Allí los números bajos son sílabas, y lo e
 
 **Límite.** No descarta que coincida una cuarta parte de los signos o menos. La clave de 1675 es una lectura parcial, sin revisión de un experto, y su autor pudo rellenar huecos apoyándose en ese orden (NO VERIFICADO).
 
+### Prueba 38 · ¿Va por filas la tabla de la carta, como la de 1675? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_filas.py` `analisis/buscador_filas.py` `analisis/buscador_amplio.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280038
+- **Orden:** `python3 -I analisis/prueba_filas.py . calibrar ; python3 -I analisis/prueba_filas.py . comprobar`
+- **Resultados:** `resultados/prueba_filas.csv` `resultados/prueba_filas_calibracion.csv` `resultados/prueba_filas_tablas_provisionales.csv`
+- **Predicción sellada:** `resultados/prueba_filas_prediccion.json`
+
+**Antes de mirar.** Se supone que cada serie de sílabas escritas (*ba, be, bi, bo, bu*) vale una sola consonante con sus cinco vocales. Hay 17 series posibles, con 68 signos y 488 de los 865 lugares. Predicción: las sílabas escritas van por filas (P1) y los números
+menores de 100, no (P2). Hay filas si la mejor nota supera en 0,10 a la mejor con los mismos signos barajados. Sellada en `8c8942a`. Controles: se ven las filas en 12 de 12 textos, sin falsas alarmas, y se acierta el 99 % de lo escrito con ellas.
+
+**Resultado.** **Sí, con mucha claridad. P1 y P2 se cumplen.**
+
+| Qué va por filas | Ventaja (hacía falta 0,10) | Acuerdo entre las dos mejores tablas |
+|:---|:---:|:---:|
+| Sílabas escritas, misma vocal | 0,78 | 88 % |
+| Sílabas escritas, vocales en cualquier orden | 0,64 | 88 % |
+| Números menores de 100 | −0,06 | 28 % |
+
+Dos cosas que el buscador no sabía apuntan a lo mismo:
+
+- Cuando podía poner las vocales en cualquiera de sus 120 órdenes, eligió dejarlas en su sitio.
+- Las consonantes salen **corridas en orden alfabético**: *b* vale *c*, *c* vale *d*, *d* vale *f*, *f* vale *g*, *m* vale *n*, *n* vale *p*, *r* vale *s* y *s* vale *t*.
+
+**Visto después (no estaba en la predicción).** El buscador puso *s* a la fila de la *p*. Por el orden le tocaría la *q*: *ca, que, qui, co, cu*, un valor que no podía elegir. Con él encajan «porque», «aquí», «discurso», «procuraré» o «correo». Un ejemplo, ff. 22v, líneas 1 a 3,
+con los signos sueltos tal como salieron: *pe-ro-p-ro-cu-ra-re-te-ne-r-ma | s-_-la-ri-da-d-pa-ra-el-co-r-re-[o] | que-vi-e-ne*, es decir, «pero procuraré tener más [c]laridad para el corre[o] que viene».
+
+**Límite.** Es una **tabla provisional, no una lectura cerrada.** Faltan por fijar muchos signos sueltos que salen pocas veces, y las filas de *g*, *l*, *h*, *y* y *z* necesitan revisión. No se ha comprobado en el pasaje reservado, que sigue sin abrir y sirve una sola vez.
+
 ## Pruebas preparadas
 
 **En pausa desde el 2026-12-25**, a petición de la persona usuaria. La tanda 32 a 36 tiene los scripts escritos, pero no está sellada ni se ha hecho nada con ella en la carta. Calibradas: 32 (mezcla de clases por forma), 33 (pistas del uso) y 36
@@ -806,8 +836,8 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 
 ## Siguiente paso propuesto
 
-1. **Probar si la tabla va por filas**, como la de 1675 (prueba 37): cada serie de cinco signos sería una consonante con sus cinco vocales. Reduce mucho lo que hay que averiguar.
-2. **Averiguar la clase de los signos** (prueba 30), si lo anterior no funciona.
-3. **Conseguir otra pista de fuera:** unos cuatro renglones descifrados en una copia de archivo (22). Requiere permiso de descarga.
+1. **Cerrar la tabla** con el pasaje A: añadir la fila *ca, que, qui, co, cu* y fijar los signos sueltos (prueba 38).
+2. **Comprobarla una sola vez en el pasaje reservado B+C**, con la predicción sellada antes de abrirlo.
+3. **Escribir la lectura comentada**, marcando lo dudoso, si la comprobación sale bien.
 4. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. El paquete de 1675 ya descargado trae cartas del propio Ronquillo.
 5. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
