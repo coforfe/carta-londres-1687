@@ -1,0 +1,9 @@
+{
+ "prueba": 38,
+ "medida_principal": "ventaja: mejor nota de 12 búsquedas con las filas menos la mejor de 12 con los signos barajados entre las filas; hay filas si pasa de 0,10",
+ "P1": "las sílabas escritas van por filas, conservando la vocal o cambiándola (caso a o b con ventaja mayor de 0,10)",
+ "P2": "los números menores de 100 no se ven en filas (caso c con 0,10 o menos)",
+ "si_P1_se_cumple": "sale una tabla provisional; no es una lectura hasta que se cierre y se compruebe en el pasaje reservado, que esta prueba no abre",
+ "ya_visto": "los nombres de los signos de la carta y cuántas veces sale cada uno; 20 controles de ensayo y los de la calibración. No se ha hecho ninguna búsqueda por filas en la carta",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
