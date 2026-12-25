@@ -1,0 +1,9 @@
+{
+ "prueba": 16,
+ "medida_principal": "veces, de 8, en que el buscador acierta el 60 % o más de los signos que son letra o sílaba",
+ "P1": "sin dificultad añadida se resuelve al menos la mitad",
+ "P2": "las sílabas de tres letras son lo que más estorba",
+ "P3": "un 6 % de errores de lectura estorba menos que las otras tres",
+ "ya_visto": "la calibración de la prueba 12",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
