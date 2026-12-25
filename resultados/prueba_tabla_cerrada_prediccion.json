@@ -1,0 +1,13 @@
+{
+ "prueba": 39,
+ "medida_principal": "parte de la ventaja sobre 999 tablas barajadas que se conserva al pasar del pasaje A al reservado; la tabla funciona si pasa de 0,6 y p <= 0,01",
+ "P1": "la tabla funciona en el pasaje reservado",
+ "P2": "tienen valor en la tabla el 85 % o más de los signos del pasaje reservado",
+ "si_P1_falla": "la tabla se retira y lo leído en el pasaje A no se presenta como lectura",
+ "tabla_cerrada": "analisis/tabla_1687.py",
+ "sha256_tabla_1687_py": "b14b2c8e1a911e11a707238fa34af63797767060dd84f391ac80de28f5164670",
+ "sha256_tabla_1687_v1_csv": "54c70c295d5b3a1869bd4e1291f2e220d5315118c52cbe0f963872124625afc2",
+ "aviso": "la transcripción del pasaje reservado no se corrige antes; puede juntar signos parecidos, como 13 y 19 con raya",
+ "ya_visto": "todo el pasaje A; del reservado, que tiene 24 líneas y 298 signos y qué trata el texto en claro que lo rodea. Lo transcribió un lector independiente en la prueba 1",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
