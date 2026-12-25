@@ -1,0 +1,8 @@
+{
+ "prueba": 10,
+ "medida_principal": "mejor de las 4.560 tablas sencillas sobre las sílabas sin raya del pasaje A, frente a 499 cambios de casilla; umbral p <= 0,01",
+ "P1": "ninguna tabla sencilla funciona: p > 0,01",
+ "refuta": "p <= 0,01; en ese caso la tabla ganadora se comprobaría en otra prueba con el pasaje reservado",
+ "ya_visto": "las pruebas 2 a 6 y la lista de grupos repetidos; ninguna tabla probada",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
