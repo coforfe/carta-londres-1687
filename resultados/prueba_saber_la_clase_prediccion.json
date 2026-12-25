@@ -1,0 +1,9 @@
+{
+ "prueba": 30,
+ "medida_principal": "acierto mediano en 12 controles por caso",
+ "P1": "con todas las clases sabidas llega al 50 %",
+ "P2": "con la mitad no llega al 25 %",
+ "P3": "con un 10 % de clases equivocadas baja, pero sigue por encima del 25 %",
+ "ya_visto": "cinco ensayos: 44 a 73 % con todas en cuatro de ellos y 29 % en el otro; 5 a 23 % con un tercio",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
