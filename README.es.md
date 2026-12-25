@@ -2,14 +2,14 @@
 
 [English](README.md) · **Español**
 
-> **Estado: transcrita una vez toda la parte cifrada, y casi la mitad dos veces.** Nada está leído ni descifrado.
+> **Estado: transcrita la parte cifrada y hechas once pruebas.** Se sabe bastante de cómo está hecha la tabla de signos, pero nada está leído ni descifrado.
 
 **Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 1.*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 11.*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
 escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
@@ -27,12 +27,17 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 - **Hay 1.163 signos cifrados en 91 líneas**, repartidos en siete páginas seguidas y dos pasajes separados.
 - **Mezcla sílabas, números y signos sueltos**, con letra clara. Muchos llevan una raya encima, que parece formar parte del signo.
 - **Se puede transcribir de forma repetible.** Dos lecturas independientes coinciden en el 98,6 % de los signos, en las 40 líneas donde se han podido comparar (prueba 1).
+- **Se comporta como un texto de verdad**, escrito con una sola tabla en todo el primer pasaje: hay grupos de signos que se repiten como palabras (pruebas 3 y 5).
+- **Se parece a una tabla de sílabas compleja**, con letras repetidas, palabras y nulos. Usa 147 signos distintos en el primer pasaje (prueba 2).
+- **La raya cambia el signo** y no es una tachadura (prueba 4).
+- **La forma del signo no dice para qué sirve:** no se ve que sílabas y números hagan papeles distintos (prueba 8).
 - **La carta no trae la solución escrita** en las páginas vistas.
 
 ### Lo que no sabemos
 
-- **Qué dice.** No se ha probado ninguna clave.
-- **Si sirve la clave de otras cartas de Ronquillo** de 1675, publicada por otro investigador.
+- **Qué dice.** Ninguna tabla probada da una lectura que se sostenga.
+- **Si sirve la clave de otras cartas de Ronquillo** de 1675, publicada por otro investigador. En textos de control, conocer una décima parte de los
+  signos basta para encontrar casi todos los demás (prueba 11).
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y del
@@ -42,6 +47,29 @@ cada archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 2 a 11 · 25 de diciembre de 2026
+
+![Folio 21r con dos recuadros rojos: el mismo grupo de cinco signos aparece en la primera línea y en la undécima](docs/img/pruebas/002_011_grupo_repetido.jpg)
+
+*Folio 21r. El mismo grupo de cinco signos sale dos veces, como saldría una palabra o parte de una frase. No sabemos qué dice. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con las marcas
+añadidas.*
+
+**En una frase:** la cifra se comporta como un texto de verdad, escrito con una tabla de sílabas compleja, y hay motivos para pensar que se puede resolver.
+
+- **Los signos se repiten en grupos, como las palabras.** Hay 38 parejas de grupos de tres signos; por azar saldría una (prueba 3).
+- **La raya cambia el signo.** «ce» y «ce» con raya son dos signos distintos. Del punto no se ve efecto (prueba 4).
+- **Se usa una sola tabla** en todo el primer pasaje (prueba 5).
+- **Una pequeña ayuda bastaría.** En textos de control, conocer el 10 % de los signos permite acertar el 92 % de los demás (prueba 11).
+
+**Correcciones.** Dijimos, con la prueba 6, que 865 signos no bastan. Era demasiado fuerte: lo que no basta es nuestro primer buscador. La prueba 10 dio una tabla sencilla por encima del umbral, pero la comparación era
+demasiado fácil y, al hacerla más justa, no se sostuvo.
+
+**Predicciones que fallaron.** Parte de las pruebas 2 y 11, y la principal de las pruebas 7, 8, 9 y 10. Están todas en el informe.
+
+**Lo que no se puede afirmar.** Qué significa ningún signo. Tampoco que la tabla sea exactamente de la clase supuesta: es la más parecida de cinco, y por poco.
 
 ---
 
@@ -74,13 +102,18 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 3 | ¿Hay grupos que se repiten como palabras? | **Sí**: 38 parejas de grupos de tres signos, cuando por azar saldría 1 |
 | 4 | ¿La raya y el punto cambian el signo? | **La raya, sí**; del punto no se ve efecto |
 | 5 | ¿Se usa la misma tabla de principio a fin? | **Sí**, no se ve ningún cambio en el primer pasaje |
-| 6 | ¿Bastan 865 signos para encontrar la tabla? | **No, si es de las complejas**: en los controles se acierta el 21 % |
+| 6 | ¿Bastan 865 signos para encontrar la tabla? | **No con nuestro primer buscador**: acierta el 21 % en los controles. La prueba 11 indica que falla la búsqueda, no los datos |
+| 7 | ¿Está ordenada la tabla? | **Hay un orden por vocales**, contra lo previsto; por consonantes no se ve claro |
+| 8 | ¿Hacen papeles distintos las sílabas, los números y las letras? | **No se ve**, contra lo previsto |
+| 9 | ¿Hay signos distintos que valen lo mismo? | **Sin decidir**; uno y el mismo con raya no lo parecen |
+| 10 | ¿Vale la sílaba por sí misma o por un cambio sencillo? | **Nada que se sostenga**: una tabla pasó el umbral, pero no aguantó la revisión |
+| 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | **Conocer el 10 % de los signos basta** para acertar el 92 % del resto en los controles |
 
 ## Lo siguiente
 
-1. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona.
-2. Corregir el protocolo, al que le falta el código de una letra, y revisar los siete desacuerdos.
-3. Preparar la primera tanda de pruebas sobre el primer pasaje. El segundo queda reservado para comprobar cualquier clave.
+1. Mejorar el buscador hasta que resuelva los textos de control sin ayuda. Solo entonces se aplicará al primer pasaje.
+2. Comprobar en el segundo pasaje, que sigue reservado, cualquier tabla que salga.
+3. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
 ## Límites
 
@@ -88,6 +121,7 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 - Los dos lectores son el mismo modelo y pueden compartir errores.
 - En tres páginas el margen interior corta algunos finales de línea.
 - No se ha verificado si existe una copia descifrada en algún archivo, ni si alguien la ha leído ya.
+- Los controles son trozos del *Quijote* escritos con tablas inventadas; la correspondencia diplomática de 1687 puede comportarse de otra forma.
 - Aquí no se proponen lecturas de palabras sueltas. Una lectura solo contará si la misma clave funciona en el pasaje que no se usó para obtenerla.
 
 ## Dónde leer los resultados
@@ -112,7 +146,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-Los dos primeros no necesitan las fotos. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
+Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 11 hace falta el texto de control, indicado en `datos/PROCEDENCIA.md`, y la biblioteca numba. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
 
 ## Créditos
 

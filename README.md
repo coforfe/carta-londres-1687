@@ -2,14 +2,14 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the whole enciphered part has been transcribed once, and almost half of it twice.** Nothing has been read or deciphered.
+> **Status: the enciphered part has been transcribed and eleven tests have been run.** A good deal is known about how the table of signs is built, but nothing has been read or deciphered.
 
 **Go to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 1.*
+*Last updated: 25 December 2026, after test 11.*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
 cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
@@ -27,12 +27,17 @@ CC BY 4.0; cropped, with the mark added.*
 - **There are 1,163 cipher signs in 91 lines**, over seven consecutive pages and two separate passages.
 - **They mix syllables, numbers and single signs**, in a clear hand. Many carry a bar, which seems to be part of the sign.
 - **They can be transcribed repeatably.** Two independent readings agree on 98.6% of the signs, in the 40 lines where they could be compared (test 1).
+- **It behaves like real text**, written with a single table throughout the first passage: groups of signs repeat like words (tests 3 and 5).
+- **It looks like a complex syllabic table**, with repeated letters, words and nulls. It uses 147 different signs in the first passage (test 2).
+- **The bar changes the sign** and is not a deletion (test 4).
+- **The shape of a sign does not tell what it is for:** syllables and numbers do not seem to play different roles (test 8).
 - **The letter does not carry a written solution** on the pages seen.
 
 ### What we do not know
 
-- **What it says.** No key has been tried.
-- **Whether the key to other Ronquillo letters** from 1675, published by another researcher, works here.
+- **What it says.** No table tried gives a reading that holds up.
+- **Whether the key to other Ronquillo letters** from 1675, published by another researcher, works here. In control texts,
+  knowing one tenth of the signs is enough to find almost all the others (test 11).
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
 
 It is a sister project of the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the
@@ -42,6 +47,29 @@ every external file.
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Tests 2 to 11 · 25 December 2026
+
+![Folio 21r with two red boxes: the same group of five signs appears in the first line and in the eleventh](docs/img/pruebas/002_011_grupo_repetido.jpg)
+
+*Folio 21r. The same group of five signs appears twice, as a word or part of a phrase would. We do not know what it says. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the marks
+added.*
+
+**In one sentence:** the cipher behaves like real text, written with a complex syllabic table, and there are reasons to think it can be solved.
+
+- **The signs repeat in groups, as words do.** There are 38 pairs of three-sign groups; chance would give one (test 3).
+- **The bar changes the sign.** "ce" and "ce" with a bar are two different signs. The dot shows no effect (test 4).
+- **A single table is used** throughout the first passage (test 5).
+- **A little help would be enough.** In control texts, knowing 10% of the signs makes it possible to get 92% of the others right (test 11).
+
+**Corrections.** With test 6 we said that 865 signs are not enough. That was too strong: what is not enough is our first search. Test 10 put one simple table above the threshold, but the comparison was too
+easy and, once made fairer, it did not hold up.
+
+**Predictions that failed.** Part of tests 2 and 11, and the main one of tests 7, 8, 9 and 10. All of them are in the report.
+
+**What cannot be claimed.** What any sign means. Nor that the table is exactly of the kind assumed: it is the closest of five, and only just.
 
 ---
 
@@ -74,13 +102,18 @@ cropped and enlarged.*
 | 3 | Are there groups that repeat like words? | **Yes**: 38 pairs of three-sign groups, when chance would give 1 |
 | 4 | Do the bar and the dot change the sign? | **The bar does**; the dot shows no effect |
 | 5 | Is the same table used from beginning to end? | **Yes**, no change is seen in the first passage |
-| 6 | Are 865 signs enough to find the table? | **No, if it is one of the complex kinds**: controls reach 21% |
+| 6 | Are 865 signs enough to find the table? | **Not with our first search**: it gets 21% right in the controls. Test 11 suggests the search fails, not the data |
+| 7 | Is the table ordered? | **There is an order by vowels**, against our prediction; by consonants it is not clear |
+| 8 | Do syllables, numbers and letters play different roles? | **Not that we can see**, against our prediction |
+| 9 | Are there different signs with the same value? | **Undecided**; a sign and the same one with a bar do not seem to be |
+| 10 | Does a syllable stand for itself, or for a simple change? | **Nothing that holds up**: one table passed the threshold but did not survive review |
+| 11 | What would help more, more letters or part of the table? | **Knowing 10% of the signs is enough** to get 92% of the rest right in the controls |
 
 ## What comes next
 
-1. Complete the second reading of the 51 lines that have only one, ideally with a human reader.
-2. Correct the protocol, which lacks a code for one letter, and review the seven disagreements.
-3. Prepare the first batch of tests on the first passage. The second is set aside to check any key.
+1. Improve the search until it solves the control texts without help. Only then will it be applied to the first passage.
+2. Check any resulting table on the second passage, which is still set aside.
+3. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
 ## Limits
 
@@ -88,6 +121,7 @@ cropped and enlarged.*
 - Both readers are the same model and may share errors.
 - On three pages the inner margin cuts off some line endings.
 - It has not been verified whether a deciphered copy exists in some archive, or whether anyone has already read the letter.
+- The controls are passages of *Don Quixote* written with invented tables; diplomatic letters of 1687 may behave differently.
 - No readings of isolated words are proposed here. A reading will only count if the same key works on the passage that was not used to obtain it.
 
 ## Where to read the results
@@ -114,7 +148,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-The first two do not need the photographs. The readings themselves were made by a model looking at the images, so no script repeats them.
+The first two do not need the photographs. Repeating tests 2 to 11 requires the control text listed in `datos/PROCEDENCIA.md` and the numba library. The readings themselves were made by a model looking at the images, so no script repeats them.
 
 ## Credits
 

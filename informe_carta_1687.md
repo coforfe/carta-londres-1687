@@ -239,7 +239,9 @@ un cambio completo, y uno del 30 % de los signos solo entre el 48 y el 78 % de l
 **Antes de mirar.** Un buscador automático prueba valores hasta que el resultado se parezca a castellano. Regla: no se intenta ninguna lectura si en los controles S2 acierta menos del 50 % de mediana. En la carta solo se mide
 cuánto mejora el parecido frente a sus signos barajados. Predicción: dentro de la banda de los controles S2 y S3, de 0,075 a 0,986 (P1). Sellada en `9a6a16f`.
 
-**Resultado.** **No bastan, si la tabla es de las complejas.**
+> **Corrección (prueba 11, el mismo día).** La conclusión de abajo es demasiado fuerte: lo que no basta es *este buscador*. La prueba 11 indica que los 865 signos sí llevan información suficiente en los controles.
+
+**Resultado.** **No bastan con este buscador, si la tabla es de las complejas.**
 
 | Clase de control | Signos | Acierto mediano |
 |:---:|:---:|:---:|
@@ -253,26 +255,119 @@ La carta da una mejora de 0,207, dentro de la banda: P1 se cumple. Como S2 no ll
 **Límite.** La banda es ancha (doce controles por clase), así que caer dentro es una prueba débil. Otro buscador, o saber algo de la tabla, podría hacerlo mejor. El buscador se ajustó una vez con textos de control, porque el primero se
 atascaba.
 
+### Tanda 7 a 11: cómo está hecha la tabla
+
+Pasaje A, lector 1, como en la tanda anterior; B+C sigue reservado. Los controles son textos de la clase S2 cuyos signos tienen aspecto de sílaba, número o letra. Valen los mismos límites que en la tanda 2 a 6.
+
+### Prueba 7 · ¿Está ordenada la tabla? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_tabla_ordenada.py` `analisis/cifra_comun.py` `analisis/tabla_comun.py`
+- **Semilla:** 20280007
+- **Orden:** `python3 -I analisis/prueba_tabla_ordenada.py . calibrar ; python3 -I analisis/prueba_tabla_ordenada.py . comprobar`
+- **Resultados:** `resultados/prueba_tabla_ordenada.csv` `resultados/prueba_tabla_ordenada_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_tabla_ordenada_prediccion.json`
+
+**Antes de mirar.** Si filas o columnas enteras de sílabas valen por otras filas o columnas, las diferencias de uso entre consonantes y vocales se heredan. Predicción: no está ordenada (P1). Umbral, 0,005 en
+consonantes o vocales. Sellada en `7593e94`. Controles: con 14 consonantes detecta el orden en el 77 % de los casos; falsas alarmas, menos del 1 %.
+
+**Resultado.** **P1 falla: hay un orden por vocales.** En las 417 sílabas sin raya, p = 0,001 para las vocales y 0,044 para las consonantes. La «e» se lleva 152 y la «u», 23. Con raya hay solo 71 sílabas y no se ve nada
+(0,052 y 0,591).
+
+**Límite.** Es raro que se vea en las vocales y no en las consonantes: en los controles pasa al revés. Puede ser otra clase de orden, por ejemplo que quien hizo la tabla diera las sílabas con «e» a lo más usado. No dice qué vocal
+es cuál.
+
+### Prueba 8 · ¿Hacen papeles distintos las sílabas, los números y las letras? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_papeles.py` `analisis/cifra_comun.py` `analisis/tabla_comun.py`
+- **Semilla:** 20280008
+- **Orden:** `python3 -I analisis/prueba_papeles.py . calibrar ; python3 -I analisis/prueba_papeles.py . comprobar`
+- **Resultados:** `resultados/prueba_papeles.csv` `resultados/prueba_papeles_calibracion.csv` `resultados/prueba_papeles_tabla.csv`
+- **Predicción sellada:** `resultados/prueba_papeles_prediccion.json`
+
+**Antes de mirar.** Si cada familia de signos sirve para algo distinto, se siguen unas a otras con un orden propio. Predicción: sí (P1). Umbral, p ≤ 0,01. Sellada en `ac9ffb7`. Controles: lo detecta siempre; falsas alarmas, 2 %.
+
+**Resultado.** **P1 falla: no se ve que hagan papeles distintos** (p = 0,064). En el pasaje hay 490 sílabas, 279 números y 96 letras o figuras.
+
+**Qué sugiere (inferido).** Un número y una sílaba escrita pueden valer por lo mismo: la forma del signo no indica su función. Eso descarta el reparto sencillo de los controles, con sílabas para sílabas y números para palabras.
+
+**Límite.** Un papel propio en unos pocos signos, como los números de tres cifras, no se vería.
+
+### Prueba 9 · ¿Hay signos distintos que valen lo mismo? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_equivalentes.py` `analisis/cifra_comun.py` `analisis/tabla_comun.py`
+- **Semilla:** 20280009
+- **Orden:** `python3 -I analisis/prueba_equivalentes.py . calibrar ; python3 -I analisis/prueba_equivalentes.py . comprobar`
+- **Resultados:** `resultados/prueba_equivalentes.csv` `resultados/prueba_equivalentes_calibracion.csv` `resultados/prueba_equivalentes_parejas.csv`
+- **Predicción sellada:** `resultados/prueba_equivalentes_prediccion.json`
+
+**Antes de mirar.** Dos signos que valen lo mismo tienen los mismos vecinos. Predicción: los hay (P1), pero un signo y el mismo con raya no lo son (P2). Umbral, p ≤ 0,01. Sellada en `b1acc59`. Controles: solo un tercio de las
+diez parejas mejores son ciertas, menos de la mitad exigida para proponer alguna.
+
+**Resultado.** **No se puede afirmar que los haya.** P1 no llega al umbral (p = 0,025). P2 se cumple: un signo y el mismo con raya no se parecen más que otros dos cualesquiera (p = 0,351), de acuerdo con la prueba 4.
+
+**Límite.** P2 se apoya en solo seis parejas. La lista de parejas se guarda para poder repetir la prueba, no como propuesta.
+
+### Prueba 10 · ¿Vale la sílaba por sí misma o por un cambio sencillo? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_cambio_sencillo.py` `analisis/cifra_comun.py` `analisis/tabla_comun.py` `analisis/prueba_cambio_sencillo_revision.py`
+- **Semilla:** 20280010
+- **Orden:** `python3 -I analisis/prueba_cambio_sencillo.py . calibrar ; python3 -I analisis/prueba_cambio_sencillo.py . comprobar ; python3 -I analisis/prueba_cambio_sencillo_revision.py .`
+- **Resultados:** `resultados/prueba_cambio_sencillo.csv` `resultados/prueba_cambio_sencillo_calibracion.csv` `resultados/prueba_cambio_sencillo_revision.csv` `resultados/prueba_cambio_sencillo_silabas.csv`
+- **Predicción sellada:** `resultados/prueba_cambio_sencillo_prediccion.json`
+
+**Antes de mirar.** Se prueban 4.560 tablas sencillas sobre las sílabas sin raya. Predicción: ninguna funciona (P1). Umbral, p ≤ 0,01 frente a 499 cambios de casilla. Sellada en `264e92d`. Controles: detecta un cambio sencillo entre el
+87 y el 100 % de las veces; falsas alarmas, 2 %.
+
+**Resultado.** **P1 falla según lo sellado, pero el resultado no aguanta la revisión.** La mejor tabla deja las consonantes como están y cambia dos vocales, con p = 0,004.
+
+**Revisión, hecha después de ver el resultado.** La comparación era demasiado fácil: cambiaba las sílabas a casillas que la carta no usa, como «xu» o «qe», y eso baja la nota del azar. Cambiándolas solo entre las que aparecen:
+
+| Medida | p |
+|:---|:---:|
+| Mejor tabla, frecuencia y orden | 0,008 |
+| Mejor tabla, solo el orden en que se siguen | 0,307 |
+| Sílaba por sí misma, frecuencia y orden | 0,005 |
+| Sílaba por sí misma, solo el orden | 0,014 |
+
+- El primer valor cambia con la semilla: otra tirada dio 0,013. Está en el borde.
+- Lo que un texto en castellano debe tener, que unas sílabas sigan a otras como en la lengua, no aparece en la mejor tabla.
+- Si cada consonante valiera por sí misma, no faltarían del todo *t*, *v*, *j*, *q* y *x*, ni saldría la *d* solo seis veces en 417 sílabas.
+
+**No se propone ninguna lectura.** La predicción decía que una tabla ganadora se comprobaría con el pasaje reservado. No se ha hecho: ese pasaje sirve una vez, y esta candidata es demasiado débil.
+
+**Límite.** Queda un resto sin explicar: las sílabas más escritas se parecen algo a las más usadas en castellano.
+
+### Prueba 11 · ¿Qué ayudaría más, más cartas o parte de la tabla? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_que_ayudaria.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280011
+- **Orden:** `python3 -I analisis/prueba_que_ayudaria.py . calibrar ; python3 -I analisis/prueba_que_ayudaria.py . comprobar`
+- **Resultados:** `resultados/prueba_que_ayudaria.csv` `resultados/prueba_que_ayudaria_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_que_ayudaria_prediccion.json`
+
+**Antes de mirar.** Solo textos de control de la clase S2; la carta no se toca. El buscador de la prueba 6 trabaja con más texto, o con 865 signos y una parte de los signos ya conocida, elegida al azar. Se cuentan los aciertos en los signos no
+conocidos. Predicción: con una cuarta parte conocida acierta el 50 % o más (P1), y eso ayuda más que tener 3.000 signos (P2). Sellada en `86a12a0`.
+
+**Resultado.** **Basta con conocer muy poco de la tabla.**
+
+| Signos | Parte conocida | Acierto mediano | Veces que llega al 50 % |
+|:---:|:---:|:---:|:---:|
+| 865 | nada | 26 % | 25 % |
+| 865 | 10 % | 92 % | 100 % |
+| 865 | 25 % | 93 % | 100 % |
+| 865 | 50 % | 92 % | 100 % |
+| 1.500 | nada | 25 % | 44 % |
+| 3.000 | nada | 98 % | 62 % |
+
+- P1 se cumple con mucho margen. **P2 falla:** con 3.000 signos el acierto mediano es algo mayor, aunque solo sale bien en el 62 % de los casos; con una parte conocida sale siempre.
+- **Lo inesperado:** si un empujón tan pequeño resuelve el texto, los 865 signos ya contienen información suficiente. Lo que falla es la búsqueda.
+- Diagnóstico aparte, con ocho controles y cuatro ajustes del buscador: la tabla verdadera siempre tuvo mejor nota que la encontrada. Se medirá en regla en la tanda siguiente.
+
+**Límite.** Los signos conocidos se dan sin errores, y la tabla de control es de una clase supuesta. Si la de Ronquillo es de otra, los porcentajes no valen.
+
 ## Pruebas preparadas
 
-Tanda 7 a 11, planteada el 2026-12-25. Scripts escritos, controles calibrados y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** Solo se usa el pasaje A.
-
-**La idea general.** La carta parece escrita con una tabla de sílabas compleja. Ahora se pregunta cómo está construida esa tabla y qué haría falta para leerla.
-
-| N.º | Pregunta | Qué se mide | Predicción | Qué la refutaría |
-|:---:|:---|:---|:---|:---|
-| 7 | ¿Está ordenada la tabla? | Si las sílabas con la misma consonante, o la misma vocal, se usan de forma parecida | No, cada sílaba va suelta | Un orden por consonantes o por vocales |
-| 8 | ¿Hacen papeles distintos las sílabas, los números y las letras? | Qué familia de signos sigue a cuál | Sí | Que se sigan como al azar |
-| 9 | ¿Hay signos distintos que valen lo mismo? | Signos con los mismos vecinos; en particular, uno y el mismo con raya | Los hay; con y sin raya no son equivalentes | Lo contrario |
-| 10 | ¿Vale la sílaba por sí misma o por un cambio sencillo? | 4.560 tablas sencillas: alfabeto corrido y vocales cambiadas | Ninguna funciona | Que una dé castellano mejor que por azar |
-| 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | Aciertos del buscador en controles; la carta no se toca | Conocer una cuarta parte ayuda más que triplicar el texto | Que gane el texto |
-
-**Qué dicen los controles** (sin la carta):
-
-- **Prueba 7:** detecta una tabla ordenada en el 95 % de los casos si casi todas las sílabas se escriben con sílabas, y en el 48 % si son la mitad. Falsas alarmas, menos del 1 %.
-- **Prueba 8:** la detecta siempre; falsas alarmas, 2 %.
-- **Prueba 9:** solo un tercio de las diez parejas mejores son equivalentes de verdad. Por eso no se propondrá ninguna pareja concreta.
-- **Prueba 10:** detecta un cambio sencillo entre el 87 y el 100 % de las veces; falsas alarmas, 2 %.
+La tanda 12 a 16 se prepara después de publicar las pruebas 2 a 11.
 
 ## Decisiones
 
@@ -281,14 +376,13 @@ Tanda 7 a 11, planteada el 2026-12-25. Scripts escritos, controles calibrados y 
 | 2026-12-25 | Reservar el pasaje B+C (298 signos) para comprobar claves | Una lectura solo cuenta si funciona en texto no usado para obtenerla |
 | 2026-12-25 | No relanzar las lecturas cortadas por el filtro | Sería esquivar un control de seguridad |
 | 2026-12-25 | Marcha automática: cinco pruebas, 10 minutos de espera; a GitHub cada diez | Lo pidió la persona usuaria |
+| 2026-12-25 | No gastar el pasaje B+C en la tabla que salió mejor en la prueba 10 | No aguanta la revisión; el pasaje reservado sirve una sola vez |
 | 2026-12-25 | No resolver aún los siete desacuerdos | Conviene hacerlo con la segunda lectura completa y el protocolo corregido |
 
 La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y aquí se ha hecho.
 
 ## Siguiente paso propuesto
 
-1. **Completar la segunda lectura** de las 51 líneas que tienen una sola. Lo mejor es una persona, aunque sea en una parte: además daría la comprobación que falta frente
-   a lectores iguales.
-2. **Versión 2 del protocolo**, con código para la «e» suelta, y revisar los siete desacuerdos sobre la imagen.
-3. **Hacer las pruebas 7 a 11**, preparadas sobre el pasaje A.
-4. **Decidir si se descarga la clave de 1675.** Requiere permiso.
+1. **Mejorar el buscador** hasta que resuelva los textos de control sin ayuda. Solo entonces se aplicará al pasaje A, y lo que salga se comprobará en B+C.
+2. **Decidir si se descarga la clave de 1675.** Requiere permiso. La prueba 11 le da más valor: bastaría con que compartiera una décima parte de los signos.
+3. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos con la versión 2 del protocolo.
