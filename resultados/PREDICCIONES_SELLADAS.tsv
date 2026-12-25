@@ -7,3 +7,5 @@ prueba	archivo	sha256	fecha	sellado
 3	resultados/prueba_repeticiones_al_registrar.py.txt	b7b4b6033f577843d8ba10e132269aa13982df5f26c117a58ae4cd28d4d8fb8d	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
 4	resultados/prueba_raya_punto_prediccion.json	9d5d6b31f99c0ef14bb42cfefd9f139d88e4ba37aeaec1a145a12df65adf9c23	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
 4	resultados/prueba_raya_punto_al_registrar.py.txt	d1d665e88e40ac7a8351d66bac65b60e0a8873da2f4a270a4f7160b3dc227601	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
+5	resultados/prueba_misma_tabla_prediccion.json	fea49e7e8e71a68b3c73057724dd67000ba96594bc5fc3fedb0eb852671f16d4	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar
+5	resultados/prueba_misma_tabla_al_registrar.py.txt	56523c04418397a711385fca1e3f868620ce56d5a341881e0b27742819e90fb6	2026-12-25T06:17:29+01:00	commit local propio, antes de comprobar

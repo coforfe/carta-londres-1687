@@ -1,0 +1,10 @@
+{
+ "prueba": 5,
+ "medida_principal": "mayor cambio de frecuencias en el pasaje A (base y raya, lector 1) frente al umbral de los controles con una sola tabla",
+ "umbral": 5.2322,
+ "P1": "el cambio no supera el umbral: una sola tabla",
+ "refuta": "que lo supere",
+ "limite": "un cambio de solo una parte de los signos se detecta peor; ver la calibración",
+ "ya_visto": "imágenes de todas las páginas; no se han comparado frecuencias entre folios",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
