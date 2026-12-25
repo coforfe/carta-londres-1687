@@ -348,7 +348,10 @@ diez parejas mejores son ciertas, menos de la mitad exigida para proponer alguna
 **Antes de mirar.** Solo textos de control de la clase S2; la carta no se toca. El buscador de la prueba 6 trabaja con más texto, o con 865 signos y una parte de los signos ya conocida, elegida al azar. Se cuentan los aciertos en los signos no
 conocidos. Predicción: con una cuarta parte conocida acierta el 50 % o más (P1), y eso ayuda más que tener 3.000 signos (P2). Sellada en `86a12a0`.
 
-**Resultado.** **Basta con conocer muy poco de la tabla.**
+> **Aviso (ensayos posteriores, el mismo día).** Esto vale para tablas de letras y sílabas de dos, con palabras. Con sílabas de tres letras, conocer el 10 % solo dio entre un 8 y un 21 % de acierto, en cuatro ensayos.
+> Lo mide en regla la prueba 19.
+
+**Resultado.** **Basta con conocer muy poco de la tabla, si es de esta clase.**
 
 | Signos | Parte conocida | Acierto mediano | Veces que llega al 50 % |
 |:---:|:---:|:---:|:---:|
@@ -457,7 +460,26 @@ antes de sellar, daba por buenas 10 de 13 tablas equivocadas.
 
 ## Pruebas preparadas
 
-PENDIENTE17
+Tanda 17 a 21, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
+
+**La idea general.** Antes de seguir buscando hay que saber qué clase de tabla tiene la carta, porque de eso depende todo: si se puede resolver con lo que hay, si ayudaría la clave de 1675 y cuántas cartas más harían falta. Los controles de las
+pruebas 18 a 20 son a la medida de la carta: usan las tablas que encuentre la 17.
+
+| N.º | Pregunta | Qué se mide | Predicción |
+|:---:|:---|:---|:---|
+| 17 | ¿Qué tablas dan un reparto de signos como el de la carta? | Las 160 más parecidas de 8.000 tablas inventadas | No se podrá decidir si hay sílabas de tres letras; pocas variantes por letra |
+| 18 | Con una tabla así, ¿es la verdadera la que mejor suena? | Si alguna tabla falsa puntúa mejor, en 14 controles | En más de la mitad gana una falsa |
+| 19 | ¿Qué parte de la tabla habría que conocer? | Aciertos con el 10, 25 y 50 % conocido | El 10 % no basta; el 25 %, sí |
+| 20 | ¿Cuántos signos harían falta? | Si gana la tabla verdadera con 2.000 y 5.000 signos | Con 5.000, casi siempre |
+| 21 | Con seis veces más búsqueda, ¿sale una tabla para la carta? | La nota frente al umbral de la prueba 12 | Tampoco |
+
+**Qué dicen los controles** (sin la carta):
+
+- **Prueba 17:** cuando dice con seguridad si hay sílabas de tres letras, acierta el 97 %; lo dice así en el 74 % de los casos. Los intervalos del 90 % contienen el valor verdadero entre el 89 y el 99 % de las veces.
+- **Pruebas 18 a 20:** solo se ha ensayado que funcionan. Dependen de la 17 y se hacen enteras después.
+- **Prueba 21:** resuelve 3 de los 4 textos que la prueba 12 dejó sin resolver, y el barajado sigue sin pasar. Si la carta no pasa, apunta a que su tabla no es de letras y sílabas de dos.
+
+Se descartó una versión de la prueba 21 con un buscador que conoce sílabas de tres letras: con 865 signos no encontraba una tabla estable en ningún control, así que su resultado no habría dicho nada de la carta.
 
 ## Decisiones
 

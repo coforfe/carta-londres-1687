@@ -1,0 +1,9 @@
+medida,valor
+acierta si hay sílabas de tres letras,0.902
+"veces que lo dice con probabilidad de 0,8 o más",0.735
+acierta cuando lo dice así,0.973
+el valor verdadero cae en el intervalo del 90 %: palabras,0.912
+el valor verdadero cae en el intervalo del 90 %: variantes_letra,0.995
+el valor verdadero cae en el intervalo del 90 %: variantes_silaba,0.895
+el valor verdadero cae en el intervalo del 90 %: nulos,0.89
+distancia media (percentil 99),2.004
