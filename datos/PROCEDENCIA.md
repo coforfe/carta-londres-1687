@@ -50,3 +50,19 @@ Para la prueba 14 se copiaron también del Libro Mudo, el 2026-12-25 y sin desca
 | `referencia/pg218_latin_caesar.txt` | https://www.gutenberg.org/cache/epub/218/pg218.txt | César, *De Bello Gallico* I-IV, latín | `84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c` |
 | `referencia/pg23306_latin_descartes.txt` | https://www.gutenberg.org/cache/epub/23306/pg23306.txt | Descartes, *Meditationes de prima philosophia*, latín | `d6fea49898f02970a21e45bf7eebe3527272cd30418adf628e2b850f7d7ff0ad` |
 | `referencia/pg21424_it_boccaccio_comento1.txt` | https://www.gutenberg.org/ebooks/21424.txt.utf-8 | Boccaccio, *Il Comento alla Divina Commedia*, vol. 1, italiano | `73e9f3de7bd6f0ccf5326e64815c9b1b7fdefede42751cc3d4547abeac5f73d5` |
+
+## Clave de las cartas de Ronquillo de 1675 (Zenodo)
+
+- **Obra:** Miguel Vázquez-Prada Baillet, *Pedro Ronquillo to the Marqués de los Balbases, London, December 1675: transcription, key and reading of five cipher pieces*, versión 1.0.1, 2026-12-15.
+  DOI [10.5281/zenodo.25240937](https://doi.org/10.5281/zenodo.25240937). Originales: Archivo Histórico Nacional, Diversos-Colecciones 155, N.13.
+- **Derechos:** CC BY 4.0, según la ficha de Zenodo leída el 2026-12-25.
+- **Permiso de descarga:** autorizada por la persona usuaria el 2026-12-25. Es el único archivo de la ficha.
+- **URL:** `https://zenodo.org/api/records/25240937/files/ronquillo_dic1675_v1.0.1.zip/content`
+
+| Archivo | Bytes | MD5 (igual al de Zenodo) | SHA-256 |
+|:---|:---:|:---:|:---|
+| `raw/ronquillo_dic1675_v1.0.1.zip` | 900.374 | `d1a915f3926f7ab7f8655c08de1e3918` | `fe34fc4017bfbb277d2adfdc53bd55e4d8233501d94d4e57af992da4ea0be259` |
+
+- Extraídos en `derivados/ronquillo_dic1675/`, sin cambios: claves K1 y K2, reglas de lectura y documentos de presentación. No se ha ejecutado ningún programa del paquete.
+- **NO VERIFICADO:** la clave la recuperaron agentes de IA (Claude) dirigidos por el autor, según la propia ficha, y ningún experto la ha revisado todavía. El autor declara que tiene valor el 97 % de los signos de aquellas cartas y que K2 no se
+  ha probado en una carta nueva.
