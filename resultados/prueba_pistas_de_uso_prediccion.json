@@ -1,0 +1,8 @@
+{
+ "prueba": 33,
+ "medida_principal": "acierto mediano en 16 controles, sin pista y con ella",
+ "P1": "con la pista mejora en 12 controles o más",
+ "P2": "aun así, la mediana no llega al 40 %",
+ "ya_visto": "seis ensayos con el mismo peso: de 1 a 17 % sin pista y de 11 a 34 % con ella",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}

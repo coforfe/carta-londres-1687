@@ -758,7 +758,8 @@ textos y la medida los reconoce a los 9; con clases barajadas, ninguno de 10.
 
 ## Pruebas preparadas
 
-Ninguna. La tanda 32 a 36 se plantea después de publicar las pruebas 22 a 31.
+**En pausa desde el 2026-12-25**, a petición de la persona usuaria. La tanda 32 a 36 tiene los scripts escritos, pero no está sellada ni se ha hecho nada con ella en la carta. Calibradas: 32 (mezcla de clases por forma), 33 (pistas del uso) y 36
+(grupos casi iguales). Sin calibrar: 34 (tabla con pistas del uso) y 35 (otras relaciones entre forma y clase).
 
 ## Decisiones
 

@@ -1,0 +1,9 @@
+{
+ "prueba": 36,
+ "medida_principal": "parejas de signos del pasaje A que comparten contexto en dos sitios o más (base y raya, lector 1)",
+ "controles": "las parejas con un sitio en común valen lo mismo el 7 % de las veces; con dos o más, el 22 %; dos signos al azar, el 1 %",
+ "P1": "habrá al menos una pareja con dos sitios en común o más",
+ "lectura": "son candidatas a valer lo mismo, no una lectura",
+ "ya_visto": "lista de grupos repetidos de la prueba 3 y prueba 9",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}

@@ -1,0 +1,11 @@
+{
+ "prueba": 32,
+ "medida_principal": "parte de sílabas entre los signos escritos como sílaba sin raya, frente a los números menores de 100 (signos que salen 3 veces o más)",
+ "umbral": "p <= 0,05",
+ "controles": "con un 80 % de sílabas en un grupo y un 40 % en el otro, la diferencia se detecta solo una de cada cuatro veces: un «no» dirá poco",
+ "P1": "no quedará claro: p > 0,05",
+ "refuta": "p <= 0,05",
+ "secundaria": "la mezcla en los demás grupos, sin predicción",
+ "ya_visto": "prueba 28, que ya daba una diferencia en la misma dirección: no es una predicción a ciegas",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
