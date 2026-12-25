@@ -1,0 +1,11 @@
+{
+ "prueba": 1,
+ "medida_principal": "signo (base y raya), lector 1 con lector 2",
+ "umbral_para_seguir": 0.9,
+ "P1": "lector 1 y lector 2 (mismo modelo, orden inverso) coinciden en el signo entre el 94 y el 99 %",
+ "P2": "el punto coincide menos que el signo",
+ "P3": "lector 3 (otro modelo) coincide con cada uno en el 85 % o más, y menos que ellos entre sí",
+ "P4": "donde ni lector 1 ni lector 2 dudan, coinciden en el signo en el 97 % o más",
+ "P5": "los desacuerdos de base mas frecuentes seran entre numeros (4 y 9, 3, 5, 7 y 9), no entre silabas",
+ "ya_visto": "quien fija la prediccion habia mirado todas las paginas y contado unos 1.162 signos en 91 lineas"
+}
