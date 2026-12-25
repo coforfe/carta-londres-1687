@@ -1,7 +1,7 @@
 # La carta de Londres de 1687: qué hay en las ocho imágenes
 
 Biblioteca Nacional de España, Mss/9400, ff. 20-27r (imágenes 22 a 29). Registro de trabajo, 2026-12-25.
-Primero, la descripción de las fotos; después, la transcripción (prueba 1). No hay ningún intento de descifrado.
+Primero, la descripción de las fotos; después, la transcripción (prueba 1) y las pruebas que llevaron a la tabla (38 y 39).
 
 ## En breve
 
@@ -85,7 +85,7 @@ en páginas distintas. Eso es útil porque puede indicar palabras repetidas, per
   - El día 22. En el f. 26v el margen interior corta el número y solo se ve el primer «2»; el pliego de noticias sí pone 22.
   - Que del f. 23v se pasa al 26r. El sentido continúa («las demás / y no sé si se hace algún reparo») y el «3» marca el tercer pliego.
 - **Comprobado:** la clave de las cartas de Ronquillo de 1675 no es la de esta carta (prueba 37).
-- **Comprobado:** las sílabas escritas van por filas, una consonante con sus vocales, y la tabla provisional da castellano seguido (prueba 38). Falta comprobarla en el pasaje reservado.
+- **Comprobado:** las sílabas escritas van por filas, una consonante con sus vocales, y la tabla cerrada con el pasaje A funciona en el pasaje reservado (pruebas 38 y 39).
 - **NO VERIFICADO:** que nadie haya leído ya esta carta.
 
 ## Límites de las fotos
@@ -816,6 +816,41 @@ con los signos sueltos tal como salieron: *pe-ro-p-ro-cu-ra-re-te-ne-r-ma | s-_-
 
 **Límite.** Es una **tabla provisional, no una lectura cerrada.** Faltan por fijar muchos signos sueltos que salen pocas veces, y las filas de *g*, *l*, *h*, *y* y *z* necesitan revisión. No se ha comprobado en el pasaje reservado, que sigue sin abrir y sirve una sola vez.
 
+### Prueba 39 · ¿Funciona la tabla cerrada en el pasaje reservado? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_tabla_cerrada.py` `analisis/tabla_1687.py` `analisis/prueba_clave_1675.py` `analisis/prueba_filas.py` `analisis/buscador_filas.py` `analisis/buscador_amplio.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280039
+- **Orden:** `python3 -I analisis/tabla_1687.py . ; python3 -I analisis/prueba_tabla_cerrada.py . calibrar ; python3 -I analisis/prueba_tabla_cerrada.py . comprobar`
+- **Resultados:** `resultados/tabla_1687_v1.csv` `resultados/tabla_1687_v1_pasaje_a.txt` `resultados/prueba_tabla_cerrada.csv` `resultados/prueba_tabla_cerrada_calibracion.csv` `resultados/prueba_tabla_cerrada_pasaje_reservado.txt`
+- **Predicción sellada:** `resultados/prueba_tabla_cerrada_prediccion.json`
+
+**Antes de mirar.** La tabla se cerró solo con el pasaje A: las filas de la prueba 38, tres filas corregidas y los signos sueltos que el contexto dejaba claros (125 de 147 signos). Se mide cuánta de su ventaja sobre 999 tablas barajadas se conserva en el
+pasaje reservado. Predicción: conserva más de 0,6 (P1) y tiene valor el 85 % de los signos o más (P2). Sellada con la huella de la tabla en `e753a37`, antes de abrir el pasaje.
+
+| Controles (20 de cada clase) | Parte que se conserva (mediana) | Pasan de 0,6 |
+|:---|:---:|:---:|
+| Tabla con las filas buenas | 0,75 | 95 % |
+| Tabla ajustada con filas falsas | 0,43 | 0 % |
+
+La medida se cambió una vez antes de sellar: la primera contaba también las frecuencias y dejaba pasar el 10 % de las tablas falsas.
+
+**Resultado.** **Sí. P1 y P2 se cumplen: conserva 0,90 (p = 0,001) y tienen valor 263 de 298 signos (88 %).** Es la primera lectura de esta carta que supera la condición del proyecto: la misma clave funciona en texto que no se usó para obtenerla.
+
+Dos trozos, con la ortografía y la puntuación añadidas. Entre < >, los signos sin valor; entre [ ], lo que se completa por el sentido:
+
+- *Pasaje A, ff. 22r-22v:* «…de la brevedad con que han hecho partir a <94> al marqués de Albeville, y de la disimulación de o[t]ro caballero que ha ido con él, que no sea para pasar a Hanover. Y solo lo digo a V.E. porque nunca tengo por conveniente referir sospechas
+  que solo tienen en <din> <#> [l]os que ofrece la imaginación; pero procuraré tener más claridad para el correo que viene».
+- *Pasaje reservado, ff. 23r-23v:* «…se va mejorando la inclinación de esta <B_> <2-> aquí a nosotros, y yo quisiera que esto se atendiera y que no perdiésemos el medio del marqués Cataneo, que la domina»; más abajo, «con pretexto de la religión y […] del preñado».
+
+**Qué es seguro y qué no.**
+
+- **Comprobado:** las filas de sílabas y las letras sueltas más usadas.
+- **Inferido:** las palabras enteras (*Francia*, *franceses*, *marqués*, *materia*, *todo*, *fuerza*, *Rey*), por el contexto y porque sus números siguen el orden alfabético. «Marqués» encaja también en el pasaje reservado, delante de «Cataneo».
+- **Comprobado en las fotos del pasaje A:** la transcripción juntaba dos signos, «13» con raya (*n*) y «19» con raya (*t*). También parece confundir a veces *be/pe* y *bi/pi* (inferido).
+- **NO VERIFICADO:** que el «preñado» sea el de la reina María de Módena y que «Albeville» sea el enviado inglés en La Haya. Cuadran con las fechas, pero falta cotejarlo con una fuente.
+
+**Límite.** El pasaje reservado ya está gastado: no puede volver a servir de prueba. Lo que se corrija desde ahora es edición del texto, no comprobación. Quedan 22 signos del pasaje A sin valor.
+
 ## Pruebas preparadas
 
 **En pausa desde el 2026-12-25**, a petición de la persona usuaria. La tanda 32 a 36 tiene los scripts escritos, pero no está sellada ni se ha hecho nada con ella en la carta. Calibradas: 32 (mezcla de clases por forma), 33 (pistas del uso) y 36
@@ -830,14 +865,14 @@ con los signos sueltos tal como salieron: *pe-ro-p-ro-cu-ra-re-te-ne-r-ma | s-_-
 | 2026-12-25 | Marcha automática: cinco pruebas, 10 minutos de espera; a GitHub cada diez | Lo pidió la persona usuaria |
 | 2026-12-25 | No gastar el pasaje B+C en la tabla que salió mejor en la prueba 10 | No aguanta la revisión; el pasaje reservado sirve una sola vez |
 | 2026-12-25 | El pasaje B+C sigue cerrado | La prueba 12 no superó su umbral |
+| 2026-12-25 | Abrir el pasaje B+C con la tabla sellada (prueba 39) | Lo aprobó la persona usuaria; ya no sirve para más comprobaciones |
 | 2026-12-25 | No resolver aún los siete desacuerdos | Conviene hacerlo con la segunda lectura completa y el protocolo corregido |
 
 La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y aquí se ha hecho.
 
 ## Siguiente paso propuesto
 
-1. **Cerrar la tabla** con el pasaje A: añadir la fila *ca, que, qui, co, cu* y fijar los signos sueltos (prueba 38).
-2. **Comprobarla una sola vez en el pasaje reservado B+C**, con la predicción sellada antes de abrirlo.
-3. **Escribir la lectura comentada**, marcando lo dudoso, si la comprobación sale bien.
-4. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. El paquete de 1675 ya descargado trae cartas del propio Ronquillo.
-5. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
+1. **Escribir la lectura comentada** de los dos pasajes, marcando lo dudoso.
+2. **Revisar la transcripción con las fotos** allí donde la lectura señala un signo confundido (13 y 19 con raya, *be/pe*, *bi/pi*).
+3. **Fijar las palabras enteras que faltan** y cotejar nombres y hechos con fuentes históricas.
+4. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.

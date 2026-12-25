@@ -9,7 +9,7 @@
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 38 (32 to 36 are pending).*
+*Last updated: 25 December 2026, after test 39 (32 to 36 are pending).*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
 cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
@@ -29,14 +29,16 @@ CC BY 4.0; cropped, with the mark added.*
 - **They can be transcribed repeatably.** Two independent readings agree on 98.6% of the signs, in the 40 lines where they could be compared (test 1).
 - **It behaves like real text**, written with a single table throughout the first passage: groups of signs repeat like words (tests 3 and 5).
 - **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, very probably without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
-- **Its table is arranged in rows, and that has made it possible to find a provisional table.** Each series of written syllables stands for another consonant with the same vowels: *ba, be, bi* are *ca, ce, ci*; *ca, ce, ci* are *da, de, di* (test 38).
+- **Its table is arranged in rows, and that has made it possible to find it.** Each series of written syllables stands for another consonant with the same vowels: *ba, be, bi* are *ca, ce, ci*; *ca, ce, ci* are *da, de, di* (test 38).
+- **The table works on text that was not used to make it.** It was settled on the first passage and checked only once on the second, where it keeps 90% of its advantage; a false table keeps 43% (test 39).
+- **Most of the letter can now be read.** Among other things it speaks of the marquis of Albeville, of Hanover, and of the "inclination" towards the Spaniards of someone at court.
 - **Without that clue it did not come out:** in 10 of 14 controls, some false table sounded better than the true one (test 18).
 - **The bar changes the sign** and is not a deletion (test 4).
 - **The letter does not carry a written solution** on the pages seen.
 
 ### What we do not know
 
-- **What it says, with certainty.** The provisional table gives running Spanish in many lines, but it has not yet been checked on the second passage, which was set aside for that purpose.
+- **What it says word for word.** The annotated reading is still to be written: 22 signs of the first passage have no value yet, and the transcription confuses some similar signs.
 - **What the rarer single signs stand for**, above all the numbers. The idea of the rows came from the key to other Ronquillo letters, from 1675, published by
   [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937). That key is not the one of this letter (test 37), but it shows how they were made.
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
@@ -177,10 +179,11 @@ cropped and enlarged.*
 | 31 | If the shape of a sign told its kind, would a table for the letter emerge? | **It does not**, at least with the simplest relation |
 | 37 | Does the 1675 Ronquillo key fit this letter? | **No**: it is another table. That one goes in rows: *ra, re, ri, ro, ru* are consecutive numbers |
 | 38 | Does the table of the letter go in rows, like the 1675 one? | **Yes, very clearly**, for the written syllables. A provisional table emerges that gives running Spanish |
+| 39 | Does the settled table work on the reserved passage? | **Yes**: it keeps 90% of its advantage and gives a value to 88% of the signs |
 
 ## What comes next
 
-1. Settle the table with the first passage and check it, only once, on the second.
+1. Write the annotated reading of both passages and check the confused signs against the photographs.
 2. Obtain another clue from outside: other enciphered letters by Ronquillo, or a deciphered copy, even of a few lines.
 3. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
 4. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
@@ -218,7 +221,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-The first two do not need the photographs. Repeating test 37 requires the 1675 key, and tests 2 to 31, 37 and 38 require the control texts listed in `datos/PROCEDENCIA.md` and the numba library; test 28 also needs scikit-learn. The readings themselves were made by a model looking at the images, so no script repeats them.
+The first two do not need the photographs. Repeating test 37 requires the 1675 key, and tests 2 to 31 and 37 to 39 require the control texts listed in `datos/PROCEDENCIA.md` and the numba library; test 28 also needs scikit-learn. The readings themselves were made by a model looking at the images, so no script repeats them.
 
 ## Credits
 
