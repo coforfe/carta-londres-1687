@@ -1,0 +1,8 @@
+{
+ "prueba": 22,
+ "medida_principal": "acierto mediano en los signos que no salen en el trozo conocido, 10 controles como la carta por longitud",
+ "P1": "con un renglón (13 signos) no llega al 25 %",
+ "P2": "con 100 signos (unos ocho renglones) llega al 50 %",
+ "ya_visto": "prueba 19: con el 25 % de los signos conocido, 70 % de acierto",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
