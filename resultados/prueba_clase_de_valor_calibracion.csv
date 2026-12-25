@@ -1,0 +1,8 @@
+signos,cuantos,aciertos,diciendo_siempre_lo_mas_comun_o_precision
+todos,8829,0.702,0.614
+seguros,3053,0.902,
+vocal,699,0.34,0.748
+consonante,1342,0.392,0.657
+sílaba,5423,0.947,0.711
+palabra,863,0.093,0.567
+nulo,502,0.44,0.642

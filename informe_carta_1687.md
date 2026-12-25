@@ -653,7 +653,25 @@ Con la clave de 1675, este método daría un sí fiable si coincide en la mitad 
 
 ## Pruebas preparadas
 
-Ninguna todavía. La tanda 27 a 31 se está preparando.
+Tanda 27 a 31, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
+
+**La idea general.** En los ensayos ha aparecido una pista que cambia el panorama: el buscador falla si no sabe nada de los signos, pero acierta bastante si sabe de qué *clase* es cada uno (letra, sílaba, palabra o nada), aunque no sepa qué vale.
+La tanda mira si la clase se puede averiguar por el uso (28) o por la forma (27 y 31), y cuánto ayuda (30).
+
+| N.º | Pregunta | Qué se mide | Predicción |
+|:---:|:---|:---|:---|
+| 27 | ¿Están los números en orden? | Si los números vecinos se usan con frecuencia parecida | Sí (no es a ciegas: ya se había visto la lista de usos) |
+| 28 | ¿Se puede saber qué clase de valor tiene cada signo? | Un modelo entrenado con 500 textos de control | Los signos seguros serán sobre todo sílabas; sílabas escritas y números no se distinguirán |
+| 29 | ¿Se reconoce mejor una clave parecida con una nota más robusta? | Veces que se reconoce, en 200 controles por caso | Si acierta el 25 %, en el 40 % de los casos o más |
+| 30 | ¿Cuánto ayudaría saber la clase de cada signo? | Aciertos con todas, tres cuartas partes, la mitad o ninguna | Con todas, 50 % o más; con la mitad, menos del 25 % |
+| 31 | Si la forma dijera la clase, ¿saldría una tabla para la carta? | Nota y acuerdo frente a clases barajadas | No |
+
+**Qué dicen los controles** (sin la carta):
+
+- **Prueba 27:** reconoce el orden en el 70 % de los casos; falsas alarmas, 0,5 %.
+- **Prueba 28:** acierta el 70 % de los signos (diciendo siempre «sílaba» se acierta el 61 %). Cuando está seguro, el 90 %.
+- **Prueba 29:** con otros 50 controles reconoce la mitad de las claves que aciertan un 25 %, y ninguna falsa. Se descartó una versión que dejaba a la clave corregirse: reconocía menos.
+- **Prueba 31:** con las clases verdaderas resuelve 9 de 10 textos; con clases barajadas, ninguno de 10. La medida los separa sin errores. Si la carta no pasa, la forma no dice la clase de esa manera sencilla.
 
 ## Decisiones
 
