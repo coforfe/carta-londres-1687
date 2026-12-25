@@ -1,0 +1,12 @@
+{
+ "prueba": 12,
+ "medida_principal": "nota de la mejor tabla de 16 arranques en el pasaje A (base y raya, lector 1)",
+ "umbral": -4.2342,
+ "como_se_fija": "la nota más alta de los controles barajados o mal resueltos (acierto menor del 30 %), más 0,05",
+ "controles_bien_resueltos_S2_S3": "10 de 20, y 9 de ellos superan el umbral",
+ "P1": "la nota de la carta supera el umbral",
+ "P2": "sus dos mejores tablas leen igual al menos la mitad del texto",
+ "lectura": "superarlo es señal fuerte; no superarlo dice poco, porque el buscador tampoco resuelve una buena parte de los controles",
+ "ya_visto": "pruebas 2 a 11; con el buscador antiguo la carta dio -4,50 y barajada -4,71",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}

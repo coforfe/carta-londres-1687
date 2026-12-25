@@ -21,3 +21,5 @@ prueba	archivo	sha256	fecha	sellado
 10	resultados/prueba_cambio_sencillo_al_registrar.py.txt	e1577dbfd2a60ee4c38ce844c4fb064022465aa57ef1f4f53f4b9fb5659e9f88	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
 11	resultados/prueba_que_ayudaria_prediccion.json	c7063f855de2a037bf1cff11511cd4e29bed77326806ca95bc28f4ed015463dd	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
 11	resultados/prueba_que_ayudaria_al_registrar.py.txt	700eb96cef77a2e6f234a54f5785079c73e6a911d5b62d1a94c648a610657493	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
+12	resultados/prueba_buscar_tabla_prediccion.json	717b055f8e416a4c237b6719edbb029961751bdc973544da92fd89c5107922eb	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
+12	resultados/prueba_buscar_tabla_al_registrar.py.txt	cea4ff41537206472d36ab9bec33d5136591a6ee29ee14aed6cc9ae3afe5260a	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
