@@ -42,3 +42,11 @@ El servidor puede generar cada PDF en el momento: otra descarga podría tener un
 
 Se usa desde la prueba 2 para fabricar cartas de control: la primera parte, para los controles; la segunda, para los modelos de lengua. No va a git; para
 repetir las calibraciones hay que descargarlo y guardarlo en `datos/referencia/`.
+
+Para la prueba 14 se copiaron también del Libro Mudo, el 2026-12-25 y sin descarga nueva, tres textos de Project Gutenberg (dominio público, con sus términos):
+
+| Archivo | Origen | Contenido | SHA-256 |
+|:---|:---|:---|:---|
+| `referencia/pg218_latin_caesar.txt` | https://www.gutenberg.org/cache/epub/218/pg218.txt | César, *De Bello Gallico* I-IV, latín | `84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c` |
+| `referencia/pg23306_latin_descartes.txt` | https://www.gutenberg.org/cache/epub/23306/pg23306.txt | Descartes, *Meditationes de prima philosophia*, latín | `d6fea49898f02970a21e45bf7eebe3527272cd30418adf628e2b850f7d7ff0ad` |
+| `referencia/pg21424_it_boccaccio_comento1.txt` | https://www.gutenberg.org/ebooks/21424.txt.utf-8 | Boccaccio, *Il Comento alla Divina Commedia*, vol. 1, italiano | `73e9f3de7bd6f0ccf5326e64815c9b1b7fdefede42751cc3d4547abeac5f73d5` |

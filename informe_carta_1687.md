@@ -367,7 +367,25 @@ conocidos. Predicción: con una cuarta parte conocida acierta el 50 % o más (P1
 
 ## Pruebas preparadas
 
-La tanda 12 a 16 se prepara después de publicar las pruebas 2 a 11.
+Tanda 12 a 16, planteada el 2026-12-25. Scripts escritos, controles calibrados y predicciones selladas. **Aún no se ha mirado el resultado en la carta.**
+
+**La idea general.** Hay un buscador nuevo que resuelve sin ayuda parte de los textos de control. Se aplica al pasaje A y, solo si la nota es buena, se comprueba la tabla en el pasaje reservado.
+
+| N.º | Pregunta | Qué se mide | Predicción | Qué cuenta como éxito |
+|:---:|:---|:---|:---|:---|
+| 12 | ¿Encuentra el buscador una tabla para la carta? | El parecido a castellano de lo que sale | Sí | Una nota mejor que −4,23 |
+| 13 | ¿Funciona esa tabla en el pasaje reservado? | Lo mismo en B+C, sin tocar la tabla | Sí, si se llega a abrir | Una ventaja de 1,5 sobre repartir los valores |
+| 14 | ¿Castellano, italiano o latín? | Con qué lengua mejora más el texto | Castellano | Ganar por 0,048 o más |
+| 15 | ¿Se lee mejor con rayas, sin ellas o con puntos? | Con qué forma de anotar mejora más | Con rayas y sin puntos | Ganar; los controles aciertan 7 de 8 |
+| 16 | ¿Qué dificultad impediría resolverla? | Controles con una dificultad añadida; la carta no se toca | Lo que más estorba son las sílabas de tres letras | — |
+
+**Qué dicen los controles** (sin la carta):
+
+- **Prueba 12:** resuelve 10 de 20 textos complejos, y 9 de ellos superan el umbral. Ningún texto barajado ni mal resuelto lo supera. En la clase S2, con menos de 165 signos distintos resuelve 7 de 8; la carta tiene 147. No superar el
+  umbral no refutaría nada por sí solo.
+- **Prueba 13:** alcanzan la ventaja 9 de 10 tablas buenas y ninguna de 13 malas. **Se rediseñó antes de sellarla:** la primera versión daba por buenas 10 de 13 tablas equivocadas. El umbral se fijó mirando estos mismos controles.
+- **Prueba 14:** acierta la lengua en 14 de 15 controles, y en 13 con la ventaja mínima.
+- **Prueba 15:** la forma verdadera gana en 7 de 8 controles, tanto a juntar signos como a partirlos. Con menos búsqueda eran 6 de 8, por debajo de lo exigido, y se aumentó el esfuerzo antes de sellar.
 
 ## Decisiones
 

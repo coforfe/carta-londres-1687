@@ -1,0 +1,16 @@
+lengua_verdadera,caso,mejora_castellano,mejora_italiano,mejora_latín,gana,ventaja
+castellano,0,0.454,0.4501,0.4017,castellano,0.0038
+castellano,1,0.535,0.2851,0.262,castellano,0.2499
+castellano,2,0.205,0.2626,0.2908,latín,0.0281
+castellano,3,0.7291,0.2727,0.287,castellano,0.4421
+castellano,4,0.7866,0.331,0.2837,castellano,0.4556
+italiano,0,0.1909,0.2858,0.2149,italiano,0.071
+italiano,1,0.1992,0.7278,0.2116,italiano,0.5162
+italiano,2,0.2008,0.7788,0.1731,italiano,0.578
+italiano,3,0.2762,0.7315,0.2446,italiano,0.4552
+italiano,4,0.2814,0.4697,0.2031,italiano,0.1883
+latín,0,0.1715,0.23,0.3358,latín,0.1059
+latín,1,0.2086,0.2132,0.5789,latín,0.3657
+latín,2,0.2804,0.3238,0.5329,latín,0.2091
+latín,3,0.2394,0.2405,0.5025,latín,0.262
+latín,4,0.2232,0.2973,0.5686,latín,0.2713
