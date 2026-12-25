@@ -1,0 +1,12 @@
+{
+ "prueba": 13,
+ "medida_principal": "ventaja: nota del pasaje B+C (298 signos, lector 2) con la tabla de la prueba 12 menos la media de 999 repartos de sus valores entre signos de frecuencia parecida",
+ "ventaja_minima": 1.5,
+ "controles": "la alcanzan 9 de 10 tablas bien resueltas (acierto del 60 % o más) y 0 de 13 malas o de textos barajados; la mayor de las malas, 1.091",
+ "aviso": "el p por sí solo no vale: también sale pequeño con tablas que aciertan poco. La ventaja mínima se fijó mirando estos mismos controles",
+ "condicion": "solo se abre el pasaje si la prueba 12 supera su umbral",
+ "P1": "si se abre, la ventaja es 1,5 o más",
+ "refuta": "una ventaja menor: la tabla no se usaría como lectura",
+ "ya_visto": "imágenes de los ff. 23r y 23v y la primera línea de la cifra de 23r en la figura del README; ninguna cuenta sobre ese pasaje",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
