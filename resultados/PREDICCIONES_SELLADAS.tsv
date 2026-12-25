@@ -13,3 +13,5 @@ prueba	archivo	sha256	fecha	sellado
 6	resultados/prueba_recuperar_clave_al_registrar.py.txt	ad58475f8ad5d2411d0d81f58bf8721cc1a1db742d6a995f2282f5b210690837	2026-12-25T06:21:42+01:00	commit local propio, antes de comprobar
 7	resultados/prueba_tabla_ordenada_prediccion.json	d0a6dd9fe09f9cf44b5e722edd0cefe7768da5f1416c103bfa6beeb4ec06ec61	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
 7	resultados/prueba_tabla_ordenada_al_registrar.py.txt	27de8280a03dfa8e66a9a5d3ea251c03c6444d8e6ef46047cc02360d21c0fd7a	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
+8	resultados/prueba_papeles_prediccion.json	94b496252748575e709d88008b69bb0bc97397db4aa481cf7d497ca2ca971a35	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar
+8	resultados/prueba_papeles_al_registrar.py.txt	404c21a7789d50e2e0cbdde76c3459d9708148d96dd5fe0d9b1d3d3e5943b5ad	2026-12-25T06:38:50+01:00	commit local propio, antes de comprobar

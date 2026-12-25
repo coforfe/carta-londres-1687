@@ -1,0 +1,8 @@
+{
+ "prueba": 8,
+ "medida_principal": "orden entre familias seguidas en el pasaje A (base y raya) frente a 999 repartos; umbral p <= 0,01",
+ "P1": "las familias hacen papeles distintos: p <= 0,01",
+ "refuta": "p > 0,01, si los controles lo detectan el 80 % o más",
+ "ya_visto": "las pruebas 2 a 6 y la lista de grupos repetidos; no se ha contado qué familia sigue a cuál",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
