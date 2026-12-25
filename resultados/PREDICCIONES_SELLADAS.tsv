@@ -55,3 +55,5 @@ prueba	archivo	sha256	fecha	sellado
 27	resultados/prueba_numeros_en_orden_al_registrar.py.txt	ae09c51e3eaacab08ac377305248f19431a49d697587bcb3b1d855841bfb66eb	2026-12-25T09:44:48+01:00	commit local propio, antes de comprobar
 28	resultados/prueba_clase_de_valor_prediccion.json	bfbd4ce95c047f98814b98376f776746db7700993a6c01d1e5b12710d5231cb2	2026-12-25T09:44:49+01:00	commit local propio, antes de comprobar
 28	resultados/prueba_clase_de_valor_al_registrar.py.txt	1ff5e471589ad8eb5cca0bfec79511b59fc06e1eba9bd118c0a591a9164ffa76	2026-12-25T09:44:49+01:00	commit local propio, antes de comprobar
+29	resultados/prueba_reconocer_mejor_prediccion.json	f9112b4464c67010e66be95f74353616cc201d1a0499e2caf5d1dbaccd90c538	2026-12-25T09:44:49+01:00	commit local propio, antes de comprobar
+29	resultados/prueba_reconocer_mejor_al_registrar.py.txt	1f92c83be0f2481c8d49bf01aacb81bf352e22333d5b803ed1c87f0e407568aa	2026-12-25T09:44:49+01:00	commit local propio, antes de comprobar

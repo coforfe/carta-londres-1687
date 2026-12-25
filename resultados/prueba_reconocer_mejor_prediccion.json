@@ -1,0 +1,8 @@
+{
+ "prueba": 29,
+ "medida_principal": "de 200 controles por caso, en cuántos se reconoce la clave (p <= 0,01)",
+ "P1": "con un 25 % de aciertos se reconoce en el 40 % de los casos o más (prueba 23: 34 %)",
+ "P2": "una clave que no acierta nada pasa en el 3 % o menos",
+ "ya_visto": "150 controles de ensayo, con los que se eligió la nota entre 18: 52 % con el 25 % de aciertos; y los de la calibración",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
