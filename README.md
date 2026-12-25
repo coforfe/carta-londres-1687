@@ -144,6 +144,11 @@ cropped and enlarged.*
 | 19 | How much of the table would have to be known to read the rest? | **A quarter**, to get 70% of the rest right |
 | 20 | How many signs would be needed? | **No firm answer**: with 5,000 no better false table appeared, but the search did not find the true one either |
 | 21 | With six times more searching, does a table for the letter emerge? | **No, again** |
+| 22 | How much deciphered text would be needed to read the rest? | **About four lines would help a great deal**: what they cover plus what is then guessed right comes to some three quarters of the text |
+| 23 | Would we recognise a key similar to that of the letter? | **Only if much of it is right**: with half the signs, 97% of the time; with a quarter, 34% |
+| 24 | Do any signs prefer the beginning or the end of the line? | **None seen** |
+| 25 | Do some signs cluster in certain parts of the letter? | **No**; they are spread as in an ordinary text |
+| 26 | Can the signs without value be pointed out? | **None stands out**; there may be few of them |
 
 ## What comes next
 

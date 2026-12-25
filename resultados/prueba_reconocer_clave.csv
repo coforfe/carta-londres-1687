@@ -1,0 +1,6 @@
+parte_de_la_clave_que_acierta,muestras,veces_que_se_reconoce,p_mediana
+0.0,100,0.02,0.42
+0.05,100,0.04,0.367
+0.1,100,0.05,0.247
+0.25,100,0.34,0.04
+0.5,100,0.97,0.005

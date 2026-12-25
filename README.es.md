@@ -144,6 +144,11 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 19 | ¿Qué parte de la tabla habría que conocer para leer el resto? | **Una cuarta parte**, para acertar el 70 % de lo demás |
 | 20 | ¿Cuántos signos harían falta? | **Sin respuesta firme**: con 5.000 no apareció ninguna tabla falsa mejor, pero el buscador tampoco encontró la verdadera |
 | 21 | Con seis veces más búsqueda, ¿sale una tabla para la carta? | **Tampoco** |
+| 22 | ¿Cuánto texto descifrado haría falta para leer el resto? | **Unos cuatro renglones ayudarían mucho**: con lo que cubren y lo que se acierta, unas tres cuartas partes del texto |
+| 23 | ¿Sabríamos reconocer una clave parecida a la de la carta? | **Solo si acierta mucho**: con la mitad de los signos, el 97 % de las veces; con una cuarta parte, el 34 % |
+| 24 | ¿Hay signos que prefieran el principio o el final del renglón? | **No se ve** |
+| 25 | ¿Se amontonan algunos signos en ciertas partes de la carta? | **No**; se reparten como en un texto corriente |
+| 26 | ¿Se pueden señalar los signos sin valor? | **Ninguno queda señalado**; quizá haya pocos |
 
 ## Lo siguiente
 

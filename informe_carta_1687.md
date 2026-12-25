@@ -553,27 +553,107 @@ más texto ayuda, pero no permite dar una cifra. Con más cartas habría que mej
 
 **Límite.** La predicción decía que un fracaso apuntaría a una tabla con algo más que letras y sílabas de dos. Eso encaja con las palabras enteras y los nulos que estima la prueba 17, pero no lo demuestra.
 
+### Tanda 22 a 26: qué pista serviría y qué enseña la carta sin su tabla
+
+Las pruebas 22 y 23 son solo controles, con tablas como la de la carta (prueba 17). Las 24 a 26 usan el pasaje A, lector 1, base y raya. El pasaje B+C sigue sin abrir.
+
+### Prueba 22 · ¿Cuánto texto descifrado haría falta para leer el resto? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_texto_conocido.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280022
+- **Orden:** `python3 -I analisis/prueba_texto_conocido.py . calibrar ; python3 -I analisis/prueba_texto_conocido.py . comprobar`
+- **Resultados:** `resultados/prueba_texto_conocido.csv` `resultados/prueba_texto_conocido_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_texto_conocido_prediccion.json`
+
+**Antes de mirar.** Se da al buscador el valor de los signos de un trozo seguido. Predicción: con un renglón no llega al 25 % de acierto en los demás signos (P1); con 100 signos llega al 50 % (P2). Sellada en `a284cf7`.
+
+**Resultado.** **Unos cuatro renglones ya ayudarían mucho.** P1 se cumple; P2 falla por muy poco (49 %).
+
+| Trozo conocido | Parte del texto que cubren sus signos | Acierto mediano en el resto | Peor y mejor caso |
+|:---:|:---:|:---:|:---:|
+| 13 signos (un renglón) | 16 % | 23 % | 14 a 67 % |
+| 50 signos | 45 % | 52 % | 38 a 72 % |
+| 100 signos | 63 % | 49 % | 31 a 63 % |
+| 200 signos | 81 % | 42 % | 30 a 62 % |
+
+- Con 50 signos conocidos, entre lo que ya cubren y lo que se acierta se llegaría a unas tres cuartas partes del texto.
+- El acierto en el resto baja con trozos largos porque lo que queda son signos raros.
+
+**Límite.** Supone que el trozo está bien leído y bien alineado con la cifra. Diez textos por caso.
+
+### Prueba 23 · ¿Sabríamos reconocer una clave parecida a la de la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_reconocer_clave.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280023
+- **Orden:** `python3 -I analisis/prueba_reconocer_clave.py . calibrar ; python3 -I analisis/prueba_reconocer_clave.py . comprobar`
+- **Resultados:** `resultados/prueba_reconocer_clave.csv` `resultados/prueba_reconocer_clave_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_reconocer_clave_prediccion.json`
+
+**Antes de mirar.** Claves que aciertan solo una parte de los signos. Predicción: con el 25 % se reconoce en menos de la mitad de los casos y con el 50 % en el 80 % o más (P1); una clave falsa pasa en el 3 % o menos (P2).
+Sellada en `bafccdb`.
+
+**Resultado.** **Solo si acierta mucho.** P1 y P2 se cumplen.
+
+| Parte de la clave que acierta | Veces que se reconoce |
+|:---:|:---:|
+| 0 % | 2 % |
+| 5 % | 4 % |
+| 10 % | 5 % |
+| 25 % | 34 % |
+| 50 % | 97 % |
+
+Con la clave de 1675, este método daría un sí fiable si coincide en la mitad de los signos. Si coincide en una cuarta parte, lo más probable es no notarlo, aunque serviría (prueba 19).
+
+**Límite.** Es una forma sencilla de reconocerla; puede haber otras mejores.
+
+### Prueba 24 · ¿Hay signos que prefieran el principio o el final del renglón? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_extremos_renglon.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280024
+- **Orden:** `python3 -I analisis/prueba_extremos_renglon.py . calibrar ; python3 -I analisis/prueba_extremos_renglon.py . comprobar`
+- **Resultados:** `resultados/prueba_extremos_renglon.csv` `resultados/prueba_extremos_renglon_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_extremos_renglon_prediccion.json`
+
+**Antes de mirar.** Renglones que empiezan o acaban con el mismo signo, frente a cortar el texto por otros sitios. Predicción: no hay preferencia (P1). Umbral, p ≤ 0,01. Sellada en `8caa2d5`.
+
+**Resultado.** **No se ve.** P1 se cumple: 40 parejas de principios (se esperan 33; p = 0,17) y 42 de finales (33; p = 0,11).
+
+**Límite.** Solo detecta bien un relleno abundante. En los vueltos el margen tapa algunos finales.
+
+### Prueba 25 · ¿Se amontonan algunos signos en ciertas partes de la carta? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_amontonados.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280025
+- **Orden:** `python3 -I analisis/prueba_amontonados.py . calibrar ; python3 -I analisis/prueba_amontonados.py . comprobar`
+- **Resultados:** `resultados/prueba_amontonados.csv` `resultados/prueba_amontonados_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_amontonados_prediccion.json`
+
+**Antes de mirar.** Reparto de los 56 signos frecuentes en diez trozos. Predicción: dentro de lo normal en castellano (P1) y dos signos amontonados o menos (P2). Sellada en `f433db7`.
+
+**Resultado.** **No. Todo está repartido como en un texto corriente.** P1 y P2 se cumplen: media de −0,10, dentro de los límites (−0,28 a 0,39), y ningún signo con p ≤ 0,01.
+
+**Límite.** Con menos de cinco apariciones no se puede medir, y ahí es donde estarían los nombres propios.
+
+### Prueba 26 · ¿Se pueden señalar los signos sin valor? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_nulos.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py`
+- **Semilla:** 20280026
+- **Orden:** `python3 -I analisis/prueba_nulos.py . calibrar ; python3 -I analisis/prueba_nulos.py . comprobar`
+- **Resultados:** `resultados/prueba_nulos.csv` `resultados/prueba_nulos_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_nulos_prediccion.json`
+
+**Antes de mirar.** Al quitar un signo sin valor deberían aparecer repeticiones nuevas. Predicción: al menos un signo llega a la nota mínima de 2,2 (P1). Sellada en `d12e158`. Controles: el 80 % de los señalados son nulos.
+
+**Resultado.** **Ninguno llega. P1 falla.** El más alto es «se», con 1,88. Es poco habitual: en los controles no se señala ninguno en 28 de 120 textos.
+
+- Entre los controles con un 5 % de nulos o más, pasa en 6 de 76. Entre los que tienen menos del 3 %, en 18 de 29.
+- Lo más sencillo es que la carta tenga pocos signos sin valor, o ninguno (inferido).
+
+**Límite.** Supone nulos puestos al azar y pocos distintos. Si el escribano los colocaba de otra forma, o usaba muchos, el método no los ve.
+
 ## Pruebas preparadas
 
-Tanda 22 a 26, planteada el 2026-12-25. Scripts escritos y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** El pasaje reservado no se abre en ninguna.
-
-**La idea general.** Se deja de buscar la tabla a ciegas. En ensayos con cinco controles como la carta, cambiar el inventario del buscador (con o sin nulos, con 0, 60 o 200 palabras) no pasó del 23 % de acierto. Quedan dos caminos: saber qué pista
-de fuera serviría (22 y 23) y sacar de la propia carta lo que no necesita la tabla (24 a 26).
-
-| N.º | Pregunta | Qué se mide | Predicción |
-|:---:|:---|:---|:---|
-| 22 | ¿Cuánto texto descifrado haría falta para leer el resto? | Aciertos si se conoce un trozo de 13, 50, 100 o 200 signos | Un renglón no basta; unos ocho, sí |
-| 23 | ¿Sabríamos reconocer una clave parecida, como quizá la de 1675? | Si su nota supera al azar cuando acierta el 0, 5, 10, 25 o 50 % | Con el 25 %, menos de la mitad de las veces; con el 50 %, casi siempre |
-| 24 | ¿Hay signos que prefieran el principio o el final del renglón? | Renglones que empiezan o acaban igual, frente a otros cortes | No |
-| 25 | ¿Se amontonan algunos signos en ciertas partes de la carta? | Reparto de cada signo frecuente en diez trozos | Lo normal en castellano; dos signos o menos |
-| 26 | ¿Se pueden señalar los signos sin valor? | Repeticiones que aparecen al quitar cada signo | Al menos uno queda señalado |
-
-**Qué dicen los controles** (sin la carta):
-
-- **Pruebas 22 y 23:** solo se ha ensayado que funcionan.
-- **Prueba 24:** detecta bien el relleno de final de renglón solo si es abundante: el 64 % de las veces cuando lo lleva un 30 % de los renglones, y el 15 % cuando lo lleva un 20 %. Un «no» no descarta poco relleno.
-- **Prueba 25:** los límites normales van de −0,28 a 0,39. En un control corriente no se amontona ningún signo.
-- **Prueba 26:** es la más prometedora. En 60 textos no usados para fijar la regla, el 80 % de los signos señalados eran nulos, y se señalaba el 46 % de los nulos frecuentes. Supone que los nulos están puestos al azar.
+Ninguna todavía. La tanda 27 a 31 se está preparando.
 
 ## Decisiones
 
