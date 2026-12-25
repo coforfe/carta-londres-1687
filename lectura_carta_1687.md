@@ -1,5 +1,7 @@
 # Lectura comentada de la carta de Ronquillo a Oropesa (Londres, diciembre de 1687)
 
+[English](lectura_carta_1687.en.md) · **Español**
+
 Biblioteca Nacional de España, Mss/9400, ff. 20-26v (CC BY 4.0). Parte escrita en cifra: ff. 20v-22v (pasaje A) y 23r-23v (pasaje B). Versión 2, 2026-12-25.
 
 ## En breve
@@ -38,8 +40,8 @@ Con ortografía y puntuación de hoy. Entre [ ], letras completadas o enmendadas
 Sigue, sin corte, a «la entrada en Roma del marqués de Labardín».
 
 > Y con esta ocasión, lo que se va mejorando la inclinación de esta Reina [h]acia nosotros; y yo quisiera que esto se atendiera, y que no perdiésemos el medio del marqués Cataneo, que la domina y la maneja muy según su genio. Y como dos correos ha dije en un recuerdo que
-> hice para la compañía del ‹conde?› su hijo, más ‹bien?› ha de recibir el ‹Estado?› de Milán, incomparablemente, de la dirección de esta Reina que puede recibir de da[ñ]o en el peso de una compañía más. Y si la nuestra quisiese con esta ocasión trabar una ‹correspondencia›
-> familiar de las cosas de aquí, con pretexto de la religión y d[e los] accidentes del preñado, sé que lo agradeciera, y que importara, porque no le falta alguna temilla sobre el modo de la Delfina.
+> hice para la compañía del ‹conde?› su hijo, más ‹bien?› ha de recibir el ‹Estado?› de Milán, incomparab[le]mente, de la dirección de esta Reina que puede recibir de da[ñ]o en el peso de una compañía más. Y si la nuestra quisiese con esta ocasión trabar una ‹correspondencia›
+> familiar de las cosas de aquí, con pretexto de la religión y d[e los] accidentes del preñado, sé que lo agradeciera, y que [im]portara, porque no le falta alguna temilla sobre el modo de la Delfina.
 
 ## Comentario
 
@@ -206,7 +208,7 @@ Folio y línea; valor de cada signo (· es un signo sin valor propio; ‹ ›, s
 | 23r.09 | co r re os ha di ge en un re cu e r do | correos ha dije en un recuerdo |
 | 23r.10 | que/ce hi ce pa ra la co m pa ni a de l | que hice para la compañía del |
 | 23r.11 | ‹108› su hi jo ma s ‹lo-› ha de re qui/ci vi r | ‹conde?› su hijo, más ‹bien?› ha de recibir |
-| 23v.01 | el ‹zo-› de mi la n in co m pa ra b lo | el ‹Estado?› de Milán, incomparable- |
+| 23v.01 | el ‹zo-› de mi la n in co m pa ra b lo | el ‹Estado?› de Milán, incomparab[le]- |
 | 23v.02 | me n te de la di re c qui/ci on de es ta Reina | mente, de la dirección de esta Reina |
 | 23v.03 | que/ce pu e de re qui/ci vi r de da no en | que puede recibir de da[ñ]o en |
 | 23v.04 | el pe so de u na co m pa ni a ma s | el peso de una compañía más. |
@@ -215,7 +217,7 @@ Folio y línea; valor de cada signo (· es un signo sin valor propio; ‹ ›, s
 | 23v.07 | li a r de la s co sa s de a qui/ci co n | liar de las cosas de aquí, con |
 | 23v.08 | p re te x to de la re li gi on y da | pretexto de la religión y d[e los] |
 | 23v.09 | a c qui/ci de n te s de l p re na do | accidentes del preñado, |
-| 23v.10 | se que/ce lo a g ra de qui/ci e ra y que/ce en | sé que lo agradeciera, y que im- |
+| 23v.10 | se que/ce lo a g ra de qui/ci e ra y que/ce en | sé que lo agradeciera, y que [im]- |
 | 23v.11 | po r ta ra po r que/ce no le fa l ta | portara, porque no le falta |
 | 23v.12 | algun a te mi lla so b re el mo do de la | alguna temilla sobre el modo de la |
 | 23v.13 | de l fi na · | Delfina. |

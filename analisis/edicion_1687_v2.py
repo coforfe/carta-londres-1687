@@ -5,6 +5,7 @@ Uso:  python3 -I analisis/edicion_1687_v2.py .     (escribe resultados/edicion_1
 Es edición, no prueba. Parte de edicion_1687.py, que no se toca. Categorías nuevas o cambiadas:
   probable   un contexto claro y, si es palabra, encaja en el orden alfabético de sus vecinas
   dudosa     cabe otra palabra
+  (Corregido el mismo día: 23v.01 y 23v.10 tenían dos enmiendas sin marcar, «lo» por «le» y «en» por «im».)
   conjetura  propuesta solo por el sentido; no cuenta como lectura (en el texto va con interrogación)
 """
 import sys
@@ -30,7 +31,7 @@ CAMBIOS = {
 NORMAL = {
     "20v_01": "A las ‹novedad›es que comprehen-", "21r_18": "de ‹guerra?› de la disposición de ar-", "21v_06": "ngo en los ‹despacho›s, conten[t]án-",
     "21v_11": "linar al Rey a hacer alguna ‹negociación› co-", "22r_01": "menester ceder a la difere-", "22r_19": "‹fundamento?› los que ofrece la imagina-",
-    "23r_11": "‹conde?› su hijo, más ‹bien?› ha de recibir", "23v_01": "el ‹Estado?› de Milán, incomparable-",
+    "23r_11": "‹conde?› su hijo, más ‹bien?› ha de recibir", "23v_01": "el ‹Estado?› de Milán, incomparab[le]-", "23v_10": "sé que lo agradeciera, y que [im]-",
 }
 
 

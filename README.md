@@ -2,9 +2,9 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. [The annotated reading is here](lectura_carta_1687.md) (in Spanish), with the doubtful parts marked. It still needs to be reviewed by a human expert.
+> **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. The annotated reading is here, [in English](lectura_carta_1687.en.md) and [in Spanish](lectura_carta_1687.md), with the doubtful parts marked. It still needs to be reviewed by a human expert.
 
-**Go to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
+**Go to:** [The text, in Spanish and English](#the-enciphered-part-in-spanish-and-english) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
@@ -31,7 +31,7 @@ CC BY 4.0; cropped, with the mark added.*
 - **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, very probably without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
 - **Its table is arranged in rows, and that has made it possible to find it.** Each series of written syllables stands for another consonant with the same vowels: *ba, be, bi* are *ca, ce, ci*; *ca, ce, ci* are *da, de, di* (test 38).
 - **The table works on text that was not used to make it.** It was settled on the first passage and checked only once on the second, where it keeps 90% of its advantage; a false table keeps 43% (test 39).
-- **What the enciphered part says.** Ronquillo suspects there will be a rebellion in England, doubts that the army will obey the king in matters of religion, fears that the French will draw him to their side, and proposes winning over the queen ([annotated reading](lectura_carta_1687.md)).
+- **What the enciphered part says.** Ronquillo suspects there will be a rebellion in England, doubts that the army will obey the king in matters of religion, fears that the French will draw him to their side, and proposes winning over the queen ([annotated reading](lectura_carta_1687.en.md)).
 - **Without that clue it did not come out:** in 10 of 14 controls, some false table sounded better than the true one (test 18).
 - **The bar changes the sign** and is not a deletion (test 4).
 - **The letter does not carry a written solution** on the pages seen.
@@ -46,9 +46,55 @@ It is a sister project of the [Voynich manuscript tests](https://github.com/cofo
 [Mute Book of the Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), with the same method: controls, predictions sealed before they are checked, and the provenance of
 every external file.
 
+## The enciphered part, in Spanish and English
+
+Between [ ], letters completed or amended. Between ‹ ›, words that are not secure; with a question mark, conjectures. ‹…› is an unread sign. Read by a Claude model, without expert review.
+
+### First passage (ff. 20v-22v)
+
+**Spanish**
+
+> A las ‹novedad›es que comprehende el papel adjunto, diré a V.E. que aunque todos los de un partido y otro se esfuerzan y aun aseguran que no habrá rebelión, he comenzado a sospecharla, porque ‹general›mente el pu[e]blo es contrario, y aquí más que en otra parte ha sido el que siempre ha mandado, así en lo malo de degollar al Rey como en lo bueno de restituir a su hijo; y como el desamor es ‹general› en todo el reino, lo será también la sedición si sucede; y no sé si para las materias de religión hallará el Rey a su ejército como en las de la inobediencia y contrarias a las leyes. Mire V.E. qué podré yo teme[r], descontentos y no pagados mis acre[e]dores.
+>
+> Yo no sé si el Rey llega a temer esto, así por su intrepidez como porque fuera de las materias de ‹guerra?› de la disposición de armada y ejército, en las cuales nadie tiene mano, en las demás suele padecer influencias, porque no está tan versado en ellas; y como éste es un recelo de mi discurso, no le pongo en los ‹despacho›s, conten[t]ándome con apuntar el recelo de que estas contrariedades no den sobrada mano a los franceses y sus parciales a inclinar al Rey a hacer alguna ‹negociación› con Francia, pues la desunión con su reino es el fin de los franceses y de los dos o tres primeros ministros, porque saben esto[s] que, unidos el Rey y reino, o no se harán ‹negocio›s o no serán mantenidos; y como lo justo y lo injusto se hace aquí a fuerza de dinero, [es] menester ceder a la diferencia que hay en esto entre nosotros y los franceses.
+>
+> Y lo que más me admira es que, siendo la desunión el ‹…› de Francia, y el mayor riesgo de que se le junte este Rey contra ellos, sean los ‹holandeses› que más fomentan la irritación del pueblo. Y yo he comenzado a tener algunas sospechas de la brevedad con que han hecho partir a ‹Holanda› al marqués de Albeville, y de la disimulación de o[t]ro caballero que ha ido con él, que no sea para pasar a Hanover; y sólo lo digo a V.E., porque nunca tengo por conveniente referir sospechas que sólo tienen ‹fundamento?› los que ofrece la imaginación; pero procuraré tener más claridad para el correo que viene.
+
+**English**
+
+> As to the ‹news› contained in the enclosed paper, I will tell Your Excellency that, although everyone in one party and the other strives to say, and even assures us, that there will be no rebellion, I have begun to suspect one, because the people are ‹general›ly opposed, and here more than elsewhere it is they who have always ruled, both in the evil of beheading the King and in the good of restoring his son; and as disaffection is ‹general› throughout the kingdom, so too will sedition be, if it comes; and I do not know whether, in matters of religion, the King will find his army as he would in those of disobedience and contrary to the laws. Consider, Your Excellency, what I may fear, with my creditors discontented and unpaid.
+>
+> I do not know whether the King comes to fear this, both because of his intrepidity and because, outside matters of ‹war?›, of the disposition of navy and army, in which no one else has a hand, in the rest he is wont to be influenced, not being so well versed in them; and as this is a misgiving of my own reasoning, I do not put it in the ‹dispatch›es, contenting myself with noting the fear that these difficulties may give too free a hand to the French and their partisans to incline the King to make some ‹negotiation› with France, since disunion with his kingdom is the aim of the French and of the two or three first ministers, because they know [this]: that, with King and kingdom united, ‹business› either will not be done or will not be upheld; and as both the just and the unjust are done here by dint of money, [it is] necessary to yield to the difference that there is in this between us and the French.
+>
+> And what astonishes me most is that, disunion being the ‹…› of France, and the greatest risk being that this King may join with it against them, it should be the ‹Dutch› who most foment the irritation of the people. And I have begun to have some suspicions about the haste with which they have made the marquis of Albeville leave for ‹Holland›, and about the dissimulation of another gentleman who has gone with him, that it may be in order to go on to Hanover; and I say so only to Your Excellency, because I never think it fitting to report suspicions that have only such ‹basis?› as the imagination offers; but I shall try to have more clarity for the next mail.
+
+### Second passage (ff. 23r-23v)
+
+**Spanish**
+
+> Y con esta ocasión, lo que se va mejorando la inclinación de esta Reina [h]acia nosotros; y yo quisiera que esto se atendiera, y que no perdiésemos el medio del marqués Cataneo, que la domina y la maneja muy según su genio. Y como dos correos ha dije en un recuerdo que hice para la compañía del ‹conde?› su hijo, más ‹bien?› ha de recibir el ‹Estado?› de Milán, incomparab[le]mente, de la dirección de esta Reina que puede recibir de da[ñ]o en el peso de una compañía más. Y si la nuestra quisiese con esta ocasión trabar una ‹correspondencia› familiar de las cosas de aquí, con pretexto de la religión y d[e los] accidentes del preñado, sé que lo agradeciera, y que [im]portara, porque no le falta alguna temilla sobre el modo de la Delfina.
+
+**English**
+
+> And on this occasion, how the inclination of this Queen towards us is improving; and I should like this to be attended to, and that we should not lose the channel of the marquis Cataneo, who dominates her and manages her very much according to her temper. And as I said two mails ago, in a reminder that I wrote for the company of the ‹count?› his son, the ‹State?› of Milan stands to receive incomparably more ‹good?› from the guidance of this Queen than it can receive of harm from the burden of one more company. And if ours were willing, on this occasion, to strike up a familiar ‹correspondence› about affairs here, on the pretext of religion and of [the] accidents of the pregnancy, I know that she would be grateful for it, and that it would matter, because she is not without some little fixation about the manner of the Dauphine.
+
+With commentary and notes: [reading in English](lectura_carta_1687.en.md) · [reading in Spanish](lectura_carta_1687.md).
+
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### The text, in Spanish and English · 25 December 2026
+
+![End of a line of the letter with the value of each sign written below: "del marqués Catane-"](docs/img/pruebas/039_cataneo.jpg)
+
+*Folio 23r, line 6: "…del marqués Catane[o]", "of the marquis Cataneo". In red, what each sign stands for. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+- **The enciphered part is in both languages** on this page and in the annotated reading, [in English](lectura_carta_1687.en.md) and [in Spanish](lectura_carta_1687.md).
+- **How much can be read.** Of 530 words, 94.7% carry no mark of doubt. If the 18 that come from whole-word signs worked out from context alone are also counted as doubtful, it is 91.3%.
+- **Two amendments that had not been marked** now are: "incomparab[le]mente" and "[im]portara".
 
 ---
 
@@ -236,11 +282,12 @@ cropped and enlarged.*
 
 ## Where to read the results
 
-The working documents are in Spanish.
+The working documents are in Spanish, except the annotated reading, which is in both languages.
 
 | File | Contents |
 |:---|:---|
-| [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Annotated reading** of the enciphered part, line by line |
+| [`lectura_carta_1687.en.md`](lectura_carta_1687.en.md) | **Annotated reading** of the enciphered part, in English |
+| [`lectura_carta_1687.md`](lectura_carta_1687.md) | The same reading in Spanish, with the line-by-line version |
 | [`resultados/tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv) | The table of signs, with how secure each value is |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Working record: page-by-page description, tests and decisions |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | The 1,163 signs, with each reading and its status |

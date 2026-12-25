@@ -4,7 +4,7 @@
 
 > **Estado: la parte cifrada se lee en su mayor parte.** La tabla de signos se cerró con un pasaje y funcionó en otro que se había guardado aparte. [Aquí está la lectura comentada](lectura_carta_1687.md), con lo dudoso marcado. Falta que la revise una persona experta.
 
-**Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
+**Ir a:** [El texto, en español y en inglés](#la-parte-cifrada-en-español-y-en-inglés) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
@@ -46,9 +46,55 @@ Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.co
 [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), con el mismo método: controles, predicciones selladas antes de comprobarlas y procedencia de
 cada archivo externo.
 
+## La parte cifrada, en español y en inglés
+
+Entre [ ], letras completadas o enmendadas. Entre ‹ ›, palabras que no son seguras; con interrogación, conjeturas. ‹…› es un signo sin leer. Lectura de un modelo de Claude, sin revisión experta.
+
+### Primer pasaje (ff. 20v-22v)
+
+**Español**
+
+> A las ‹novedad›es que comprehende el papel adjunto, diré a V.E. que aunque todos los de un partido y otro se esfuerzan y aun aseguran que no habrá rebelión, he comenzado a sospecharla, porque ‹general›mente el pu[e]blo es contrario, y aquí más que en otra parte ha sido el que siempre ha mandado, así en lo malo de degollar al Rey como en lo bueno de restituir a su hijo; y como el desamor es ‹general› en todo el reino, lo será también la sedición si sucede; y no sé si para las materias de religión hallará el Rey a su ejército como en las de la inobediencia y contrarias a las leyes. Mire V.E. qué podré yo teme[r], descontentos y no pagados mis acre[e]dores.
+>
+> Yo no sé si el Rey llega a temer esto, así por su intrepidez como porque fuera de las materias de ‹guerra?› de la disposición de armada y ejército, en las cuales nadie tiene mano, en las demás suele padecer influencias, porque no está tan versado en ellas; y como éste es un recelo de mi discurso, no le pongo en los ‹despacho›s, conten[t]ándome con apuntar el recelo de que estas contrariedades no den sobrada mano a los franceses y sus parciales a inclinar al Rey a hacer alguna ‹negociación› con Francia, pues la desunión con su reino es el fin de los franceses y de los dos o tres primeros ministros, porque saben esto[s] que, unidos el Rey y reino, o no se harán ‹negocio›s o no serán mantenidos; y como lo justo y lo injusto se hace aquí a fuerza de dinero, [es] menester ceder a la diferencia que hay en esto entre nosotros y los franceses.
+>
+> Y lo que más me admira es que, siendo la desunión el ‹…› de Francia, y el mayor riesgo de que se le junte este Rey contra ellos, sean los ‹holandeses› que más fomentan la irritación del pueblo. Y yo he comenzado a tener algunas sospechas de la brevedad con que han hecho partir a ‹Holanda› al marqués de Albeville, y de la disimulación de o[t]ro caballero que ha ido con él, que no sea para pasar a Hanover; y sólo lo digo a V.E., porque nunca tengo por conveniente referir sospechas que sólo tienen ‹fundamento?› los que ofrece la imaginación; pero procuraré tener más claridad para el correo que viene.
+
+**Inglés**
+
+> As to the ‹news› contained in the enclosed paper, I will tell Your Excellency that, although everyone in one party and the other strives to say, and even assures us, that there will be no rebellion, I have begun to suspect one, because the people are ‹general›ly opposed, and here more than elsewhere it is they who have always ruled, both in the evil of beheading the King and in the good of restoring his son; and as disaffection is ‹general› throughout the kingdom, so too will sedition be, if it comes; and I do not know whether, in matters of religion, the King will find his army as he would in those of disobedience and contrary to the laws. Consider, Your Excellency, what I may fear, with my creditors discontented and unpaid.
+>
+> I do not know whether the King comes to fear this, both because of his intrepidity and because, outside matters of ‹war?›, of the disposition of navy and army, in which no one else has a hand, in the rest he is wont to be influenced, not being so well versed in them; and as this is a misgiving of my own reasoning, I do not put it in the ‹dispatch›es, contenting myself with noting the fear that these difficulties may give too free a hand to the French and their partisans to incline the King to make some ‹negotiation› with France, since disunion with his kingdom is the aim of the French and of the two or three first ministers, because they know [this]: that, with King and kingdom united, ‹business› either will not be done or will not be upheld; and as both the just and the unjust are done here by dint of money, [it is] necessary to yield to the difference that there is in this between us and the French.
+>
+> And what astonishes me most is that, disunion being the ‹…› of France, and the greatest risk being that this King may join with it against them, it should be the ‹Dutch› who most foment the irritation of the people. And I have begun to have some suspicions about the haste with which they have made the marquis of Albeville leave for ‹Holland›, and about the dissimulation of another gentleman who has gone with him, that it may be in order to go on to Hanover; and I say so only to Your Excellency, because I never think it fitting to report suspicions that have only such ‹basis?› as the imagination offers; but I shall try to have more clarity for the next mail.
+
+### Segundo pasaje (ff. 23r-23v)
+
+**Español**
+
+> Y con esta ocasión, lo que se va mejorando la inclinación de esta Reina [h]acia nosotros; y yo quisiera que esto se atendiera, y que no perdiésemos el medio del marqués Cataneo, que la domina y la maneja muy según su genio. Y como dos correos ha dije en un recuerdo que hice para la compañía del ‹conde?› su hijo, más ‹bien?› ha de recibir el ‹Estado?› de Milán, incomparab[le]mente, de la dirección de esta Reina que puede recibir de da[ñ]o en el peso de una compañía más. Y si la nuestra quisiese con esta ocasión trabar una ‹correspondencia› familiar de las cosas de aquí, con pretexto de la religión y d[e los] accidentes del preñado, sé que lo agradeciera, y que [im]portara, porque no le falta alguna temilla sobre el modo de la Delfina.
+
+**Inglés**
+
+> And on this occasion, how the inclination of this Queen towards us is improving; and I should like this to be attended to, and that we should not lose the channel of the marquis Cataneo, who dominates her and manages her very much according to her temper. And as I said two mails ago, in a reminder that I wrote for the company of the ‹count?› his son, the ‹State?› of Milan stands to receive incomparably more ‹good?› from the guidance of this Queen than it can receive of harm from the burden of one more company. And if ours were willing, on this occasion, to strike up a familiar ‹correspondence› about affairs here, on the pretext of religion and of [the] accidents of the pregnancy, I know that she would be grateful for it, and that it would matter, because she is not without some little fixation about the manner of the Dauphine.
+
+Con comentario y notas: [lectura en español](lectura_carta_1687.md) · [lectura en inglés](lectura_carta_1687.en.md).
+
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### El texto, en español y en inglés · 25 de diciembre de 2026
+
+![Final de una línea de la carta con el valor de cada signo escrito debajo: «del marqués Catane-»](docs/img/pruebas/039_cataneo.jpg)
+
+*Folio 23r, línea 6: «…del marqués Catane[o]». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+- **La parte cifrada está en los dos idiomas** en esta página y en la lectura comentada, [en español](lectura_carta_1687.md) y [en inglés](lectura_carta_1687.en.md).
+- **Cuánto se lee.** De 530 palabras, el 94,7 % no lleva ninguna marca de duda. Si se cuentan también como dudosas las 18 que salen de signos que valen una palabra entera, deducidos solo por el contexto, queda en el 91,3 %.
+- **Dos enmiendas que estaban sin marcar** ya lo están: «incomparab[le]mente» e «[im]portara».
 
 ---
 
@@ -239,6 +285,7 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | Archivo | Contenido |
 |:---|:---|
 | [`lectura_carta_1687.md`](lectura_carta_1687.md) | **Lectura comentada** de la parte cifrada, línea a línea |
+| [`lectura_carta_1687.en.md`](lectura_carta_1687.en.md) | La misma lectura, en inglés |
 | [`resultados/tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv) | La tabla de signos, con la seguridad de cada valor |
 | [`informe_carta_1687.md`](informe_carta_1687.md) | Registro de trabajo: descripción página por página, pruebas y decisiones |
 | [`resultados/transcripcion_reunida.csv`](resultados/transcripcion_reunida.csv) | Los 1.163 signos, con cada lectura y su estado |
