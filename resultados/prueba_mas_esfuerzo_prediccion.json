@@ -1,0 +1,11 @@
+{
+ "prueba": 21,
+ "medida_principal": "nota de la mejor tabla del pasaje A (base y raya, lector 1) con 48 arranques y 2.000 rondas",
+ "umbral": -4.2342,
+ "controles": "de 4 textos S2 que la prueba 12 no resolvió, ahora aciertan el 60 % o más 3; el barajado no supera el umbral",
+ "P1": "la carta tampoco supera el umbral",
+ "refuta": "que lo supere; la tabla se comprobaría en otra prueba con el pasaje reservado",
+ "lectura": "si no lo supera, apunta a que la tabla no es de letras y sílabas de dos",
+ "ya_visto": "pruebas 2 a 16; en la 12 la carta dio -4,41",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
