@@ -1,0 +1,10 @@
+{
+ "prueba": 24,
+ "medida_principal": "parejas de renglones con el mismo primer signo y con el mismo último signo, frente a 9.999 cortes al azar",
+ "umbral": "p <= 0,01 en cada extremo",
+ "P1": "no hay preferencia en ninguno de los dos extremos",
+ "refuta": "p <= 0,01 en alguno",
+ "ya_visto": "longitudes de los renglones; no se ha mirado qué signos ocupan los extremos",
+ "limite": "en los vueltos el margen tapa algunos finales",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
