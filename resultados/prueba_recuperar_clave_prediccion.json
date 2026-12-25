@@ -1,0 +1,19 @@
+{
+ "prueba": 6,
+ "medida_principal": "ganancia: parecido a castellano del pasaje A (base y raya, lector 1) menos el de sus signos barajados",
+ "acierto_mediano_en_controles_de_865": {
+  "S1": 0.97,
+  "S2": 0.211,
+  "S3": 0.006
+ },
+ "regla": "solo se intentará una lectura, en otra prueba, si el buscador acierta de mediana el 50 % o más en los controles S2 de 865 signos",
+ "banda": [
+  0.0754,
+  0.986
+ ],
+ "P1": "la ganancia de la carta cae dentro de la banda de los controles S2 y S3",
+ "refuta": "que quede por debajo de la banda: no se comportaría como castellano escrito con una tabla de sílabas de este tipo",
+ "limite": "doce controles por clase: la banda es el mínimo y el máximo, no un intervalo preciso",
+ "ya_visto": "imágenes de todas las páginas; ninguna búsqueda hecha sobre la carta",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
