@@ -9,7 +9,7 @@
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 31.*
+*Last updated: 25 December 2026, after test 37 (32 to 36 are pending).*
 
 In December 1687 Pedro Ronquillo, the Spanish ambassador in London, wrote to the Count of Oropesa. Part of the letter is in ordinary Spanish and part in the
 cipher writing that embassies used. It is kept at the Biblioteca Nacional de España (Mss/9400, ff. 20-26v). We know of no published reading of the enciphered
@@ -37,8 +37,8 @@ CC BY 4.0; cropped, with the mark added.*
 ### What we do not know
 
 - **What it says.** No table tried gives a reading that holds up.
-- **Whether the key to other Ronquillo letters** from 1675, published by another researcher, works here. In control texts
-  similar to the letter, knowing a quarter of the signs makes it possible to get 70% of the others right (test 19).
+- **Whether its table is arranged in rows**, like that of other Ronquillo letters from 1675 published by
+  [another researcher](https://doi.org/10.5281/zenodo.25240937). That key is not the one of this letter (test 37), but it shows how they were made.
 - **How often our readings are wrong.** Both come from the same Claude model; a human reading is missing.
 
 It is a sister project of the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the
@@ -175,11 +175,12 @@ cropped and enlarged.*
 | 29 | Is a similar key easier to recognise with a sturdier score? | **Yes, somewhat**: if a quarter of it is right, 46% of the time |
 | 30 | How much would it help to know the kind of value of each sign? | **A great deal**: accuracy goes from 5 to 61% |
 | 31 | If the shape of a sign told its kind, would a table for the letter emerge? | **It does not**, at least with the simplest relation |
+| 37 | Does the 1675 Ronquillo key fit this letter? | **No**: it is another table. That one goes in rows: *ra, re, ri, ro, ru* are consecutive numbers |
 
 ## What comes next
 
-1. Find out what kind each sign is, by trying other relations between its shape and its value.
-2. Obtain a clue from outside: the key to the letters of 1675, other enciphered letters by Ronquillo, or a deciphered copy, even of a few lines.
+1. Test whether the table goes in rows of five (one consonant with its five vowels), like the 1675 one, and find out what kind each sign is.
+2. Obtain another clue from outside: other enciphered letters by Ronquillo, or a deciphered copy, even of a few lines.
 3. Use seventeenth-century epistolary Spanish, rather than *Don Quixote*, to judge what sounds right.
 4. Complete the second reading of the 51 lines that have only one, ideally with a human reader, and review the seven disagreements.
 
@@ -216,7 +217,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-The first two do not need the photographs. Repeating tests 2 to 31 requires the control texts listed in `datos/PROCEDENCIA.md` and the numba library; test 28 also needs scikit-learn. The readings themselves were made by a model looking at the images, so no script repeats them.
+The first two do not need the photographs. Repeating test 37 requires the 1675 key, and tests 2 to 31 and 37 require the control texts listed in `datos/PROCEDENCIA.md` and the numba library; test 28 also needs scikit-learn. The readings themselves were made by a model looking at the images, so no script repeats them.
 
 ## Credits
 

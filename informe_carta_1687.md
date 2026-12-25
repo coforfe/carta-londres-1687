@@ -84,7 +84,8 @@ en páginas distintas. Eso es útil porque puede indicar palabras repetidas, per
 - **Inferido:**
   - El día 22. En el f. 26v el margen interior corta el número y solo se ve el primer «2»; el pliego de noticias sí pone 22.
   - Que del f. 23v se pasa al 26r. El sentido continúa («las demás / y no sé si se hace algún reparo») y el «3» marca el tercer pliego.
-- **NO VERIFICADO:** que la clave de las cartas de Ronquillo de 1675 sirva aquí; que nadie haya leído ya esta carta.
+- **Comprobado:** la clave de las cartas de Ronquillo de 1675 no es la de esta carta (prueba 37).
+- **NO VERIFICADO:** que nadie haya leído ya esta carta.
 
 ## Límites de las fotos
 
@@ -756,6 +757,35 @@ textos y la medida los reconoce a los 9; con clases barajadas, ninguno de 10.
 
 **Límite.** Los controles tienen tablas inventadas parecidas a la de la carta y el castellano del *Quijote*.
 
+### Prueba 37 · ¿Vale para esta carta la clave de Ronquillo de 1675? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_clave_1675.py` `analisis/cifra_comun.py` `analisis/buscador_amplio.py` `analisis/describir_clave_1675.py`
+- **Semilla:** 20280037
+- **Orden:** `python3 -I analisis/prueba_clave_1675.py . calibrar ; python3 -I analisis/prueba_clave_1675.py . comprobar ; python3 -I analisis/describir_clave_1675.py .`
+- **Resultados:** `resultados/prueba_clave_1675.csv` `resultados/prueba_clave_1675_calibracion.csv` `resultados/describir_clave_1675.csv`
+- **Predicción sellada:** `resultados/prueba_clave_1675_prediccion.json`
+
+**Antes de mirar.** La clave de Vázquez-Prada Baillet (Zenodo 10.5281/zenodo.25240937, CC BY 4.0) comparte 43 signos con el pasaje A, 267 de 865 lugares. Se ponen sus valores y se mira si forman castellano mejor que 999 repartos de esos mismos
+valores. Predicción: no se reconoce, porque es otra tabla (P1). Sellada en `558d7cb`, antes de leer ningún valor. Se hizo fuera de la tanda 32 a 36, que sigue en pausa.
+
+| Valores que coinciden, en los controles | Se reconoce |
+|:---:|:---:|
+| 100 % | 100 % |
+| 75 % | 97 % |
+| 50 % | 61 % |
+| 25 % | 12 % |
+| 0 % | 1 % |
+
+**Resultado.** **No es la misma tabla. P1 se cumple:** p = 0,27 (hacía falta 0,01 o menos). Admitiendo signos con la raya cambiada, p = 0,45. Es un «no» con peso: 300 textos del *Quijote* escritos con la propia clave de 1675 se reconocen todos,
+mirando solo esos 43 signos (P2 se cumple).
+
+**Lo que enseña la clave, visto después (no es una prueba).** Está ordenada por filas de cinco: 20 a 24 son *ra, re, ri, ro, ru*; 35 a 39, *la, le, li, lo, lu*. De los 77 números de 10 a 79 que valen dos letras, 74 llevan la vocal que toca y 72,
+además, la consonante de su fila. Allí los números bajos son sílabas, y lo escrito con letras vale por letras sueltas o palabras: casi lo contrario de lo que suponía la prueba 31.
+
+- **Idea para la carta (sin probar):** si su tabla también va por filas, *ba, be, bi, bo, bu* podrían ser una misma consonante con las cinco vocales. Habría que averiguar unas pocas decenas de filas, en lugar de 147 signos sueltos.
+
+**Límite.** No descarta que coincida una cuarta parte de los signos o menos. La clave de 1675 es una lectura parcial, sin revisión de un experto, y su autor pudo rellenar huecos apoyándose en ese orden (NO VERIFICADO).
+
 ## Pruebas preparadas
 
 **En pausa desde el 2026-12-25**, a petición de la persona usuaria. La tanda 32 a 36 tiene los scripts escritos, pero no está sellada ni se ha hecho nada con ella en la carta. Calibradas: 32 (mezcla de clases por forma), 33 (pistas del uso) y 36
@@ -776,7 +806,8 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 
 ## Siguiente paso propuesto
 
-1. **Averiguar la clase de los signos.** Es lo que más ayuda sin salir de la carta (prueba 30). Faltan por probar otras relaciones entre forma y clase, con la medida de la prueba 31.
-2. **Conseguir una pista de fuera:** la clave de las cartas de 1675, que ya sabríamos poner a prueba (29), o unos cuatro renglones descifrados en una copia de archivo (22). Requiere permiso de descarga.
-3. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. También requiere descargar textos.
-4. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.
+1. **Probar si la tabla va por filas**, como la de 1675 (prueba 37): cada serie de cinco signos sería una consonante con sus cinco vocales. Reduce mucho lo que hay que averiguar.
+2. **Averiguar la clase de los signos** (prueba 30), si lo anterior no funciona.
+3. **Conseguir otra pista de fuera:** unos cuatro renglones descifrados en una copia de archivo (22). Requiere permiso de descarga.
+4. **Mejorar el modelo de lengua** con castellano epistolar del siglo XVII, en lugar del *Quijote*. El paquete de 1675 ya descargado trae cartas del propio Ronquillo.
+5. **Completar la segunda lectura** de las 51 líneas que tienen una sola, mejor con una persona, y revisar los siete desacuerdos.

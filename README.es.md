@@ -9,7 +9,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 31.*
+*Última actualización: 25 de diciembre de 2026, tras la prueba 37 (la 32 a la 36 están pendientes).*
 
 En diciembre de 1687 Pedro Ronquillo, embajador español en Londres, escribió al conde de Oropesa. Parte de la carta va en castellano corriente y parte en la
 escritura cifrada que usaban las embajadas. Se conserva en la Biblioteca Nacional de España (Mss/9400, ff. 20-26v). No conocemos ninguna lectura publicada de la
@@ -37,8 +37,8 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 ### Lo que no sabemos
 
 - **Qué dice.** Ninguna tabla probada da una lectura que se sostenga.
-- **Si sirve la clave de otras cartas de Ronquillo** de 1675, publicada por otro investigador. En textos de control parecidos
-  a la carta, conocer una cuarta parte de los signos permite acertar el 70 % de los demás (prueba 19).
+- **Si su tabla está ordenada por filas**, como la de otras cartas de Ronquillo de 1675 que publicó
+  [otro investigador](https://doi.org/10.5281/zenodo.25240937). Aquella clave no es la de esta carta (prueba 37), pero enseña cómo se hacían.
 - **Cuánto fallan nuestras lecturas.** Las dos son del mismo modelo de Claude; falta la de una persona.
 
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y del
@@ -175,11 +175,12 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 29 | ¿Se reconoce mejor una clave parecida con una nota más robusta? | **Sí, algo mejor**: si acierta una cuarta parte, el 46 % de las veces |
 | 30 | ¿Cuánto ayudaría saber la clase de valor de cada signo? | **Mucho**: el acierto pasa del 5 al 61 % |
 | 31 | Si la forma del signo dijera su clase, ¿saldría una tabla para la carta? | **No sale**, al menos con la relación más sencilla |
+| 37 | ¿Vale para esta carta la clave de Ronquillo de 1675? | **No**: es otra tabla. Aquella va por filas: *ra, re, ri, ro, ru* son números seguidos |
 
 ## Lo siguiente
 
-1. Averiguar de qué clase es cada signo, probando otras relaciones entre su forma y su valor.
-2. Conseguir una pista de fuera: la clave de las cartas de 1675, otras cartas cifradas de Ronquillo o una copia descifrada, aunque sea de unos renglones.
+1. Probar si la tabla va por filas de cinco (una consonante con sus cinco vocales), como la de 1675, y averiguar de qué clase es cada signo.
+2. Conseguir otra pista de fuera: otras cartas cifradas de Ronquillo o una copia descifrada, aunque sea de unos renglones.
 3. Usar castellano epistolar del siglo XVII, y no el *Quijote*, para juzgar qué suena bien.
 4. Completar la segunda lectura de las 51 líneas que solo tienen una, a ser posible con una persona, y revisar los siete desacuerdos.
 
@@ -214,7 +215,7 @@ python3 -I analisis/verificar_resultados.py . repetir 1
 python3 -I analisis/recortar_lineas.py .
 ```
 
-Los dos primeros no necesitan las fotos. Para repetir las pruebas 2 a 31 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba; para la 28, también scikit-learn. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
+Los dos primeros no necesitan las fotos. Para repetir la 37 hace falta la clave de 1675, y para las pruebas 2 a 31 y 37 hacen falta los textos de control, indicados en `datos/PROCEDENCIA.md`, y la biblioteca numba; para la 28, también scikit-learn. Las lecturas en sí las hizo un modelo mirando las imágenes, así que no se repiten con un script.
 
 ## Créditos
 

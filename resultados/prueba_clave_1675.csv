@@ -1,0 +1,4 @@
+texto,signos_con_valor,lugares_del_texto,textos,p (mediana en los controles),separacion,veces_que_se_reconoce
+"carta, signo exacto",43,267,1,0.272,0.67,
+"carta, con la raya cambiada si falta el exacto",59,373,1,0.449,0.22,
+control: Quijote escrito con la clave de 1675,43,279,300,0.005,,1.0
