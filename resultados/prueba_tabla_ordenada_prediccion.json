@@ -1,0 +1,9 @@
+{
+ "prueba": 7,
+ "medida_principal": "el menor de los dos p (consonantes, vocales) en las sílabas sin raya del pasaje A; umbral 0,005",
+ "P1": "la tabla no está ordenada: ninguno de los dos p llega a 0,005",
+ "refuta": "que alguno llegue: la tabla seguiría un orden por consonantes o por vocales",
+ "secundaria": "lo mismo con las sílabas con raya, sin predicción",
+ "ya_visto": "las pruebas 2 a 6 y la lista de grupos repetidos; no se han contado las sílabas por consonante ni por vocal",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
