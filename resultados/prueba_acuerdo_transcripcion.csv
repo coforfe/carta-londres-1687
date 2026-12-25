@@ -1,0 +1,7 @@
+lector_a,lector_b,medida,signos,solo_en_uno,acuerdo,azar
+lector1,lector2,base,509,1,0.9862,0.0197
+lector1,lector2,raya,509,1,0.998,0.6457
+lector1,lector2,signo (base y raya),509,1,0.9862,0.0177
+lector1,lector2,punto,509,1,0.9902,0.6496
+lector1,lector2,"signo, sin duda de ninguno",499,0,0.998,
+lector1,lector2,"signo, con duda de alguno",9,0,0.4444,

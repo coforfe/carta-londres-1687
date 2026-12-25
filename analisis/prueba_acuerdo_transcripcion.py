@@ -1,4 +1,4 @@
-"""Prueba 1: ¿coinciden tres lecturas independientes de la cifra?
+"""Prueba 1: ¿coinciden dos lecturas independientes de la cifra?
 
 Uso:
   python3 -I analisis/prueba_acuerdo_transcripcion.py . calibrar     # control con errores conocidos y predicción
@@ -6,6 +6,10 @@ Uso:
 
 Alinea los signos de cada línea (coste mínimo) y mide en cuántos coinciden dos lectores. Un signo que solo ve uno cuenta como
 desacuerdo. «Signo» es la base con su raya; el punto se mide aparte.
+
+Cambio después de sellar (la versión sellada está en resultados/prueba_acuerdo_transcripcion_al_registrar.py.txt): estaba previsto que tres
+lectores leyeran las 91 líneas. Un filtro de seguridad cortó las tres lecturas: la 1 quedó en 80 líneas, la 2 en 51 y la 3, casi vacía, se
+descartó. Se comparan solo las líneas que tienen las dos primeras. Las medidas, la alineación y el umbral no cambian.
 """
 import csv
 import itertools
@@ -20,7 +24,7 @@ SEED = 20280001
 ROOT = Path(sys.argv[1])
 RES = ROOT / "resultados"
 PRE = "prueba_acuerdo_transcripcion"
-LECTORES = ("lector1", "lector2", "lector3")
+LECTORES = ("lector1", "lector2")
 UMBRAL = 0.90
 FOLIOS = {"20v": 7, "21r": 19, "21v": 19, "22r": 19, "22v": 3, "23r": 11, "23v": 13}
 SIGNO = re.compile(r"^([a-z]{1,3}|\d{1,3}|\+|#|D|A_|B_|OT|XX)(-?)(\.?)(\??)$")
@@ -40,8 +44,8 @@ def leer(ruta):
                 signos.append(m.groups())
             out[clave.strip()] = signos
     esperadas = {f"{f}_{i:02d}" for f, n in FOLIOS.items() for i in range(1, n + 1)}
-    if set(out) != esperadas:
-        sys.exit(f"{ruta.name}: faltan o sobran líneas {sorted(set(out) ^ esperadas)}")
+    if set(out) - esperadas:
+        sys.exit(f"{ruta.name}: sobran líneas {sorted(set(out) - esperadas)}")
     return {k: out[k] for k in sorted(out)}
 
 
@@ -71,7 +75,7 @@ def alinear(a, b):
 
 def comparar(ra, rb):
     pares = []
-    for k in ra:
+    for k in sorted(set(ra) & set(rb)):
         pares += [(k, i, j, ra[k][i] if i is not None else None, rb[k][j] if j is not None else None) for i, j in alinear(ra[k], rb[k])]
     ambos = [(p[3], p[4]) for p in pares if p[3] and p[4]]
     return pares, {m: sum(f(x) == f(y) for x, y in ambos) / len(pares) for m, f in MEDIDAS.items()}
@@ -110,6 +114,8 @@ if sys.argv[2] == "calibrar":
         print(f"errores {error:.0%}: acuerdo verdadero {buenos / total:.1%}, medido {medido:.1%}")
     RES.mkdir(exist_ok=True)
     escribir(f"{PRE}_calibracion.csv", ["errores", "acuerdo_verdadero", "acuerdo_medido"], filas)
+    if (RES / f"{PRE}_prediccion.json").exists():
+        sys.exit(0)    # la predicción ya está sellada: no se reescribe
     json.dump({
         "prueba": 1, "medida_principal": "signo (base y raya), lector 1 con lector 2", "umbral_para_seguir": UMBRAL,
         "P1": "lector 1 y lector 2 (mismo modelo, orden inverso) coinciden en el signo entre el 94 y el 99 %",
@@ -122,7 +128,11 @@ if sys.argv[2] == "calibrar":
     (RES / f"{PRE}_al_registrar.py.txt").write_text(Path(__file__).read_text(encoding="utf-8"), encoding="utf-8")
 else:
     R = {l: leer(RES / f"{PRE}_{l}.txt") for l in LECTORES}
-    filas, conf, difs = [], Counter(), []
+    filas, conf, difs, clases = [], Counter(), [], Counter()
+    todas = sorted(f"{f}_{i:02d}" for f, n in FOLIOS.items() for i in range(1, n + 1))
+    escribir(f"{PRE}_cobertura.csv", ["linea", *LECTORES], [[k, *(len(R[l][k]) if k in R[l] else "" for l in LECTORES)] for k in todas])
+    print("líneas con dos lecturas:", sum(all(k in R[l] for l in LECTORES) for k in todas), "| con una:", sum(sum(k in R[l] for l in LECTORES) == 1 for k in todas),
+          "| con ninguna:", sum(not any(k in R[l] for l in LECTORES) for k in todas))
     for l in LECTORES:
         print(l, sum(map(len, R[l].values())), "signos;", sum(s[3] == "?" for v in R[l].values() for s in v), "con duda")
     rng = random.Random(SEED)
@@ -142,11 +152,23 @@ else:
         for k, i, j, x, y in pares:
             tx, ty = ("".join(s[:2]) if s else "(falta)" for s in (x, y))
             if tx != ty:
+                clases["signo que solo ve uno" if not (x and y) else "solo la raya" if x[0] == y[0] else "entre números" if x[0].isdigit() and y[0].isdigit()
+                       else "número y letra" if x[0].isdigit() != y[0].isdigit() else "entre letras, sílabas o figuras"] += 1
                 difs.append([a, b, k, "" if i is None else i + 1, "" if j is None else j + 1, tx, ty])
                 conf[(a, b, *sorted((tx, ty)))] += 1
     escribir(f"{PRE}.csv", ["lector_a", "lector_b", "medida", "signos", "solo_en_uno", "acuerdo", "azar"], filas)
     escribir(f"{PRE}_diferencias.csv", ["lector_a", "lector_b", "linea", "orden_a", "orden_b", "a", "b"], difs)
     escribir(f"{PRE}_confusiones.csv", ["lector_a", "lector_b", "signo1", "signo2", "veces"],
              [[*k, v] for k, v in sorted(conf.items(), key=lambda t: (t[0][:2], -t[1], t[0]))])
+    escribir(f"{PRE}_clases.csv", ["clase_de_desacuerdo", "veces"], sorted(clases.items(), key=lambda t: (-t[1], t[0])))
+    por_folio = {}
+    for k in sorted(set(R["lector1"]) & set(R["lector2"])):
+        P = comparar({k: R["lector1"][k]}, {k: R["lector2"][k]})[0]
+        a = por_folio.setdefault(k[:3], [0, 0, 0])
+        a[0] += 1
+        a[1] += len(P)
+        a[2] += sum(bool(x and y and x[:2] == y[:2]) for *_, x, y in P)
+    escribir(f"{PRE}_folios.csv", ["folio", "lineas", "signos", "coinciden", "acuerdo"], [[k, *v, round(v[2] / v[1], 4)] for k, v in por_folio.items()])
+    print(dict(clases), por_folio)
     for f in filas:
         print(*f, sep=" | ")
