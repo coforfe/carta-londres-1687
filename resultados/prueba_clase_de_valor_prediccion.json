@@ -1,0 +1,10 @@
+{
+ "prueba": 28,
+ "medida_principal": "signos frecuentes del pasaje A con una clase dicha con probabilidad de 0,8 o más",
+ "controles": "acierta el 70 % de los signos (diciendo siempre lo más común, el 61 %) y, cuando está seguro, el 90 %; está seguro en el 35 %",
+ "P1": "la mayoría de los signos seguros serán sílabas",
+ "P2": "las formas escritas como sílaba y los números no se distinguirán: diferencia menor de 0,15 en la probabilidad media de ser sílaba",
+ "lectura": "dice de qué clase es un signo, no qué vale",
+ "ya_visto": "cuántas veces sale cada signo",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
