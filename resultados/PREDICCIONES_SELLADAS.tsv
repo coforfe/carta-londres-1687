@@ -25,3 +25,5 @@ prueba	archivo	sha256	fecha	sellado
 12	resultados/prueba_buscar_tabla_al_registrar.py.txt	cea4ff41537206472d36ab9bec33d5136591a6ee29ee14aed6cc9ae3afe5260a	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
 13	resultados/prueba_pasaje_reservado_prediccion.json	eb0cfa13640d077803fbc4c36f1e00ecaca2ef72a7327213863158711d41046a	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
 13	resultados/prueba_pasaje_reservado_al_registrar.py.txt	697dba75e0af206b813a40e634fce5284f530c756540ae36288ebe5a4c39f5e4	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
+14	resultados/prueba_lengua_prediccion.json	bbf0c0f90b87ff118c58ef69e223713500590483389143b9b508af621de04c15	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar
+14	resultados/prueba_lengua_al_registrar.py.txt	2ef7342d02a06485bdc481b6890f86debf50e7733fe3ec3aba7a57d3bdc1e74d	2026-12-25T07:25:55+01:00	commit local propio, antes de comprobar

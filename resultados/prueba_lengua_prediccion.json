@@ -1,0 +1,13 @@
+{
+ "prueba": 14,
+ "medida_principal": "lengua con mayor mejora en el pasaje A y su ventaja sobre la segunda",
+ "ventaja_minima": 0.0481,
+ "como_se_fija": "la mayor ventaja de una lengua equivocada en los controles, más 0,02",
+ "controles": "gana la lengua verdadera en 14 de 15; con la ventaja mínima, en 13",
+ "P1": "gana el castellano",
+ "P2": "con la ventaja mínima o más",
+ "lectura": "con menos ventaja, el resultado es «sin decidir»",
+ "refuta": "que gane otra lengua con la ventaja mínima",
+ "ya_visto": "pruebas 2 a 11",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
