@@ -1,0 +1,9 @@
+{
+ "prueba": 20,
+ "medida_principal": "de 8 controles como la carta, en cuántos la tabla verdadera iguala o supera a la encontrada (margen 0,02), con 2.000 y con 5.000 signos",
+ "P1": "con 5.000 signos, en 6 o más",
+ "P2": "con 2.000, en menos que con 5.000",
+ "lectura": "que la verdadera gane no significa que el buscador la encuentre; por eso se da también el acierto",
+ "ya_visto": "dos ensayos con 5.000 signos en los que ganaba la verdadera",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
