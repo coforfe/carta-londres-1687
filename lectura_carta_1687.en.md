@@ -74,7 +74,7 @@ It follows on, without a break, from "the entry into Rome of the marquis of Laba
 - **Some numbers also go in rows of five:** 55, 56, 58 and 59 are *ja, je, jo, ju*; 60 to 64, *an, en, in, on, un*; 65, 66 and 68, *as, es, os*; 70 and 71, *lla, lle*; 75 and 78, *cha, cho*.
 - **Three-figure numbers are words,** almost always in alphabetical order: 122 *Francia*, 123 *franceses*, 200 *marqués*, 252 *todo*, 254 *V.E.* (Your Excellency).
 
-The full table, with how secure each sign is, is in [tabla_1687_v3.csv](resultados/tabla_1687_v3.csv).
+The whole key, sign by sign, is explained on [the main page](README.md#the-key-and-the-cipher-system); the data, with how secure each sign is, are in [tabla_1687_v3.csv](resultados/tabla_1687_v3.csv).
 
 | Security | Different signs | Places in the text |
 |:---|:---:|:---:|

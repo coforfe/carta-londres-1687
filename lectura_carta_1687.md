@@ -68,7 +68,7 @@ Sigue, sin corte, a «la entrada en Roma del marqués de Labardín».
 - **Las letras más usadas tienen varios signos:** *a* se escribe 2, + y b; *s*, 19 y 18 con raya; *r*, 18 y 17 con raya; *n*, q y 13 con raya.
 - **Los números de tres cifras son palabras,** casi siempre en orden alfabético: 122 *Francia*, 123 *franceses*, 125 *fuerza*, 200 *marqués*, 206 *ministro*, 207 *materia*, 248 *siempre*, 249 *también*, 252 *todo*, 254 *V.E.*
 
-La tabla completa, con la seguridad de cada signo, está en [tabla_1687_v3.csv](resultados/tabla_1687_v3.csv).
+La clave entera, signo a signo, está explicada en [la página principal](README.es.md#la-clave-y-el-sistema-de-cifrado); los datos, con la seguridad de cada signo, en [tabla_1687_v3.csv](resultados/tabla_1687_v3.csv).
 
 | Seguridad | Signos distintos | Lugares del texto |
 |:---|:---:|:---:|

@@ -4,7 +4,7 @@
 
 > **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. The annotated reading is here, [in English](lectura_carta_1687.en.md) and [in Spanish](lectura_carta_1687.md), with the doubtful parts marked. It still needs to be reviewed by a human expert.
 
-**Go to:** [The text, in Spanish and English](#the-enciphered-part-in-spanish-and-english) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
+**Go to:** [The text, in Spanish and English](#the-enciphered-part-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
@@ -80,9 +80,91 @@ Between [ ], letters completed or amended. Between ‹ ›, words that are not s
 
 With commentary and notes: [reading in English](lectura_carta_1687.en.md) · [reading in Spanish](lectura_carta_1687.md).
 
+<!-- clave -->
+## The key and the cipher system
+
+**What system it is.** A **syllabic cipher with homophones and a nomenclator**, worked by hand, of the kind used by Spanish embassies. Each sign stands for a letter, a syllable or a whole word, and nearly always has the same value. *Homophones* means that the commonest letters have several signs, to hide how often they occur. The *nomenclator* is the list of words that have a number of their own.
+
+**What the key is.** It is a table of equivalents, not a secret word. We have not found it written down anywhere: it has been **reconstructed** from the letter itself. This is how it works (~~struck through~~ means that the sign has a bar across it):
+
+![A line of the letter with the value of each sign written underneath: "do a tener algunas sospechas de"](docs/img/pruebas/039_clave_ejemplo.jpg)
+
+*Folio 22r, line 10: "[he comenza]do a tener algunas sospechas de" ("I have begun to have some suspicions about"). In red, what each sign stands for. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+**1. Syllables: another consonant, the same vowel.** The syllable is written with a consonant that, in most rows, is the previous one in the alphabet: for *ca* one writes *ba*; for *de*, *ce*; for *te*, *se*. Cells with "–" do not occur in the letter.
+
+| Written with | a | e | i | o | u |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **b** | ca | ce | ci | co | – |
+| **c** | da | de | di | do | – |
+| **d** | fa | fe | fi | fo | fu |
+| **f** | ga | ge | gi | go | gu |
+| **g** | ha | he | hi | – | – |
+| **h** | – | ye | – | yo | – |
+| **<s>h</s>** | la | le | li | lo | lu |
+| **l** | ra | re | ri | ro | – |
+| **m** | na | ne | ni | no | nu |
+| **n** | pa | pe | pi | po | pu |
+| **p** | ca | que / ce | qui / ci | co | cu |
+| **r** | sa | se | si | so | su |
+| **s** | ta | te | ti | to | tu |
+| **y** | ma | me | mi | mo | mu |
+| **z** | va | ve | vi | – | vu |
+
+The "p" row stands for *ca, que, qui, co, cu*, but the secretary also uses it for *ce* and *ci*. Barred "c" is read the other way round, with the vowel first: <s>ca</s> is *al* and <s>ce</s> is *el*.
+
+**2. Single letters.** The low numbers run almost in alphabetical order: 2 is *a*, <s>4</s> is *c*, <s>5</s> is *d*… up to <s>22</s>, which is *y*.
+
+| Letter | Signs |
+|:---:|:---:|
+| **a** | 2 · \+ · b · <s>2</s> |
+| **b** | D · d |
+| **c** | g · <s>4</s> · <s>g</s> |
+| **d** | OT · <s>5</s> |
+| **e** | <s>f</s> · <s>b</s> · f |
+| **f** | <s>7</s> · 8 |
+| **g** | <s>8</s> |
+| **i** | <s>10</s> |
+| **j** | <s>31</s> |
+| **l** | o · ‹\#› |
+| **m** | p · <s>12</s> |
+| **n** | q · <s>13</s> |
+| **o** | r · <s>14</s> |
+| **p** | <s>15</s> |
+| **r** | <s>17</s> · 18 · v |
+| **s** | <s>18</s> · 19 · x |
+| **t** | <s>19</s> · 20 |
+| **u** | <s>20</s> |
+| **x** | <s>21</s> |
+| **y** | <s>22</s> · 23 |
+| **z** | <s>30</s> |
+
+**3. Common groups, with numbers from 55 to 78:** 55 *ja*, 56 *je*, 58 *jo*, 59 *ju*, <s>60</s> *an*, <s>61</s> *en*, <s>62</s> *in*, <s>63</s> *on*, 64 *un*, <s>64</s> *un*, 65 *as*, 66 *es*, <s>66</s> *es*, 68 *os*, <s>69</s> *on*, 70 *lla*, 71 *lle*, 75 *cha*, 78 *cho*.
+
+**4. Whole words.** The three-figure ones are in alphabetical order (of the Spanish words); several doubtful ones were proposed with the help of that order: <ins>A</ins> *Rey*, <ins>B</ins> *Reina*, <s>67</s> *algun*, 85 *‹general›*, 94 *‹Holanda›*, 95 *‹holandeses›*, 99 *‹guerra?›*, 108 *‹conde?›*, 112 *‹correspondencia›*, 118 *‹despacho›*, 122 *Francia*, 123 *franceses*, 125 *fuerza*, 200 *marqués*, 206 *ministro*, 207 *materia*, 210 *‹negociación›*, 212 *‹negocio›*, 215 *novedad*, 218 *ocasión*, 248 *siempre*, 249 *también*, 252 *todo*, 254 *V.E.*, din *‹fundamento?›*, <s>lo</s> *‹bien?›*, <s>zo</s> *‹Estado?›*.
+
+**5. Signs with no value.** ‹<s>36</s>›, <s>65</s>, ‹<s>h</s>›, ‹<s>m</s>›, <s>o</s> appear to be fillers (doubtful ones between ‹ ›). The sign <s>72</s> is still unread.
+
+**How secure it is.** Between ‹ ›, doubtful values; with a question mark, conjectures. The table was settled on the first passage and worked on the second, which had been set aside (test 39). Nearly all the syllables and the commonest letters rest on several places; a good many whole words occur only once and are deduced from the context. The full table, with how often each sign occurs and how secure it is, is in [`tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv) (in Spanish).
+
+**How it was found.** The key to some letters by Ronquillo from 1675, published by [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937), does not work for this letter (test 37), but it is arranged in rows of syllables. That idea was tried here, and it worked (test 38).
+
+<!-- /clave -->
+
 ## Recent changes and conclusions
 
 *Newest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### The key and the cipher system · 25 December 2026
+
+![A line of the letter with the value of each sign written underneath: "s franceses y sus parciales a inc-"](docs/img/pruebas/039_clave_franceses.jpg)
+
+*Folio 21v, line 10: "[a lo]s franceses y sus parciales a inc[linar]" ("to the French and their partisans to incline"). 123 stands for a whole word, "franceses". In red, what each sign stands for. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+- **This page now explains the key and the system** ([see the section](#the-key-and-the-cipher-system)): it is a syllabic cipher with homophones and a nomenclator.
+- **There are no new values.** It is the same table as in the second edition, which until now was only in a data file.
 
 ---
 

@@ -4,7 +4,7 @@
 
 > **Estado: la parte cifrada se lee en su mayor parte.** La tabla de signos se cerró con un pasaje y funcionó en otro que se había guardado aparte. [Aquí está la lectura comentada](lectura_carta_1687.md), con lo dudoso marcado. Falta que la revise una persona experta.
 
-**Ir a:** [El texto, en español y en inglés](#la-parte-cifrada-en-español-y-en-inglés) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
+**Ir a:** [El texto, en español y en inglés](#la-parte-cifrada-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
@@ -80,9 +80,91 @@ Entre [ ], letras completadas o enmendadas. Entre ‹ ›, palabras que no son s
 
 Con comentario y notas: [lectura en español](lectura_carta_1687.md) · [lectura en inglés](lectura_carta_1687.en.md).
 
+<!-- clave -->
+## La clave y el sistema de cifrado
+
+**Qué sistema es.** Una cifra **silábica con homófonos y nomenclátor**, manual, de las que usaban las embajadas españolas. Cada signo representa una letra, una sílaba o una palabra entera, y casi siempre vale lo mismo. *Homófonos* quiere decir que las letras más usadas tienen varios signos, para esconder su frecuencia. El *nomenclátor* es la lista de palabras que tienen número propio.
+
+**Cuál es la clave.** Es una tabla de equivalencias, no una palabra secreta. No la hemos encontrado escrita en ninguna parte: está **reconstruida** a partir de la propia carta. Así funciona (~~tachado~~ quiere decir que el signo lleva una raya que lo cruza):
+
+![Línea de la carta con el valor de cada signo escrito debajo: «do a tener algunas sospechas de»](docs/img/pruebas/039_clave_ejemplo.jpg)
+
+*Folio 22r, línea 10: «[he comenza]do a tener algunas sospechas de». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+**1. Sílabas: otra consonante, la misma vocal.** Se escribe la sílaba con una consonante que, en la mayoría de las filas, es la anterior del alfabeto: para decir *ca* se escribe *ba*; para *de*, *ce*; para *te*, *se*. Las casillas con «–» no salen en la carta.
+
+| Se escribe con | a | e | i | o | u |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **b** | ca | ce | ci | co | – |
+| **c** | da | de | di | do | – |
+| **d** | fa | fe | fi | fo | fu |
+| **f** | ga | ge | gi | go | gu |
+| **g** | ha | he | hi | – | – |
+| **h** | – | ye | – | yo | – |
+| **<s>h</s>** | la | le | li | lo | lu |
+| **l** | ra | re | ri | ro | – |
+| **m** | na | ne | ni | no | nu |
+| **n** | pa | pe | pi | po | pu |
+| **p** | ca | que / ce | qui / ci | co | cu |
+| **r** | sa | se | si | so | su |
+| **s** | ta | te | ti | to | tu |
+| **y** | ma | me | mi | mo | mu |
+| **z** | va | ve | vi | – | vu |
+
+La fila de la «p» vale *ca, que, qui, co, cu*, pero el secretario también la usa para *ce* y *ci*. La «c» con raya se lee al revés, con la vocal delante: <s>ca</s> es *al* y <s>ce</s> es *el*.
+
+**2. Letras sueltas.** Los números bajos van casi en orden alfabético: 2 es *a*, <s>4</s> es *c*, <s>5</s> es *d*… hasta <s>22</s>, que es *y*.
+
+| Letra | Signos |
+|:---:|:---:|
+| **a** | 2 · \+ · b · <s>2</s> |
+| **b** | D · d |
+| **c** | g · <s>4</s> · <s>g</s> |
+| **d** | OT · <s>5</s> |
+| **e** | <s>f</s> · <s>b</s> · f |
+| **f** | <s>7</s> · 8 |
+| **g** | <s>8</s> |
+| **i** | <s>10</s> |
+| **j** | <s>31</s> |
+| **l** | o · ‹\#› |
+| **m** | p · <s>12</s> |
+| **n** | q · <s>13</s> |
+| **o** | r · <s>14</s> |
+| **p** | <s>15</s> |
+| **r** | <s>17</s> · 18 · v |
+| **s** | <s>18</s> · 19 · x |
+| **t** | <s>19</s> · 20 |
+| **u** | <s>20</s> |
+| **x** | <s>21</s> |
+| **y** | <s>22</s> · 23 |
+| **z** | <s>30</s> |
+
+**3. Grupos frecuentes, con números del 55 al 78:** 55 *ja*, 56 *je*, 58 *jo*, 59 *ju*, <s>60</s> *an*, <s>61</s> *en*, <s>62</s> *in*, <s>63</s> *on*, 64 *un*, <s>64</s> *un*, 65 *as*, 66 *es*, <s>66</s> *es*, 68 *os*, <s>69</s> *on*, 70 *lla*, 71 *lle*, 75 *cha*, 78 *cho*.
+
+**4. Palabras enteras.** Las de tres cifras van en orden alfabético; varias dudosas se propusieron apoyándose en ese orden: <ins>A</ins> *Rey*, <ins>B</ins> *Reina*, <s>67</s> *algun*, 85 *‹general›*, 94 *‹Holanda›*, 95 *‹holandeses›*, 99 *‹guerra?›*, 108 *‹conde?›*, 112 *‹correspondencia›*, 118 *‹despacho›*, 122 *Francia*, 123 *franceses*, 125 *fuerza*, 200 *marqués*, 206 *ministro*, 207 *materia*, 210 *‹negociación›*, 212 *‹negocio›*, 215 *novedad*, 218 *ocasión*, 248 *siempre*, 249 *también*, 252 *todo*, 254 *V.E.*, din *‹fundamento?›*, <s>lo</s> *‹bien?›*, <s>zo</s> *‹Estado?›*.
+
+**5. Signos sin valor.** ‹<s>36</s>›, <s>65</s>, ‹<s>h</s>›, ‹<s>m</s>›, <s>o</s> parecen de relleno (entre ‹ ›, los dudosos). El signo <s>72</s> sigue sin leer.
+
+**Cuánta seguridad hay.** Entre ‹ ›, valores dudosos; con interrogación, conjeturas. La tabla se cerró con el primer pasaje y funcionó en el segundo, que estaba apartado (prueba 39). Casi todas las sílabas y las letras más usadas se apoyan en varios lugares; bastantes palabras enteras salen una sola vez y se deducen del contexto. La tabla completa, con las veces que sale cada signo y su seguridad, está en [`tabla_1687_v3.csv`](resultados/tabla_1687_v3.csv).
+
+**Cómo se encontró.** La clave de unas cartas de Ronquillo de 1675, publicada por [Miguel Vázquez-Prada Baillet](https://doi.org/10.5281/zenodo.25240937), no sirve para esta carta (prueba 37), pero está ordenada por filas de sílabas. Se probó esa idea aquí y funcionó (prueba 38).
+
+<!-- /clave -->
+
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### La clave y el sistema de cifrado · 25 de diciembre de 2026
+
+![Línea de la carta con el valor de cada signo escrito debajo: «s franceses y sus parciales a inc-»](docs/img/pruebas/039_clave_franceses.jpg)
+
+*Folio 21v, línea 10: «[a lo]s franceses y sus parciales a inc[linar]». El 123 vale una palabra entera, «franceses». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+- **La página explica ya la clave y el sistema** ([ver el apartado](#la-clave-y-el-sistema-de-cifrado)): es una cifra silábica con homófonos y nomenclátor.
+- **No hay valores nuevos.** Es la misma tabla de la segunda edición, que hasta ahora solo estaba en un archivo de datos.
 
 ---
 
