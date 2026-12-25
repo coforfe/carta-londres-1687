@@ -1,0 +1,8 @@
+{
+ "prueba": 18,
+ "medida_principal": "de 14 controles como la carta, en cuántos la tabla verdadera iguala o supera a la encontrada (margen 0,02) y qué acierto mediano logra el mejor de los dos buscadores",
+ "P1": "en más de la mitad gana una tabla falsa",
+ "P2": "el acierto mediano del mejor buscador no llega al 50 %",
+ "ya_visto": "ensayos previos con tablas que tienen sílabas de tres letras: la verdadera siempre perdía",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
