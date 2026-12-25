@@ -1,0 +1,9 @@
+{
+ "prueba": 17,
+ "medida_principal": "probabilidad de que la tabla de la carta tenga sílabas de tres letras, y mandos de las 160 tablas más parecidas",
+ "P1": "no se podrá decidir si hay sílabas de tres letras: probabilidad entre 0,2 y 0,8",
+ "P2": "pocas variantes por letra: mediana de 2 o menos",
+ "P3": "la carta no es rara: su distancia media no pasa del percentil 99 de los controles",
+ "ya_visto": "los siete rasgos de la carta, por las pruebas 2 y 3; no se han comparado con estas tablas",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
