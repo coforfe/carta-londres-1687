@@ -28,7 +28,7 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 - **Mezcla sílabas, números y signos sueltos**, con letra clara. Muchos llevan una raya encima, que parece formar parte del signo.
 - **Se puede transcribir de forma repetible.** Dos lecturas independientes coinciden en el 98,6 % de los signos, en las 40 líneas donde se han podido comparar (prueba 1).
 - **Se comporta como un texto de verdad**, escrito con una sola tabla en todo el primer pasaje: hay grupos de signos que se repiten como palabras (pruebas 3 y 5).
-- **Su tabla parece de letras, sílabas de dos y bastantes palabras enteras**, casi seguro sin sílabas de tres letras. Usa 147 signos distintos en el primer pasaje (pruebas 2 y 17).
+- **Su tabla parece de letras, sílabas de dos y bastantes palabras enteras**, muy probablemente sin sílabas de tres letras. Usa 147 signos distintos en el primer pasaje (pruebas 2 y 17).
 - **Con esta carta sola es difícil encontrar una tabla así:** en 10 de 14 controles, alguna tabla falsa suena mejor que la verdadera (prueba 18).
 - **La raya cambia el signo** y no es una tachadura (prueba 4).
 - **La forma del signo no dice para qué sirve:** no se ve que sílabas y números hagan papeles distintos (prueba 8).
@@ -70,7 +70,7 @@ añadidas.*
 **Corrección.** En la publicación anterior dijimos que conocer el 10 % de los signos bastaba, y que había motivos para pensar que la carta se podía resolver. Era demasiado optimista: valía para tablas más sencillas. Con tablas como la de
 la carta, un 10 % da un acierto del 40 %, y un 25 %, del 70 %.
 
-**Predicciones que fallaron.** Las de las pruebas 12 y 17, y parte de las pruebas 14 y 16.
+**Predicciones que fallaron.** Las de la prueba 12, y parte de las de las pruebas 14, 16 y 17.
 
 **Lo que no se puede afirmar.** Qué dice la carta, ni que esté en castellano: gana, pero por menos de lo exigido (prueba 14). Las tablas de control son inventadas y su castellano es el del *Quijote*.
 
@@ -139,7 +139,7 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | 14 | ¿Se parece más a castellano, italiano o latín? | **Sin decidir**: gana el castellano, por menos de lo exigido |
 | 15 | ¿Se lee mejor con rayas, sin ellas o con puntos? | **Con rayas y sin puntos**, igual que en la prueba 4 |
 | 16 | ¿Qué dificultad impediría resolverla? | **Las sílabas de tres letras y las palabras enteras**, que nuestro buscador no conoce |
-| 17 | ¿Qué tablas dan un reparto de signos como el de la carta? | **Letras, sílabas de dos y unas 127 palabras enteras**, con mucho margen; sílabas de tres letras, casi seguro que no |
+| 17 | ¿Qué tablas dan un reparto de signos como el de la carta? | **Letras, sílabas de dos y unas 127 palabras enteras**, con mucho margen; sílabas de tres letras, muy probablemente no |
 | 18 | Con una tabla como la de la carta, ¿es la verdadera la que mejor suena? | **Pocas veces**: en 10 de 14 controles gana una falsa |
 | 19 | ¿Qué parte de la tabla habría que conocer para leer el resto? | **Una cuarta parte**, para acertar el 70 % de lo demás |
 | 20 | ¿Cuántos signos harían falta? | **Sin respuesta firme**: con 5.000 no apareció ninguna tabla falsa mejor, pero el buscador tampoco encontró la verdadera |

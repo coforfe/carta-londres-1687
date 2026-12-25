@@ -28,7 +28,7 @@ CC BY 4.0; cropped, with the mark added.*
 - **They mix syllables, numbers and single signs**, in a clear hand. Many carry a bar, which seems to be part of the sign.
 - **They can be transcribed repeatably.** Two independent readings agree on 98.6% of the signs, in the 40 lines where they could be compared (test 1).
 - **It behaves like real text**, written with a single table throughout the first passage: groups of signs repeat like words (tests 3 and 5).
-- **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, almost certainly without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
+- **Its table seems to consist of letters, two-letter syllables and a good number of whole words**, very probably without three-letter syllables. It uses 147 different signs in the first passage (tests 2 and 17).
 - **Finding such a table from this letter alone is hard:** in 10 of 14 controls, some false table sounds better than the true one (test 18).
 - **The bar changes the sign** and is not a deletion (test 4).
 - **The shape of a sign does not tell what it is for:** syllables and numbers do not seem to play different roles (test 8).
@@ -70,7 +70,7 @@ marks added.*
 **Correction.** In the previous publication we said that knowing 10% of the signs was enough, and that there were reasons to think the letter could be solved. That was too optimistic: it held for simpler tables. With tables like the
 letter's, 10% gives 40% of the rest right, and 25% gives 70%.
 
-**Predictions that failed.** Those of tests 12 and 17, and part of tests 14 and 16.
+**Predictions that failed.** Those of test 12, and part of those of tests 14, 16 and 17.
 
 **What cannot be claimed.** What the letter says, nor that it is in Spanish: Spanish comes first, but by less than required (test 14). The control tables are invented and their Spanish is that of *Don Quixote*.
 
@@ -139,7 +139,7 @@ cropped and enlarged.*
 | 14 | Is it closer to Spanish, Italian or Latin? | **Undecided**: Spanish comes first, by less than required |
 | 15 | Does it read better with bars, without them or with dots? | **With bars and without dots**, as in test 4 |
 | 16 | What difficulty would prevent solving it? | **Three-letter syllables and whole words**, which our search does not know |
-| 17 | Which tables give a spread of signs like that of the letter? | **Letters, two-letter syllables and some 127 whole words**, with a wide margin; three-letter syllables, almost certainly not |
+| 17 | Which tables give a spread of signs like that of the letter? | **Letters, two-letter syllables and some 127 whole words**, with a wide margin; three-letter syllables, very probably not |
 | 18 | With a table like the letter's, does the true one sound best? | **Seldom**: a false one wins in 10 of 14 controls |
 | 19 | How much of the table would have to be known to read the rest? | **A quarter**, to get 70% of the rest right |
 | 20 | How many signs would be needed? | **No firm answer**: with 5,000 no better false table appeared, but the search did not find the true one either |
