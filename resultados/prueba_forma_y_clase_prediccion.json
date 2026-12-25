@@ -1,0 +1,12 @@
+{
+ "prueba": 31,
+ "medida_principal": "acuerdo entre las dos mejores tablas del pasaje A y ventaja de nota sobre las mismas clases barajadas (base y raya, lector 1)",
+ "acuerdo_minimo": 0.577,
+ "ventaja_minima": 0.201,
+ "regla": "hay señal si se llega a uno de los dos mínimos",
+ "controles": "pasan 9 de los 9 textos bien resueltos (40 % de acierto o más) y ninguno de los 11 mal resueltos",
+ "P1": "no hay señal: la forma no dice la clase tan sencillamente",
+ "refuta": "que la haya; la tabla se comprobaría en otra prueba con el pasaje reservado",
+ "ya_visto": "prueba 8: no se vio que las familias de signos hagan papeles distintos (p = 0,064)",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
