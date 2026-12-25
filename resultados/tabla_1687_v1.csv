@@ -1,0 +1,163 @@
+signo,valor,de donde sale,veces en el pasaje A
+#,,sin valor todavía,5
++,a,contexto,12
+10-,i,"contexto, dudoso",1
+118,,sin valor todavía,1
+12-,m,contexto,2
+122,francia,"contexto, dudoso",2
+123,franceses,"contexto, dudoso",3
+125,fuerza,"contexto, dudoso",1
+13-,n,contexto,0
+14-,o,contexto,4
+15-,p,contexto,3
+17-,r,contexto,29
+18,r,contexto,6
+18-,s,contexto,23
+19,s,contexto,29
+19-,t,contexto,20
+2,a,contexto,17
+20,t,"contexto, dudoso",1
+20-,,sin valor todavía,1
+200,marques,"contexto, dudoso",1
+206,,sin valor todavía,1
+207,materia,contexto,2
+210,,sin valor todavía,1
+212,,sin valor todavía,1
+215,,sin valor todavía,1
+22-,,sin valor todavía,19
+23,,sin valor todavía,3
+248,,sin valor todavía,1
+249,,sin valor todavía,1
+252,todo,contexto,2
+254,V.E.,contexto,3
+30-,z,"contexto, dudoso",1
+31-,j,"contexto, dudoso",1
+36-,,sin valor todavía,2
+5-,d,contexto,2
+56,je,"contexto, dudoso",1
+58,,sin valor todavía,1
+59,e,"contexto, dudoso",3
+60-,an,contexto,3
+61-,en,contexto,17
+62-,in,contexto,5
+63-,on,contexto,0
+64,un,contexto,2
+64-,un,contexto,3
+65,as,contexto,5
+65-,(nulo),contexto,4
+66,es,contexto,18
+66-,es,"contexto, dudoso",1
+67-,algun,contexto,2
+68,os,contexto,3
+69-,on,contexto,9
+7-,f,contexto,1
+70,be,contexto,2
+71,lle,contexto,3
+72-,,sin valor todavía,1
+75,cha,contexto,3
+78,cho,"contexto, dudoso",1
+8,f,"contexto, dudoso",1
+85,,sin valor todavía,2
+94,,sin valor todavía,1
+95,,sin valor todavía,1
+99,or,"contexto, dudoso",1
+A_,rey,"contexto, dudoso",6
+B_,,sin valor todavía,3
+D,b,contexto,4
+OT,d,contexto,4
+b,a,contexto,3
+b-,e,"contexto, dudoso",1
+ba,ca,fila,3
+be,ce,fila,6
+bi,ci,fila,9
+bo,co,fila,19
+bu,cu,fila,0
+ca,da,fila,6
+ca-,al,fila,6
+ce,de,fila,33
+ce-,el,fila,16
+ci,di,fila,10
+ci-,il,fila,0
+co,do,fila,14
+co-,ol,fila,0
+cu,du,fila,0
+cu-,ul,fila,0
+d,b,"contexto, dudoso",1
+da,fa,fila,0
+de,fe,fila,2
+di,fi,fila,1
+din,,sin valor todavía,1
+do,fo,fila,1
+du,fu,fila,2
+f,e,"contexto, dudoso",1
+f-,e,contexto,9
+fa,ga,fila,2
+fe,ge,fila,1
+fi,gi,fila,2
+fo,go,fila,5
+fu,gu,fila,1
+g,c,contexto,3
+ga,ha,fila,9
+ge,he,fila,5
+gi,hi,fila,2
+go,ho,fila,0
+gu,hu,fila,0
+ha,ya,fila,0
+ha-,la,fila,20
+he,ye,fila,1
+he-,le,fila,4
+hi,yi,fila,0
+hi-,li,fila,3
+ho,yo,fila,4
+ho-,lo,fila,20
+hu,yu,fila,0
+hu-,lu,fila,1
+la,ra,fila,18
+le,re,fila,19
+li,ri,fila,8
+lo,ro,fila,8
+lo-,,sin valor todavía,1
+lu,ru,fila,0
+m-,,sin valor todavía,1
+ma,na,fila,3
+me,ne,fila,6
+mi,ni,fila,5
+mo,no,fila,15
+mu,nu,fila,1
+na,pa,fila,11
+ne,pe,fila,5
+ni,pi,fila,1
+no,po,fila,10
+nu,pu,fila,4
+o,l,contexto,4
+o-,(nulo),contexto,3
+pa,ca,fila,1
+pe,que,fila,29
+per-,,sin valor todavía,1
+pi,qui,fila,4
+po,co,fila,3
+pu,cu,fila,3
+q,n,contexto,27
+r,o,contexto,6
+ra,sa,fila,5
+re,se,fila,12
+ri,si,fila,9
+ro,so,fila,7
+ru,su,fila,9
+sa,ta,fila,6
+se,te,fila,15
+si,ti,fila,5
+so,to,fila,9
+su,tu,fila,1
+v,r,"contexto, dudoso",2
+x,s,"contexto, dudoso",1
+ya,ma,fila,13
+ye,me,fila,10
+yi,mi,fila,4
+yo,mo,fila,7
+yu,mu,fila,1
+za,va,fila,1
+ze,ve,fila,8
+zi,vi,fila,2
+zo,vo,fila,0
+zu,vu,fila,1
