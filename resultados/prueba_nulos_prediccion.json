@@ -1,0 +1,11 @@
+{
+ "prueba": 26,
+ "medida_principal": "signos del pasaje A (base y raya, lector 1) cuya mejora al quitarlos llega a la nota mínima",
+ "nota_minima": 2.2,
+ "controles": "en 60 textos no usados para elegirla, el 80 % de los señalados son nulos y se señala el 46 % de los nulos",
+ "P1": "al menos un signo llega a la nota mínima",
+ "refuta": "que no llegue ninguno: o no hay nulos frecuentes, o no están puestos al azar",
+ "lectura": "un signo señalado es candidato a no tener valor; no da ninguna lectura",
+ "ya_visto": "prueba 17: entre 0,8 y 9,7 % de nulos; no se ha mirado qué pasa al quitar cada signo",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
