@@ -141,12 +141,41 @@ mismas medidas y el mismo mínimo. La versión sellada del script se conserva.
 - Las líneas comparadas son las del centro y el final de la cifra, no una muestra al azar.
 - Los siete desacuerdos no se han resuelto. Nada está leído ni descifrado: se anotan formas.
 
+## Pruebas preparadas
+
+Tanda 2 a 6, planteada el 2026-12-25. Los scripts están escritos, los controles calibrados y las predicciones selladas. **Aún no se ha mirado el resultado en la carta.**
+Las cinco usan solo el pasaje A (865 signos, lector 1); el pasaje B+C sigue reservado y el código no lo entrega.
+
+**La idea general.** Se escriben trozos del *Quijote* con tablas inventadas de cinco clases, al modo de la época, y se mira a cuáles se parece la carta.
+
+| N.º | Pregunta | Qué se mide | Predicción | Qué la refutaría |
+|:---:|:---|:---|:---|:---|
+| 2 | ¿A qué clase de tabla se parece? | Cuántos signos distintos hay y cómo se reparten | Sílabas, con varios signos por letra | Que parezca de solo letras, o de ninguna clase |
+| 3 | ¿Hay grupos que se repiten, como palabras? | Grupos de 2, 3 y 4 signos iguales, frente a los mismos signos barajados | Sí, más que por azar | Que no se repitan más que barajados |
+| 4 | ¿La raya y el punto cambian el signo? | Si al repartirlos de otra forma se pierden repeticiones | La raya, sí; el punto, no | Lo contrario, con datos suficientes |
+| 5 | ¿Se usa la misma tabla de principio a fin? | El mayor cambio de frecuencias a lo largo del pasaje | Sí, una sola | Un cambio mayor que en los controles |
+| 6 | ¿Bastan 865 signos para encontrar la tabla? | Aciertos de un buscador automático en controles; en la carta, solo el parecido a castellano | Se comporta como los controles | Que se parezca menos que ellos |
+
+**Qué dicen los controles** (sin la carta):
+
+- **Prueba 2:** las clases se distinguen bien. Acierta el 99 % en las tres sencillas y el 92-93 % entre las dos más complejas, que se confunden algo entre sí.
+- **Prueba 3:** detecta las repeticiones en el 99-100 % de los textos con sílabas y da una falsa alarma en el 1 % de los barajados. Con letras de muchos signos solo las detecta en el 59 %.
+- **Prueba 4:** detecta la raya con significado entre el 74 y el 100 % de las veces, según cuántos signos la lleven. Falsas alarmas, 2 % como mucho.
+- **Prueba 5:** detecta siempre un cambio completo de tabla, pero un cambio del 30 % de los signos solo entre el 48 y el 78 % de las veces.
+- **Prueba 6:** con 865 signos, el buscador acierta de mediana el 97 % si cada sílaba tiene un solo signo, el 21 % si la tabla tiene además letras repetidas, palabras y nulos, y
+  el 1 % si también las sílabas se repiten. Con 5.000 signos de la segunda clase sube al 73 %. Como no llega al 50 % fijado, no se intentará ninguna lectura de la carta con este método;
+  solo se medirá el parecido. El buscador se ajustó una vez con textos de control, porque el primero se atascaba.
+
+**Límite común.** El *Quijote* no es correspondencia diplomática y es unos ochenta años anterior. Las tablas de control son inventadas: si la verdadera es de otro tipo, el parecido
+puede engañar.
+
 ## Decisiones
 
 | Fecha | Decisión | Motivo |
 |:---:|:---|:---|
 | 2026-12-25 | Reservar el pasaje B+C (298 signos) para comprobar claves | Una lectura solo cuenta si funciona en texto no usado para obtenerla |
 | 2026-12-25 | No relanzar las lecturas cortadas por el filtro | Sería esquivar un control de seguridad |
+| 2026-12-25 | Marcha automática: cinco pruebas, 10 minutos de espera; a GitHub cada diez | Lo pidió la persona usuaria |
 | 2026-12-25 | No resolver aún los siete desacuerdos | Conviene hacerlo con la segunda lectura completa y el protocolo corregido |
 
 La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y aquí se ha hecho.
@@ -156,5 +185,5 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 1. **Completar la segunda lectura** de las 51 líneas que tienen una sola. Lo mejor es una persona, aunque sea en una parte: además daría la comprobación que falta frente
    a lectores iguales.
 2. **Versión 2 del protocolo**, con código para la «e» suelta, y revisar los siete desacuerdos sobre la imagen.
-3. **Preparar la primera tanda de pruebas** sobre el pasaje A: cuántos signos distintos hay, si se repiten grupos y si eso encaja con una clave de sílabas.
+3. **Hacer las pruebas 2 a 6**, ya preparadas sobre el pasaje A.
 4. **Decidir si se descarga la clave de 1675.** Requiere permiso.
