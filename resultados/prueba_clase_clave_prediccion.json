@@ -1,0 +1,11 @@
+{
+ "prueba": 2,
+ "medida_principal": "clase asignada al pasaje A con base y raya, lector 1",
+ "P1": "la clase asignada es silábica: S1, S2 o S3",
+ "P2": "dentro de ellas, S2 o S3 (con varios signos por letra), no S1",
+ "P3": "hay entre 110 y 190 signos distintos",
+ "P4": "sin contar la raya la clase asignada sigue siendo silábica",
+ "refuta": "que salga L1, L2 o ninguna",
+ "ya_visto": "imágenes de todas las páginas y la cartilla; nadie ha contado los signos distintos ni sus frecuencias",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
