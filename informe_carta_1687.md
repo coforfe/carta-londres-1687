@@ -141,33 +141,138 @@ mismas medidas y el mismo mínimo. La versión sellada del script se conserva.
 - Las líneas comparadas son las del centro y el final de la cifra, no una muestra al azar.
 - Los siete desacuerdos no se han resuelto. Nada está leído ni descifrado: se anotan formas.
 
+### Tanda 2 a 6: qué clase de escritura es
+
+Se escriben trozos del *Quijote* con tablas inventadas de cinco clases, al modo de la época, y se mira a cuáles se parece la carta. Las cinco pruebas usan solo el pasaje A
+(865 signos, lector 1). El pasaje B+C sigue reservado. Clases: L1, una letra por signo; L2, letras con varios signos; S1, sílabas y letras con un signo cada una; S2, sílabas,
+letras con varios signos, palabras enteras y nulos; S3, como S2, con varios signos también por sílaba.
+
+**Límite común.** El *Quijote* no es correspondencia diplomática y es unos ochenta años anterior. Las tablas de control son inventadas. El pasaje A tiene en su primera mitad una sola lectura.
+Nada de esto dice qué significa ningún signo.
+
+### Prueba 2 · ¿A qué clase de tabla se parece la cifra? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_clase_clave.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280002
+- **Orden:** `python3 -I analisis/prueba_clase_clave.py . calibrar ; python3 -I analisis/prueba_clase_clave.py . comprobar`
+- **Resultados:** `resultados/prueba_clase_clave.csv` `resultados/prueba_clase_clave_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_clase_clave_prediccion.json`
+
+**Antes de mirar.** Se miden cinco rasgos del reparto de signos. Predicción: clase de sílabas (P1), de las complejas (P2), entre 110 y 190 signos distintos (P3), y silábica también sin
+contar la raya (P4). La refutaría que saliera de solo letras o de ninguna clase. Sellada en `880a7b4`. Controles: acierta el 99 % en las clases sencillas y el 92-93 % entre S2 y S3.
+
+**Resultado.** **Se parece a una tabla de sílabas con letras repetidas, palabras y nulos (S2).** Hay 147 signos distintos contando la raya, y 181 si cuenta también el punto. Queda lejísimos de una
+tabla de letras. P1, P2 y P3 se cumplen. **P4 falla:** sin la raya no se parece a ninguna clase, lo que apunta a que la raya hace falta.
+
+**Límite.** Entra en S2 por muy poco: su distancia es el 99 % del máximo admitido. Con el punto entra con holgura (44 %). Es la clase más parecida de las cinco probadas, no una identificación.
+
+### Prueba 3 · ¿Hay grupos que se repiten como palabras? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_repeticiones.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280003
+- **Orden:** `python3 -I analisis/prueba_repeticiones.py . calibrar ; python3 -I analisis/prueba_repeticiones.py . comprobar`
+- **Resultados:** `resultados/prueba_repeticiones.csv` `resultados/prueba_repeticiones_calibracion.csv` `resultados/prueba_repeticiones_grupos.csv`
+- **Predicción sellada:** `resultados/prueba_repeticiones_prediccion.json`
+
+**Antes de mirar.** Se cuentan los grupos de 2, 3 y 4 signos iguales y se comparan con 400 barajas. Predicción: más que por azar en los de 3 (P1) y en los de 4 (P2), con una razón propia de S2
+o S3 (P3). Sellada en `6707dc2`. Controles: lo detecta en el 99-100 % de los textos con sílabas; falsa alarma en el 1 % de los barajados.
+
+**Resultado.** **Sí, y mucho más que por azar.** Las tres predicciones se cumplen.
+
+| Grupos de | Parejas iguales | Por azar | p |
+|:---:|:---:|:---:|:---:|
+| 2 signos | 268 | 82,9 | 0,0025 |
+| 3 signos | 38 | 1,2 | 0,0025 |
+| 4 signos | 10 | 0,02 | 0,0025 |
+
+El p es el menor posible con 400 barajas. El grupo más largo tiene cinco signos y sale en 21r y 22r. Los grupos se repiten entre páginas distintas: es lo que se espera de palabras escritas con una tabla fija. Lista completa en
+`prueba_repeticiones_grupos.csv`.
+
+**Límite.** Prueba que hay orden, no que sea castellano ni qué palabras son.
+
+### Prueba 4 · ¿La raya y el punto cambian el signo? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_raya_punto.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280004
+- **Orden:** `python3 -I analisis/prueba_raya_punto.py . calibrar ; python3 -I analisis/prueba_raya_punto.py . comprobar`
+- **Resultados:** `resultados/prueba_raya_punto.csv` `resultados/prueba_raya_punto_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_raya_punto_prediccion.json`
+
+**Antes de mirar.** Si la raya distingue signos, ponerla en otro sitio, dentro de la misma base, rompe repeticiones. Predicción: la raya cambia el signo (P1) y el punto es adorno (P2). Umbral, p ≤ 0,01 con 999 repartos.
+Sellada en `1bf9e96`. Controles: detecta la raya con significado entre el 74 y el 100 % de las veces; falsas alarmas, 2 % como mucho.
+
+**Resultado.**
+
+| Marca | Signos que la llevan | Signos en bases con y sin ella | Parejas repetidas | Al repartirla | p |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Raya | 240 | 233 | 268 | 245,7 | 0,002 |
+| Punto | 166 | 377 | 179 | 169,4 | 0,126 |
+
+- **La raya cambia el signo.** «ce» y «ce» con raya son dos signos. Hasta ahora era una inferencia; ahora está medido.
+- **El punto no muestra efecto.** Con 377 signos comparables, los controles lo habrían detectado más del 90 % de las veces. Se trata como adorno.
+
+**Límite.** El punto queda un poco por encima del azar: podría contar en unos pocos signos. Que la raya cambie el signo en conjunto no demuestra que lo haga en todos.
+
+### Prueba 5 · ¿Se usa la misma tabla de principio a fin? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_misma_tabla.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280005
+- **Orden:** `python3 -I analisis/prueba_misma_tabla.py . calibrar ; python3 -I analisis/prueba_misma_tabla.py . comprobar`
+- **Resultados:** `resultados/prueba_misma_tabla.csv` `resultados/prueba_misma_tabla_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_misma_tabla_prediccion.json`
+
+**Antes de mirar.** Se busca el punto del pasaje donde más cambian las frecuencias de los signos. Predicción: una sola tabla (P1). Umbral, 5,23. Sellada en `f771573`. Controles: detecta siempre
+un cambio completo, y uno del 30 % de los signos solo entre el 48 y el 78 % de las veces.
+
+**Resultado.** **Sí.** El cambio mayor es 0,82, muy por debajo del umbral y dentro de lo normal con una sola tabla. Tampoco se ve un salto entre páginas en la lectura.
+
+**Límite.** Un cambio de unos pocos signos no se vería. No dice nada del pasaje B+C.
+
+### Prueba 6 · ¿Bastan 865 signos para encontrar la tabla? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_recuperar_clave.py` `analisis/cifra_comun.py`
+- **Semilla:** 20280006
+- **Orden:** `python3 -I analisis/prueba_recuperar_clave.py . calibrar ; python3 -I analisis/prueba_recuperar_clave.py . comprobar`
+- **Resultados:** `resultados/prueba_recuperar_clave.csv` `resultados/prueba_recuperar_clave_calibracion.csv`
+- **Predicción sellada:** `resultados/prueba_recuperar_clave_prediccion.json`
+
+**Antes de mirar.** Un buscador automático prueba valores hasta que el resultado se parezca a castellano. Regla: no se intenta ninguna lectura si en los controles S2 acierta menos del 50 % de mediana. En la carta solo se mide
+cuánto mejora el parecido frente a sus signos barajados. Predicción: dentro de la banda de los controles S2 y S3, de 0,075 a 0,986 (P1). Sellada en `9a6a16f`.
+
+**Resultado.** **No bastan, si la tabla es de las complejas.**
+
+| Clase de control | Signos | Acierto mediano |
+|:---:|:---:|:---:|
+| S1 | 865 | 97 % |
+| S2 | 865 | 21 % |
+| S3 | 865 | 1 % |
+| S2 | 5.000 | 73 % |
+
+La carta da una mejora de 0,207, dentro de la banda: P1 se cumple. Como S2 no llega al 50 %, no se ha intentado leer nada.
+
+**Límite.** La banda es ancha (doce controles por clase), así que caer dentro es una prueba débil. Otro buscador, o saber algo de la tabla, podría hacerlo mejor. El buscador se ajustó una vez con textos de control, porque el primero se
+atascaba.
+
 ## Pruebas preparadas
 
-Tanda 2 a 6, planteada el 2026-12-25. Los scripts están escritos, los controles calibrados y las predicciones selladas. **Aún no se ha mirado el resultado en la carta.**
-Las cinco usan solo el pasaje A (865 signos, lector 1); el pasaje B+C sigue reservado y el código no lo entrega.
+Tanda 7 a 11, planteada el 2026-12-25. Scripts escritos, controles calibrados y predicciones selladas. **Aún no se ha mirado el resultado en la carta.** Solo se usa el pasaje A.
 
-**La idea general.** Se escriben trozos del *Quijote* con tablas inventadas de cinco clases, al modo de la época, y se mira a cuáles se parece la carta.
+**La idea general.** La carta parece escrita con una tabla de sílabas compleja. Ahora se pregunta cómo está construida esa tabla y qué haría falta para leerla.
 
 | N.º | Pregunta | Qué se mide | Predicción | Qué la refutaría |
 |:---:|:---|:---|:---|:---|
-| 2 | ¿A qué clase de tabla se parece? | Cuántos signos distintos hay y cómo se reparten | Sílabas, con varios signos por letra | Que parezca de solo letras, o de ninguna clase |
-| 3 | ¿Hay grupos que se repiten, como palabras? | Grupos de 2, 3 y 4 signos iguales, frente a los mismos signos barajados | Sí, más que por azar | Que no se repitan más que barajados |
-| 4 | ¿La raya y el punto cambian el signo? | Si al repartirlos de otra forma se pierden repeticiones | La raya, sí; el punto, no | Lo contrario, con datos suficientes |
-| 5 | ¿Se usa la misma tabla de principio a fin? | El mayor cambio de frecuencias a lo largo del pasaje | Sí, una sola | Un cambio mayor que en los controles |
-| 6 | ¿Bastan 865 signos para encontrar la tabla? | Aciertos de un buscador automático en controles; en la carta, solo el parecido a castellano | Se comporta como los controles | Que se parezca menos que ellos |
+| 7 | ¿Está ordenada la tabla? | Si las sílabas con la misma consonante, o la misma vocal, se usan de forma parecida | No, cada sílaba va suelta | Un orden por consonantes o por vocales |
+| 8 | ¿Hacen papeles distintos las sílabas, los números y las letras? | Qué familia de signos sigue a cuál | Sí | Que se sigan como al azar |
+| 9 | ¿Hay signos distintos que valen lo mismo? | Signos con los mismos vecinos; en particular, uno y el mismo con raya | Los hay; con y sin raya no son equivalentes | Lo contrario |
+| 10 | ¿Vale la sílaba por sí misma o por un cambio sencillo? | 4.560 tablas sencillas: alfabeto corrido y vocales cambiadas | Ninguna funciona | Que una dé castellano mejor que por azar |
+| 11 | ¿Qué ayudaría más, más cartas o parte de la tabla? | Aciertos del buscador en controles; la carta no se toca | Conocer una cuarta parte ayuda más que triplicar el texto | Que gane el texto |
 
 **Qué dicen los controles** (sin la carta):
 
-- **Prueba 2:** las clases se distinguen bien. Acierta el 99 % en las tres sencillas y el 92-93 % entre las dos más complejas, que se confunden algo entre sí.
-- **Prueba 3:** detecta las repeticiones en el 99-100 % de los textos con sílabas y da una falsa alarma en el 1 % de los barajados. Con letras de muchos signos solo las detecta en el 59 %.
-- **Prueba 4:** detecta la raya con significado entre el 74 y el 100 % de las veces, según cuántos signos la lleven. Falsas alarmas, 2 % como mucho.
-- **Prueba 5:** detecta siempre un cambio completo de tabla, pero un cambio del 30 % de los signos solo entre el 48 y el 78 % de las veces.
-- **Prueba 6:** con 865 signos, el buscador acierta de mediana el 97 % si cada sílaba tiene un solo signo, el 21 % si la tabla tiene además letras repetidas, palabras y nulos, y
-  el 1 % si también las sílabas se repiten. Con 5.000 signos de la segunda clase sube al 73 %. Como no llega al 50 % fijado, no se intentará ninguna lectura de la carta con este método;
-  solo se medirá el parecido. El buscador se ajustó una vez con textos de control, porque el primero se atascaba.
-
-**Límite común.** El *Quijote* no es correspondencia diplomática y es unos ochenta años anterior. Las tablas de control son inventadas: si la verdadera es de otro tipo, el parecido
-puede engañar.
+- **Prueba 7:** detecta una tabla ordenada en el 95 % de los casos si casi todas las sílabas se escriben con sílabas, y en el 48 % si son la mitad. Falsas alarmas, menos del 1 %.
+- **Prueba 8:** la detecta siempre; falsas alarmas, 2 %.
+- **Prueba 9:** solo un tercio de las diez parejas mejores son equivalentes de verdad. Por eso no se propondrá ninguna pareja concreta.
+- **Prueba 10:** detecta un cambio sencillo entre el 87 y el 100 % de las veces; falsas alarmas, 2 %.
 
 ## Decisiones
 
@@ -185,5 +290,5 @@ La reserva de B+C afecta a la búsqueda de claves. Transcribirlo sí se puede, y
 1. **Completar la segunda lectura** de las 51 líneas que tienen una sola. Lo mejor es una persona, aunque sea en una parte: además daría la comprobación que falta frente
    a lectores iguales.
 2. **Versión 2 del protocolo**, con código para la «e» suelta, y revisar los siete desacuerdos sobre la imagen.
-3. **Hacer las pruebas 2 a 6**, ya preparadas sobre el pasaje A.
+3. **Hacer las pruebas 7 a 11**, preparadas sobre el pasaje A.
 4. **Decidir si se descarga la clave de 1675.** Requiere permiso.

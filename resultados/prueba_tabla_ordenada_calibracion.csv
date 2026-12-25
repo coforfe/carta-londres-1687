@@ -1,0 +1,7 @@
+tabla,consonantes_escritas_con_silabas,muestras,signos_silaba,detecta_consonantes,detecta_vocales,detecta_alguna
+ordenada,19,300,379,0.983,0.31,0.953
+ordenada,14,300,278,0.887,0.133,0.77
+ordenada,9,300,179,0.59,0.053,0.48
+suelta,19,300,378,0.0,0.003,0.0
+suelta,14,300,276,0.003,0.013,0.007
+suelta,9,300,184,0.0,0.01,0.007
