@@ -35,3 +35,5 @@ prueba	archivo	sha256	fecha	sellado
 17	resultados/prueba_tablas_compatibles_al_registrar.py.txt	8b2e7d97a84097779c9a6185bd668f33eb1885d62d78d074925efb3186e3818b	2026-12-25T07:56:03+01:00	commit local propio, antes de comprobar
 18	resultados/prueba_identificable_prediccion.json	27aacdcd3317a11bc32c944adbbeeb802a4256f9398db25b292adbe1cdb3c69e	2026-12-25T07:56:03+01:00	commit local propio, antes de comprobar
 18	resultados/prueba_identificable_al_registrar.py.txt	2677993773f2a65d5de60ac6f77b540e7e5e95c80f2119174cbed5243748ee6f	2026-12-25T07:56:03+01:00	commit local propio, antes de comprobar
+19	resultados/prueba_parte_conocida_prediccion.json	5ed39bf1d950a4339d73e4e89fce10dfcdd012519e2a1a4f9c1d322318929578	2026-12-25T07:56:03+01:00	commit local propio, antes de comprobar
+19	resultados/prueba_parte_conocida_al_registrar.py.txt	1ca5bc6177dfcbdb9e5089734a23f84fa586af9005ff03b86ec0b9ed18efadc6	2026-12-25T07:56:03+01:00	commit local propio, antes de comprobar
