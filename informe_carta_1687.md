@@ -840,7 +840,7 @@ Dos trozos, con la ortografía y la puntuación añadidas. Entre < >, los signos
 
 - *Pasaje A, ff. 22r-22v:* «…de la brevedad con que han hecho partir a <94> al marqués de Albeville, y de la disimulación de o[t]ro caballero que ha ido con él, que no sea para pasar a Hanover. Y solo lo digo a V.E. porque nunca tengo por conveniente referir sospechas
   que solo tienen en <din> <#> [l]os que ofrece la imaginación; pero procuraré tener más claridad para el correo que viene».
-- *Pasaje reservado, ff. 23r-23v:* «…se va mejorando la inclinación de esta <B_> <2-> aquí a nosotros, y yo quisiera que esto se atendiera y que no perdiésemos el medio del marqués Cataneo, que la domina»; más abajo, «con pretexto de la religión y […] del preñado».
+- *Pasaje reservado, ff. 23r-23v:* «…se va me[jo]rando la in[c]linación de esta <B_> [a]quí a nosotros, y yo quisiera que esto se atendiera y que no perdiésemos el medio del marqués Cataneo, que la domina»; más abajo, «con prete[x]to de la religión y d[e] accidentes del preñado».
 
 **Qué es seguro y qué no.**
 
