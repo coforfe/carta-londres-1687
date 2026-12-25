@@ -70,6 +70,11 @@ lectura; 40 de las 91 líneas tienen dos. La lectura con otro modelo no se pudo 
 | N.º | Pregunta | Resultado |
 |:---:|:---|:---|
 | 1 | ¿Coinciden dos lecturas independientes de la cifra? | **Sí, en el 98,6 % de los signos**, en las 40 líneas que tienen dos lecturas |
+| 2 | ¿A qué clase de tabla se parece la cifra? | **A una de sílabas con letras repetidas, palabras y nulos**, aunque entra por poco; 147 signos distintos |
+| 3 | ¿Hay grupos que se repiten como palabras? | **Sí**: 38 parejas de grupos de tres signos, cuando por azar saldría 1 |
+| 4 | ¿La raya y el punto cambian el signo? | **La raya, sí**; del punto no se ve efecto |
+| 5 | ¿Se usa la misma tabla de principio a fin? | **Sí**, no se ve ningún cambio en el primer pasaje |
+| 6 | ¿Bastan 865 signos para encontrar la tabla? | **No, si es de las complejas**: en los controles se acierta el 21 % |
 
 ## Lo siguiente
 

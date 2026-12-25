@@ -70,6 +70,11 @@ cropped and enlarged.*
 | No. | Question | Result |
 |:---:|:---|:---|
 | 1 | Do two independent readings of the cipher agree? | **Yes, on 98.6% of the signs**, in the 40 lines that have two readings |
+| 2 | What kind of table does the cipher look like? | **One of syllables with repeated letters, words and nulls**, though only just; 147 different signs |
+| 3 | Are there groups that repeat like words? | **Yes**: 38 pairs of three-sign groups, when chance would give 1 |
+| 4 | Do the bar and the dot change the sign? | **The bar does**; the dot shows no effect |
+| 5 | Is the same table used from beginning to end? | **Yes**, no change is seen in the first passage |
+| 6 | Are 865 signs enough to find the table? | **No, if it is one of the complex kinds**: controls reach 21% |
 
 ## What comes next
 
