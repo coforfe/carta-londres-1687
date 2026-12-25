@@ -1,0 +1,10 @@
+{
+ "prueba": 27,
+ "medida_principal": "parecido de uso entre números vecinos (con su raya) en el pasaje A, frente a 9.999 barajados",
+ "umbral": "p <= 0,01",
+ "P1": "los números están en orden",
+ "refuta": "p > 0,01",
+ "ya_visto": "la lista de usos de cada número; se había notado que 17, 18, 19 y 22, con raya, se usan mucho y que los de tres cifras son raros. No es una predicción a ciegas",
+ "secundaria": "lo mismo solo con los números menores de 100, sin predicción",
+ "sha256_cifra_comun": "64ab8d23e6946f0e079e8a90c6bf3f17f0306231c6dd8b673c783494892feba3"
+}
