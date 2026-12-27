@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1687).
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1687).
 
 > **Estado: la parte cifrada se lee en su mayor parte.** La tabla de signos se cerró con un pasaje y funcionó en otro que se había guardado aparte. [Aquí está la lectura comentada](lectura_carta_1687.md), con lo dudoso marcado. Falta que la revise una persona experta.
 
