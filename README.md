@@ -6,7 +6,7 @@
 
 > **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. The annotated reading is here, [in English](lectura_carta_1687.en.md) and [in Spanish](lectura_carta_1687.md), with the doubtful parts marked. It still needs to be reviewed by a human expert.
 
-**Go to:** [The text, in Spanish and English](#the-enciphered-part-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
+**Go to:** [Context and people](#historical-context-and-people) · [The text, in Spanish and English](#the-enciphered-part-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) ·
 [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
@@ -47,6 +47,39 @@ CC BY 4.0; cropped, with the mark added.*
 It is a sister project of the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the
 [Mute Book of the Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), with the same method: controls, predictions sealed before they are checked, and the provenance of
 every external file.
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** James II, a Catholic, reigned over a Protestant country and favoured his fellow Catholics with an army at his command. Spain, much weakened, needed England not to join the France of Louis XIV. At the end of 1688 the Glorious Revolution drove James from the throne.
+
+**What was worrying them.** If a revolt broke out, the English king might fall into the arms of France. Ronquillo doubts that the army will obey him in matters of religion, and proposes winning over the queen, who was expecting a child.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Portrait of Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png"><img src="docs/img/retratos/1687_maria_de_modena.jpg" width="110" alt="Portrait of Mary of Modena"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Mary_of_Modena">Mary of Modena</a></b><br>Queen of England</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)** (in Spanish), Charles II of Spain's ambassador in London.
+- *Recipient:* the **[Count of Oropesa](https://en.wikipedia.org/wiki/Manuel_Joaqu%C3%ADn_%C3%81lvarez_de_Toledo)**, who led the government in Madrid.
+- *Mentioned:* **[James II](https://en.wikipedia.org/wiki/James_II_of_England)** and Queen **[Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena)**; the **Marquis Cataneo**, who has influence over her; the **[Marquis of Albeville](https://en.wikipedia.org/wiki/Ignatius_White)**, English envoy at The Hague; the **[Marquis of Lavardin](https://en.wikipedia.org/wiki/Henri-Charles_de_Beaumanoir_of_Lavardin)**, the French ambassador who entered Rome with armed men; and “the **[Dauphine](https://en.wikipedia.org/wiki/Maria_Anna_Victoria_of_Bavaria)**” of France.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Pedro Ronquillo:** print by Herman Hendrik de Quiter, 1678-1679. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
+- **Mary of Modena:** studio of Godfrey Kneller, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+
+</details>
+
+<!-- /contexto -->
 
 ## The enciphered part, in Spanish and English
 
@@ -407,3 +440,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, text, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

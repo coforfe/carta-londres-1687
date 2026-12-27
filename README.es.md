@@ -6,7 +6,7 @@
 
 > **Estado: la parte cifrada se lee en su mayor parte.** La tabla de signos se cerró con un pasaje y funcionó en otro que se había guardado aparte. [Aquí está la lectura comentada](lectura_carta_1687.md), con lo dudoso marcado. Falta que la revise una persona experta.
 
-**Ir a:** [El texto, en español y en inglés](#la-parte-cifrada-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [El texto, en español y en inglés](#la-parte-cifrada-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) ·
 [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
@@ -47,6 +47,39 @@ España, Mss/9400, CC BY 4.0; recortada y con la marca añadida.*
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y del
 [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte), con el mismo método: controles, predicciones selladas antes de comprobarlas y procedencia de
 cada archivo externo.
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Jacobo II, católico, reinaba en un país protestante y favorecía a los suyos con un ejército a sus órdenes. España, muy debilitada, necesitaba que Inglaterra no se uniera a la Francia de Luis XIV. A finales de 1688 la Revolución Gloriosa echó a Jacobo del trono.
+
+**Qué preocupaba.** Si estallaba una revuelta, el rey inglés podía caer en brazos de Francia. Ronquillo duda de que el ejército le obedezca en materias de religión y propone ganarse a la reina, que esperaba un hijo.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Retrato de Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png"><img src="docs/img/retratos/1687_maria_de_modena.jpg" width="110" alt="Retrato de María de Módena"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Mar%C3%ADa_de_M%C3%B3dena">María de Módena</a></b><br>reina de Inglaterra</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)**, embajador de Carlos II en Londres.
+- *Recibe:* el **[conde de Oropesa](https://es.wikipedia.org/wiki/Manuel_Joaqu%C3%ADn_%C3%81lvarez_de_Toledo)**, que dirigía el gobierno en Madrid.
+- *Se menciona a:* **[Jacobo II](https://es.wikipedia.org/wiki/Jacobo_II_de_Inglaterra)** y la reina **[María de Módena](https://es.wikipedia.org/wiki/Mar%C3%ADa_de_M%C3%B3dena)**; el **marqués Cataneo**, que influye en ella; el **[marqués de Albeville](https://en.wikipedia.org/wiki/Ignatius_White)** (en inglés), enviado inglés en La Haya; el **[marqués de Lavardin](https://es.wikipedia.org/wiki/Henri-Charles_de_Beaumanoir_de_Lavardin)**, embajador francés que entró en Roma con gente armada; y «la **[Delfina](https://es.wikipedia.org/wiki/Mar%C3%ADa_Ana_Victoria_de_Baviera)**» de Francia.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Pedro Ronquillo:** grabado de Herman Hendrik de Quiter, 1678-1679. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
+- **María de Módena:** taller de Godfrey Kneller, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+
+</details>
+
+<!-- /contexto -->
 
 ## La parte cifrada, en español y en inglés
 
@@ -405,3 +438,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
