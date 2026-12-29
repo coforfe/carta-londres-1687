@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1687).
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1687).
 
 > **Status: most of the enciphered part can now be read.** The table of signs was settled on one passage and worked on another that had been set aside. The annotated reading is here, [in English](lectura_carta_1687.en.md) and [in Spanish](lectura_carta_1687.md), with the doubtful parts marked. It still needs to be reviewed by a human expert.
 
